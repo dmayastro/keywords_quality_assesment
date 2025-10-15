@@ -1,0 +1,3548 @@
+List for keyword CTYPE:
+------------------------------------------------------------List for keyword EXPTIME:
+
+Night_time:
+
+
+
+F2 ARC S20250112S0040 keyword EXPTIME = 0:03:00 but UTEND - UTSTART - readout_time is 0:02:45 Bigger than expected by 0:00:15 
+
+
+F2 ARC S20250420S0151 keyword EXPTIME = 0:01:20 but UTEND - UTSTART - readout_time is 0:01:05 Bigger than expected by 0:00:15 
+
+
+F2 ARC S20250423S0098 keyword EXPTIME = 0:01:20 but UTEND - UTSTART - readout_time is 0:01:05 Bigger than expected by 0:00:15 
+
+
+F2 ARC S20250521S0072 keyword EXPTIME = 0:06:00 but UTEND - UTSTART - readout_time is 0:02:48 Bigger than expected by 0:03:12 
+
+
+F2 ARC S20250611S0069 keyword EXPTIME = 0:00:40 but UTEND - UTSTART - readout_time is 0:00:24 Bigger than expected by 0:00:16 
+
+
+F2 DARK S20250112S0106 keyword EXPTIME = 0:03:20 but UTEND - UTSTART - readout_time is 0:00:50 Bigger than expected by 0:02:30 
+
+
+F2 DARK S20250614S0123 keyword EXPTIME = 0:01:30 but UTEND - UTSTART - readout_time is 0:01:15 Bigger than expected by 0:00:15 
+
+
+F2 FLAT S20250112S0075 keyword EXPTIME = 0:03:00 but UTEND - UTSTART - readout_time is 0:00:06 Bigger than expected by 0:02:54 
+
+
+F2 FLAT S20250113S0241 keyword EXPTIME = 0:00:05 but UTEND - UTSTART - readout_time is 0:00:19 Smaller than expected by -0:00:14 S20250113S0241 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250113S0270 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:14 S20250113S0270 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250113S0272 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:18 Smaller than expected by -0:00:15 S20250113S0272 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250113S0274 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:18 Smaller than expected by -0:00:15 S20250113S0274 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250113S0277 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:18 Smaller than expected by -0:00:15 S20250113S0277 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250113S0283 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:14 S20250113S0283 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250113S0284 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:18 Smaller than expected by -0:00:15 S20250113S0284 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250113S0287 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:14 S20250113S0287 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250115S0293 keyword EXPTIME = 0:01:00 but UTEND - UTSTART - readout_time is 0:00:45 Bigger than expected by 0:00:15 
+
+
+F2 FLAT S20250205S0040 keyword EXPTIME = 0:01:20 but UTEND - UTSTART - readout_time is 0:00:17 Bigger than expected by 0:01:03 S20250205S0040 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250317S0073 keyword EXPTIME = 0:01:20 but UTEND - UTSTART - readout_time is 0:00:17 Bigger than expected by 0:01:03 S20250317S0073 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250507S0105 keyword EXPTIME = 0:01:20 but UTEND - UTSTART - readout_time is 0:00:16 Bigger than expected by 0:01:04 S20250507S0105 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250523S0141 keyword EXPTIME = 0:03:00 but UTEND - UTSTART - readout_time is 0:00:14 Bigger than expected by 0:02:46 S20250523S0141 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250524S0108 keyword EXPTIME = 0:01:20 but UTEND - UTSTART - readout_time is 0:00:17 Bigger than expected by 0:01:03 S20250524S0108 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 OBJECT S20250113S0243 keyword EXPTIME = 0:00:02 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:15 S20250113S0243 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 OBJECT S20250113S0253 keyword EXPTIME = 0:00:04 but UTEND - UTSTART - readout_time is 0:00:19 Smaller than expected by -0:00:15 S20250113S0253 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 OBJECT S20250113S0260 keyword EXPTIME = 0:00:02 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:15 S20250113S0260 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 OBJECT S20250113S0262 keyword EXPTIME = 0:00:02 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:15 S20250113S0262 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 OBJECT S20250113S0263 keyword EXPTIME = 0:00:02 but UTEND - UTSTART - readout_time is 0:00:16 Smaller than expected by -0:00:14 S20250113S0263 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 OBJECT S20250113S0264 keyword EXPTIME = 0:00:02 but UTEND - UTSTART - readout_time is 0:00:16 Smaller than expected by -0:00:14 S20250113S0264 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 OBJECT S20250113S0265 keyword EXPTIME = 0:00:02 but UTEND - UTSTART - readout_time is 0:00:16 Smaller than expected by -0:00:14 S20250113S0265 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 OBJECT S20250119S0091 keyword EXPTIME = 0:01:30 but UTEND - UTSTART - readout_time is 0:01:15 Bigger than expected by 0:00:15 
+
+
+F2 OBJECT S20250119S0178 keyword EXPTIME = 0:01:55 but UTEND - UTSTART - readout_time is 0:01:40 Bigger than expected by 0:00:15 
+
+
+F2 OBJECT S20250121S0127 keyword EXPTIME = 0:00:40 but UTEND - UTSTART - readout_time is 0:00:24 Bigger than expected by 0:00:16 
+
+
+F2 OBJECT S20250124S0101 keyword EXPTIME = 0:00:30 but UTEND - UTSTART - readout_time is 0:00:15 Bigger than expected by 0:00:15 
+
+
+F2 OBJECT S20250213S0157 keyword EXPTIME = 0:00:40 but UTEND - UTSTART - readout_time is 0:00:12 Bigger than expected by 0:00:28 S20250213S0157 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 OBJECT S20250214S0147 keyword EXPTIME = 0:00:15 but UTEND - UTSTART - readout_time is 0:00:00 Bigger than expected by 0:00:15 
+
+
+F2 OBJECT S20250306S0111 keyword EXPTIME = 0:01:00 but UTEND - UTSTART - readout_time is 0:00:45 Bigger than expected by 0:00:15 
+
+
+F2 OBJECT S20250307S0058 keyword EXPTIME = 0:00:20 but UTEND - UTSTART - readout_time is 0:00:05 Bigger than expected by 0:00:15 
+
+
+F2 OBJECT S20250318S0032 keyword EXPTIME = 0:00:30 but UTEND - UTSTART - readout_time is 0:00:15 Bigger than expected by 0:00:15 
+
+
+F2 OBJECT S20250319S0060 keyword EXPTIME = 0:00:30 but UTEND - UTSTART - readout_time is 0:00:14 Bigger than expected by 0:00:16 
+
+
+F2 OBJECT S20250319S0068 keyword EXPTIME = 0:00:30 but UTEND - UTSTART - readout_time is 0:00:14 Bigger than expected by 0:00:16 
+
+
+F2 OBJECT S20250319S0130 keyword EXPTIME = 0:00:30 but UTEND - UTSTART - readout_time is 0:00:14 Bigger than expected by 0:00:16 
+
+
+F2 OBJECT S20250319S0173 keyword EXPTIME = 0:00:30 but UTEND - UTSTART - readout_time is 0:00:15 Bigger than expected by 0:00:15 
+
+
+F2 OBJECT S20250401S0099 keyword EXPTIME = 0:01:20 but UTEND - UTSTART - readout_time is 0:01:05 Bigger than expected by 0:00:15 
+
+
+F2 OBJECT S20250413S0367 keyword EXPTIME = 0:01:00 but UTEND - UTSTART - readout_time is 0:00:45 Bigger than expected by 0:00:15 
+
+
+F2 OBJECT S20250419S0063 keyword EXPTIME = 0:01:00 but UTEND - UTSTART - readout_time is 0:00:44 Bigger than expected by 0:00:16 
+
+
+F2 OBJECT S20250419S0086 keyword EXPTIME = 0:00:09 but UTEND - UTSTART - readout_time is 0:00:48 Smaller than expected by -0:00:39 
+
+
+F2 OBJECT S20250425S0086 keyword EXPTIME = 0:00:30 but UTEND - UTSTART - readout_time is 0:00:15 Bigger than expected by 0:00:15 
+
+
+F2 OBJECT S20250425S0098 keyword EXPTIME = 0:01:00 but UTEND - UTSTART - readout_time is 0:00:44 Bigger than expected by 0:00:16 
+
+
+F2 OBJECT S20250428S0054 keyword EXPTIME = 0:01:00 but UTEND - UTSTART - readout_time is 0:00:44 Bigger than expected by 0:00:16 
+
+
+F2 OBJECT S20250502S0058 keyword EXPTIME = 0:01:00 but UTEND - UTSTART - readout_time is 0:00:45 Bigger than expected by 0:00:15 
+
+
+F2 OBJECT S20250502S0071 keyword EXPTIME = 0:00:40 but UTEND - UTSTART - readout_time is 0:00:25 Bigger than expected by 0:00:15 
+
+
+F2 OBJECT S20250515S0068 keyword EXPTIME = 0:01:00 but UTEND - UTSTART - readout_time is 0:00:44 Bigger than expected by 0:00:16 
+
+
+F2 OBJECT S20250522S0027 keyword EXPTIME = 0:01:00 but UTEND - UTSTART - readout_time is 0:00:45 Bigger than expected by 0:00:15 
+
+
+F2 OBJECT S20250524S0099 keyword EXPTIME = 0:01:00 but UTEND - UTSTART - readout_time is 0:00:45 Bigger than expected by 0:00:15 
+
+
+F2 OBJECT S20250526S0067 keyword EXPTIME = 0:00:06 but UTEND - UTSTART - readout_time is 0:02:17 Smaller than expected by -0:02:11 
+
+
+F2 OBJECT S20250529S0094 keyword EXPTIME = 0:01:00 but UTEND - UTSTART - readout_time is 0:00:44 Bigger than expected by 0:00:16 
+
+
+F2 OBJECT S20250531S0133 keyword EXPTIME = 0:00:30 but UTEND - UTSTART - readout_time is 0:00:14 Bigger than expected by 0:00:16 
+
+
+F2 OBJECT S20250531S0166 keyword EXPTIME = 0:00:30 but UTEND - UTSTART - readout_time is 0:00:14 Bigger than expected by 0:00:16 
+
+
+F2 OBJECT S20250604S0098 keyword EXPTIME = 0:01:00 but UTEND - UTSTART - readout_time is 0:00:45 Bigger than expected by 0:00:15 
+
+
+F2 OBJECT S20250606S0182 keyword EXPTIME = 0:00:10 but UTEND - UTSTART - readout_time is 0:00:46 Smaller than expected by -0:00:36 
+
+
+F2 S20250112S0028 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250115S0167 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250120S0125 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250125S0074 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250131S0075 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250131S0088 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250205S0040 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250222S0039 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250222S0046 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250308S0054 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250309S0044 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250309S0079 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250317S0073 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250317S0239 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250317S0256 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250317S0282 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250319S0111 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250320S0045 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250320S0057 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250320S0079 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250323S0022 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250404S0133 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250408S0034 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250409S0091 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250409S0267 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250410S0053 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250412S0183 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250412S0220 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250412S0446 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250413S0094 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250413S0212 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250413S0262 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250414S0092 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250417S0126 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250418S0013 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250418S0061 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250430S0010 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250507S0015 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250507S0034 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250507S0105 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250507S0186 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250508S0164 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250509S0028 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250509S0051 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250520S0065 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250521S0051 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250522S0098 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250523S0062 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250523S0070 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250523S0141 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250524S0078 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250524S0108 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250529S0011 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250530S0069 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250602S0242 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250602S0278 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250603S0009 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250604S0197 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250604S0301 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250605S0010 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250605S0051 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250605S0242 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250605S0391 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250605S0465 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250606S0525 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250606S0535 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250607S0016 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250607S0091 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250607S0215 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250607S0321 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250607S0427 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250611S0024 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250612S0012 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250614S0010 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250614S0029 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250614S0051 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+GMOS-S OBJECT S20250207S0107 keyword EXPTIME = 0:14:07 but UTEND - UTSTART - readout_time is 0:16:49 Smaller than expected by -0:02:42 
+
+
+GMOS-S OBJECT S20250207S0108 keyword EXPTIME = 0:14:07 but UTEND - UTSTART - readout_time is 0:16:54 Smaller than expected by -0:02:47 
+
+
+GMOS-S OBJECT S20250207S0113 keyword EXPTIME = 0:14:07 but UTEND - UTSTART - readout_time is 0:16:55 Smaller than expected by -0:02:48 
+
+
+GMOS-S OBJECT S20250207S0114 keyword EXPTIME = 0:14:07 but UTEND - UTSTART - readout_time is 0:16:49 Smaller than expected by -0:02:42 
+
+
+PREV_DATALAB:GS-2024B-DD-109-136-008
+PREV_EXPTIME:150.0
+ F2 FLAT S20250214S0213 GS-2024B-DD-109-136-009 WARNING! ODB exposureTime = 150.0  and header EXPTIME = 0:01:30 
+NEXT_DATALAB:GS-2024B-DD-109-136-010
+NEXT_EXPTIME:150.0
+
+
+PREV_DATALAB:GS-2024B-DD-109-136-009
+PREV_EXPTIME:150.0
+ F2 FLAT S20250214S0214 GS-2024B-DD-109-136-010 WARNING! ODB exposureTime = 150.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024B-DD-109-136-011
+NEXT_EXPTIME:150.0
+
+
+PREV_DATALAB:GS-2024B-DD-109-136-010
+PREV_EXPTIME:150.0
+ F2 ARC S20250214S0215 GS-2024B-DD-109-136-011 WARNING! ODB exposureTime = 150.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024B-DD-109-136-012
+NEXT_EXPTIME:150.0
+
+
+PREV_DATALAB:GS-2024B-DD-109-136-012
+PREV_EXPTIME:150.0
+ F2 OBJECT S20250214S0217 GS-2024B-DD-109-136-013 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:02:30 
+NEXT_DATALAB:GS-2024B-DD-109-136-014
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2024B-DD-109-136-013
+PREV_EXPTIME:60.0
+ F2 OBJECT S20250214S0218 GS-2024B-DD-109-136-014 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:02:30 
+NEXT_DATALAB:GS-2024B-DD-109-147-001
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-2024B-DD-109-143-007
+PREV_EXPTIME:180.0
+ F2 ARC S20250521S0072 GS-2024B-DD-109-143-008 WARNING! ODB exposureTime = 180.0  and header EXPTIME = 0:06:00 
+NEXT_DATALAB:GS-2024B-DD-109-143-009
+NEXT_EXPTIME:360.0
+
+
+PREV_DATALAB:GS-2024B-DD-109-150-006
+PREV_EXPTIME:10.0
+ GMOS-S OBJECT S20250318S0141 GS-2025A-Q-101-15-001 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-101-15-002
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2024B-DD-109-155-003
+PREV_EXPTIME:2.0
+ F2 OBJECT S20250318S0102 GS-2024B-DD-109-156-001 WARNING! ODB exposureTime = 15.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-2024B-DD-109-156-002
+NEXT_EXPTIME:15.0
+
+
+PREV_DATALAB:GS-2024B-DD-109-156-011
+PREV_EXPTIME:80.0
+ F2 OBJECT S20250318S0113 GS-2024B-DD-109-156-012 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:00:15 
+NEXT_DATALAB:GS-2024B-DD-109-156-013
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-2024B-DD-109-161-013
+PREV_EXPTIME:360.0
+ F2 FLAT S20250523S0141 GS-2024B-DD-109-161-017 WARNING! ODB exposureTime = 7.0  and header EXPTIME = 0:03:00 
+NEXT_DATALAB:GS-2024B-DD-109-161-018
+NEXT_EXPTIME:180.0
+
+
+PREV_DATALAB:GS-2024B-DD-109-162-003
+PREV_EXPTIME:5.0
+ F2 OBJECT S20250523S0104 GS-2024B-DD-109-163-001 WARNING! ODB exposureTime = 30.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-2024B-DD-109-163-002
+NEXT_EXPTIME:30.0
+
+
+PREV_DATALAB:GS-2024B-DD-109-163-001
+PREV_EXPTIME:30.0
+ F2 OBJECT S20250523S0105 GS-2024B-DD-109-163-002 WARNING! ODB exposureTime = 30.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-2024B-DD-109-163-003
+NEXT_EXPTIME:30.0
+
+
+PREV_DATALAB:GS-2024B-FT-216-3-003
+PREV_EXPTIME:2.0
+ GMOS-S OBJECT S20250124S0073 GS-2024B-FT-216-4-001 WARNING! ODB exposureTime = 180.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024B-FT-216-4-002
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-2024B-Q-105-48-026
+PREV_EXPTIME:30.0
+ F2 OBJECT S20250120S0030 GS-2024B-Q-105-54-001 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:00:15 
+NEXT_DATALAB:GS-2024B-Q-105-54-002
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-2024B-Q-105-49-012
+PREV_EXPTIME:60.0
+ F2 OBJECT S20250120S0094 GS-2024B-Q-221-113-001 WARNING! ODB exposureTime = 5.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2024B-Q-221-113-002
+NEXT_EXPTIME:5.0
+
+
+PREV_DATALAB:GS-2024B-Q-105-54-001
+PREV_EXPTIME:10.0
+ F2 OBJECT S20250120S0031 GS-2024B-Q-105-54-002 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:00:15 
+NEXT_DATALAB:GS-2024B-Q-105-54-003
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-2024B-Q-124-23-004
+PREV_EXPTIME:2.0
+ F2 OBJECT S20250126S0079 GS-2024B-Q-124-24-001 WARNING! ODB exposureTime = 3.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-2024B-Q-124-24-002
+NEXT_EXPTIME:3.0
+
+
+PREV_DATALAB:GS-2024B-Q-124-24-002
+PREV_EXPTIME:3.0
+ F2 OBJECT S20250126S0081 GS-2024B-Q-124-35-001 WARNING! ODB exposureTime = 2.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-2024B-Q-124-35-002
+NEXT_EXPTIME:2.0
+
+
+PREV_DATALAB:GS-2024B-Q-124-33-004
+PREV_EXPTIME:2.0
+ F2 OBJECT S20250119S0186 GS-2024B-Q-124-34-001 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:02 
+NEXT_DATALAB:GS-2024B-Q-124-34-002
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2024B-Q-124-34-001
+PREV_EXPTIME:60.0
+ F2 OBJECT S20250119S0187 GS-2024B-Q-124-34-002 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:02 
+NEXT_DATALAB:GS-2024B-Q-124-34-003
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2024B-Q-124-34-002
+PREV_EXPTIME:60.0
+ F2 OBJECT S20250119S0188 GS-2024B-Q-124-34-003 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-2024B-Q-124-34-005
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2024B-Q-124-34-003
+PREV_EXPTIME:60.0
+ F2 OBJECT S20250119S0189 GS-2024B-Q-124-34-005 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2024B-Q-124-34-006
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2024B-Q-124-34-005
+PREV_EXPTIME:60.0
+ F2 OBJECT S20250119S0190 GS-2024B-Q-124-34-006 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2024B-Q-124-34-007
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2024B-Q-124-35-001
+PREV_EXPTIME:2.0
+ F2 OBJECT S20250126S0082 GS-2024B-Q-124-35-002 WARNING! ODB exposureTime = 2.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-2024B-Q-124-35-003
+NEXT_EXPTIME:2.0
+
+
+PREV_DATALAB:GS-2024B-Q-124-35-002
+PREV_EXPTIME:2.0
+ F2 OBJECT S20250126S0083 GS-2024B-Q-124-35-003 WARNING! ODB exposureTime = 2.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-2024B-Q-124-35-004
+NEXT_EXPTIME:2.0
+
+
+PREV_DATALAB:GS-2024B-Q-124-35-003
+PREV_EXPTIME:2.0
+ F2 OBJECT S20250126S0084 GS-2024B-Q-124-35-004 WARNING! ODB exposureTime = 2.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-2024B-Q-124-35-005
+NEXT_EXPTIME:75.0
+
+
+PREV_DATALAB:GS-2024B-Q-135-101-007
+PREV_EXPTIME:2.0
+ F2 FLAT S20250205S0040 GS-2024B-Q-135-102-001 WARNING! ODB exposureTime = 9.0  and header EXPTIME = 0:01:20 
+NEXT_DATALAB:GS-2024B-Q-135-102-002
+NEXT_EXPTIME:80.0
+
+
+PREV_DATALAB:GS-2024B-Q-135-118-009
+PREV_EXPTIME:80.0
+ F2 FLAT S20250317S0073 GS-2024B-Q-135-118-010 WARNING! ODB exposureTime = 9.0  and header EXPTIME = 0:01:20 
+NEXT_DATALAB:GS-2024B-Q-135-118-011
+NEXT_EXPTIME:80.0
+
+
+PREV_DATALAB:GS-2024B-Q-135-157-003
+PREV_EXPTIME:2.0
+ F2 OBJECT S20250317S0064 GS-2024B-Q-135-118-001 WARNING! ODB exposureTime = 80.0  and header EXPTIME = 0:00:20 
+NEXT_DATALAB:GS-2024B-Q-135-118-002
+NEXT_EXPTIME:80.0
+
+
+PREV_DATALAB:GS-2024B-Q-135-161-001
+PREV_EXPTIME:6.0
+ F2 FLAT S20250409S0093 GS-2024B-Q-135-161-002 WARNING! ODB exposureTime = 6.0  and header EXPTIME = 0:01:20 
+NEXT_DATALAB:GS-2024B-Q-135-161-003
+NEXT_EXPTIME:80.0
+
+
+PREV_DATALAB:GS-2024B-Q-135-161-003
+PREV_EXPTIME:80.0
+ F2 OBJECT S20250409S0095 GS-2024B-Q-135-161-004 WARNING! ODB exposureTime = 80.0  and header EXPTIME = 0:01:30 
+NEXT_DATALAB:GS-2024B-Q-135-161-005
+NEXT_EXPTIME:7.0
+
+
+PREV_DATALAB:GS-2024B-Q-135-161-004
+PREV_EXPTIME:80.0
+ F2 OBJECT S20250409S0096 GS-2024B-Q-135-161-005 WARNING! ODB exposureTime = 7.0  and header EXPTIME = 0:01:30 
+NEXT_DATALAB:GS-2024B-Q-135-161-006
+NEXT_EXPTIME:7.0
+
+
+PREV_DATALAB:GS-2024B-Q-135-164-006
+PREV_EXPTIME:2.0
+ F2 FLAT S20250409S0092 GS-2024B-Q-135-161-001 WARNING! ODB exposureTime = 6.0  and header EXPTIME = 0:00:09 
+NEXT_DATALAB:GS-2024B-Q-135-161-002
+NEXT_EXPTIME:6.0
+
+
+PREV_DATALAB:GS-2024B-Q-135-94-007
+PREV_EXPTIME:20.0
+ F2 OBJECT S20250125S0104 GS-2024B-Q-135-94-008 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:00:09 
+NEXT_DATALAB:GS-2024B-Q-135-94-009
+NEXT_EXPTIME:9.0
+
+
+PREV_DATALAB:GS-2024B-Q-216-100-002
+PREV_EXPTIME:4.0
+ F2 OBJECT S20250120S0151 GS-2024B-Q-216-100-003 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:04 
+NEXT_DATALAB:GS-2024B-Q-216-100-004
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2024B-Q-216-100-003
+PREV_EXPTIME:8.0
+ F2 OBJECT S20250120S0152 GS-2024B-Q-216-100-004 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:04 
+NEXT_DATALAB:GS-2024B-Q-216-100-005
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2024B-Q-216-129-002
+PREV_EXPTIME:4.0
+ F2 OBJECT S20250120S0158 GS-2024B-Q-216-129-003 WARNING! ODB exposureTime = 4.0  and header EXPTIME = 0:00:08 
+NEXT_DATALAB:GS-2024B-Q-216-130-001
+NEXT_EXPTIME:4.0
+
+
+PREV_DATALAB:GS-2024B-Q-221-113-001
+PREV_EXPTIME:5.0
+ F2 OBJECT S20250120S0095 GS-2024B-Q-221-113-002 WARNING! ODB exposureTime = 5.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2024B-Q-221-113-003
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-2024B-Q-232-11-001
+PREV_EXPTIME:2.0
+ GMOS-S OBJECT S20250102S0005 GS-2024B-Q-232-11-002 WARNING! ODB exposureTime = 4.0  and header EXPTIME = 0:00:30 
+NEXT_DATALAB:GS-2024B-Q-232-11-003
+NEXT_EXPTIME:4.0
+
+
+PREV_DATALAB:GS-2024B-Q-232-11-003
+PREV_EXPTIME:4.0
+ GMOS-S OBJECT S20250102S0007 GS-2024B-Q-232-11-004 WARNING! ODB exposureTime = 3.0  and header EXPTIME = 0:00:04 
+NEXT_DATALAB:GS-2024B-Q-232-11-005
+NEXT_EXPTIME:3.0
+
+
+PREV_DATALAB:GS-2024B-Q-417-31-001
+PREV_EXPTIME:6.0
+ GMOS-S OBJECT S20250110S0029 GS-2024B-Q-416-6-001 WARNING! ODB exposureTime = 5.0  and header EXPTIME = 0:00:07 
+NEXT_DATALAB:GS-2024B-Q-416-6-002
+NEXT_EXPTIME:6.0
+
+
+PREV_DATALAB:GS-2025A-DD-103-18-003
+PREV_EXPTIME:5.0
+ F2 OBJECT S20250213S0157 GS-2025A-DD-103-18-004 WARNING! ODB exposureTime = 5.0  and header EXPTIME = 0:00:40 
+NEXT_DATALAB:GS-2025A-DD-103-18-005
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2025A-DD-103-51-003
+PREV_EXPTIME:2.0
+ F2 OBJECT S20250316S0048 GS-2025A-DD-103-52-001 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-2025A-DD-103-52-002
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-2025A-DD-103-52-001
+PREV_EXPTIME:10.0
+ F2 OBJECT S20250316S0049 GS-2025A-DD-103-52-002 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-2025A-DD-103-52-003
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-2025A-DD-103-53-003
+PREV_EXPTIME:2.0
+ F2 OBJECT S20250317S0444 GS-2025A-DD-103-54-001 WARNING! ODB exposureTime = 5.0  and header EXPTIME = 0:00:15 
+NEXT_DATALAB:GS-2025A-DD-103-54-002
+NEXT_EXPTIME:5.0
+
+
+PREV_DATALAB:GS-2025A-DD-103-56-013
+PREV_EXPTIME:30.0
+ F2 OBJECT S20250317S0441 GS-2025A-DD-103-53-001 WARNING! ODB exposureTime = 2.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-2025A-DD-103-53-002
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-2025A-ENG-201-89-002
+PREV_EXPTIME:2.0
+ GMOS-S OBJECT S20250413S0285 GS-2025A-ENG-201-89-003 WARNING! ODB exposureTime = 2.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-ENG-201-81-001
+NEXT_EXPTIME:2.0
+
+
+PREV_DATALAB:GS-2025A-FT-104-3-004
+PREV_EXPTIME:2.0
+ GMOS-S OBJECT S20250314S0028 GS-2025A-FT-104-4-001 WARNING! ODB exposureTime = 180.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2025A-FT-104-4-002
+NEXT_EXPTIME:180.0
+
+
+PREV_DATALAB:GS-2025A-FT-109-97-003
+PREV_EXPTIME:2.0
+ GMOS-S OBJECT S20250604S0048 GS-2025A-FT-109-98-001 WARNING! ODB exposureTime = 180.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2025A-FT-109-98-002
+NEXT_EXPTIME:1.0
+
+
+PREV_DATALAB:GS-2025A-FT-205-2-001
+PREV_EXPTIME:150.0
+ GMOS-S OBJECT S20250302S0036 GS-2025A-FT-205-2-002 WARNING! ODB exposureTime = 150.0  and header EXPTIME = 0:02:41 
+NEXT_DATALAB:GS-2025A-FT-205-2-003
+NEXT_EXPTIME:150.0
+
+
+PREV_DATALAB:GS-2025A-FT-205-2-009
+PREV_EXPTIME:150.0
+ GMOS-S OBJECT S20250302S0044 GS-2025A-FT-205-2-010 WARNING! ODB exposureTime = 70.0  and header EXPTIME = 0:01:41 
+NEXT_DATALAB:GS-2025A-FT-205-2-011
+NEXT_EXPTIME:70.0
+
+
+PREV_DATALAB:GS-2025A-Q-110-6-006
+PREV_EXPTIME:180.0
+ GMOS-S OBJECT S20250309S0145 GS-2025A-Q-227-6-001 WARNING! ODB exposureTime = 70.0  and header EXPTIME = 0:01:30 
+NEXT_DATALAB:GS-2025A-Q-227-6-002
+NEXT_EXPTIME:1.0
+
+
+PREV_DATALAB:GS-2025A-Q-115-24-023
+PREV_EXPTIME:8.0
+ F2 OBJECT S20250309S0052 GS-2025A-Q-115-24-024 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-115-24-025
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-2025A-Q-115-26-023
+PREV_EXPTIME:8.0
+ F2 OBJECT S20250309S0088 GS-2025A-Q-115-26-024 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-115-26-025
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-2025A-Q-117-35-003
+PREV_EXPTIME:2.0
+ GMOS-S OBJECT S20250427S0120 GS-2025A-Q-117-36-001 WARNING! ODB exposureTime = 30.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2025A-Q-117-36-002
+NEXT_EXPTIME:1.0
+
+
+PREV_DATALAB:GS-2025A-Q-133-10-007
+PREV_EXPTIME:45.0
+ F2 OBJECT S20250607S0470 GS-2025A-Q-133-25-001 WARNING! ODB exposureTime = 7.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-133-25-002
+NEXT_EXPTIME:7.0
+
+
+PREV_DATALAB:GS-2025A-Q-133-25-001
+PREV_EXPTIME:7.0
+ F2 OBJECT S20250607S0471 GS-2025A-Q-133-25-002 WARNING! ODB exposureTime = 7.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-133-25-003
+NEXT_EXPTIME:7.0
+
+
+PREV_DATALAB:GS-2025A-Q-137-4-009
+PREV_EXPTIME:300.0
+ GHOST OBJECT S20250127S0096 GS-2025A-Q-121-10-001 WARNING! ODB redExposureTime = 600.0  and header REDEXPT = 0:11:40 ODB blueExposureTime = 600.0  and header BLUEEXPT = 0:11:40 
+NEXT_DATALAB:GS-2024B-ENG-222-34-001
+NEXT_EXPTIME:30.0
+
+
+PREV_DATALAB:GS-2025A-Q-139-43-003
+PREV_EXPTIME:2.0
+ F2 OBJECT S20250316S0158 GS-2025A-Q-139-44-001 WARNING! ODB exposureTime = 12.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-2025A-Q-139-44-002
+NEXT_EXPTIME:12.0
+
+
+PREV_DATALAB:GS-2025A-Q-140-214-008
+PREV_EXPTIME:30.0
+ F2 FLAT S20250408S0072 GS-2025A-Q-140-214-009 WARNING! ODB exposureTime = 18.0  and header EXPTIME = 0:00:09 
+NEXT_DATALAB:GS-2025A-Q-140-214-010
+NEXT_EXPTIME:18.0
+
+
+PREV_DATALAB:GS-2025A-Q-140-214-009
+PREV_EXPTIME:18.0
+ F2 FLAT S20250408S0073 GS-2025A-Q-140-214-010 WARNING! ODB exposureTime = 18.0  and header EXPTIME = 0:01:20 
+NEXT_DATALAB:GS-2025A-Q-140-214-011
+NEXT_EXPTIME:80.0
+
+
+PREV_DATALAB:GS-2025A-Q-140-214-011
+PREV_EXPTIME:80.0
+ F2 FLAT S20250408S0075 GS-2025A-Q-140-214-013 WARNING! ODB exposureTime = 12.0  and header EXPTIME = 0:00:18 
+NEXT_DATALAB:GS-2025A-Q-140-214-014
+NEXT_EXPTIME:12.0
+
+
+PREV_DATALAB:GS-2025A-Q-140-257-019
+PREV_EXPTIME:80.0
+ F2 OBJECT S20250414S0092 GS-2025A-Q-140-258-001 WARNING! ODB exposureTime = 2.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-140-258-002
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-2025A-Q-140-399-016
+PREV_EXPTIME:60.0
+ F2 FLAT S20250507S0105 GS-2025A-Q-140-399-017 WARNING! ODB exposureTime = 9.0  and header EXPTIME = 0:01:20 
+NEXT_DATALAB:GS-2025A-Q-140-399-018
+NEXT_EXPTIME:80.0
+
+
+PREV_DATALAB:GS-2025A-Q-140-481-015
+PREV_EXPTIME:80.0
+ GMOS-S OBJECT S20250520S0157 GS-2025A-FT-105-5-001 WARNING! ODB exposureTime = 230.0  and header EXPTIME = 0:00:08 
+NEXT_DATALAB:GS-2025A-FT-105-5-002
+NEXT_EXPTIME:230.0
+
+
+PREV_DATALAB:GS-2025A-Q-140-508-012
+PREV_EXPTIME:60.0
+ F2 FLAT S20250524S0108 GS-2025A-Q-140-508-013 WARNING! ODB exposureTime = 9.0  and header EXPTIME = 0:01:20 
+NEXT_DATALAB:GS-2025A-Q-140-508-014
+NEXT_EXPTIME:80.0
+
+
+PREV_DATALAB:GS-2025A-Q-140-739-002
+PREV_EXPTIME:2.0
+ F2 OBJECT S20250602S0123 GS-2025A-Q-140-739-003 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:00:02 
+NEXT_DATALAB:GS-2025A-Q-140-739-004
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-2025A-Q-140-739-003
+PREV_EXPTIME:10.0
+ F2 OBJECT S20250602S0124 GS-2025A-Q-140-739-004 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:00:02 
+NEXT_DATALAB:GS-2025A-Q-140-739-005
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-2025A-Q-140-74-003
+PREV_EXPTIME:2.0
+ F2 OBJECT S20250316S0075 GS-2025A-Q-140-75-001 WARNING! ODB exposureTime = 80.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-2025A-Q-140-75-002
+NEXT_EXPTIME:80.0
+
+
+PREV_DATALAB:GS-2025A-Q-140-75-001
+PREV_EXPTIME:80.0
+ F2 OBJECT S20250316S0076 GS-2025A-Q-140-75-002 WARNING! ODB exposureTime = 80.0  and header EXPTIME = 0:00:30 
+NEXT_DATALAB:GS-2025A-Q-140-75-003
+NEXT_EXPTIME:80.0
+
+
+PREV_DATALAB:GS-2025A-Q-142-9-001
+PREV_EXPTIME:10.0
+ GMOS-S OBJECT S20250304S0107 GS-2025A-Q-142-9-002 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:00:20 
+NEXT_DATALAB:GS-2025A-Q-142-14-001
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-2025A-Q-203-3-002
+PREV_EXPTIME:20.0
+ GMOS-S OBJECT S20250329S0198 GS-2025A-Q-203-3-003 WARNING! ODB exposureTime = 1.0  and header EXPTIME = 0:00:02 
+NEXT_DATALAB:GS-2025A-Q-203-4-001
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2025A-Q-215-8-003
+PREV_EXPTIME:60.0
+ GMOS-S OBJECT S20250207S0107 GS-2025A-Q-215-9-001 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:14:07 
+NEXT_DATALAB:GS-2025A-Q-215-9-002
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2025A-Q-215-9-001
+PREV_EXPTIME:60.0
+ GMOS-S OBJECT S20250207S0108 GS-2025A-Q-215-9-002 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:14:07 
+NEXT_DATALAB:GS-2025A-Q-215-9-003
+NEXT_EXPTIME:1.0
+
+
+PREV_DATALAB:GS-2025A-Q-215-9-006
+PREV_EXPTIME:1.0
+ GMOS-S OBJECT S20250207S0113 GS-2025A-Q-215-9-007 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:14:07 
+NEXT_DATALAB:GS-2025A-Q-215-9-008
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2025A-Q-215-9-007
+PREV_EXPTIME:60.0
+ GMOS-S OBJECT S20250207S0114 GS-2025A-Q-215-9-008 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:14:07 
+NEXT_DATALAB:GS-2025A-Q-114-73-001
+NEXT_EXPTIME:['3300.0', '3300.0']
+
+
+PREV_DATALAB:GS-2025A-Q-235-37-001
+PREV_EXPTIME:15.0
+ F2 OBJECT S20250427S0049 GS-2025A-Q-235-37-002 WARNING! ODB exposureTime = 15.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-235-37-003
+NEXT_EXPTIME:15.0
+
+
+PREV_DATALAB:GS-2025A-Q-235-37-002
+PREV_EXPTIME:15.0
+ F2 OBJECT S20250427S0050 GS-2025A-Q-235-37-003 WARNING! ODB exposureTime = 15.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-235-37-005
+NEXT_EXPTIME:15.0
+
+
+PREV_DATALAB:GS-2025A-Q-235-37-003
+PREV_EXPTIME:15.0
+ F2 OBJECT S20250427S0051 GS-2025A-Q-235-37-005 WARNING! ODB exposureTime = 15.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-235-37-006
+NEXT_EXPTIME:15.0
+
+
+PREV_DATALAB:GS-2025A-Q-235-37-005
+PREV_EXPTIME:15.0
+ F2 OBJECT S20250427S0052 GS-2025A-Q-235-37-006 WARNING! ODB exposureTime = 15.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-235-37-007
+NEXT_EXPTIME:15.0
+
+
+PREV_DATALAB:GS-2025A-Q-235-37-006
+PREV_EXPTIME:15.0
+ F2 OBJECT S20250427S0053 GS-2025A-Q-235-37-007 WARNING! ODB exposureTime = 15.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-235-37-008
+NEXT_EXPTIME:15.0
+
+
+PREV_DATALAB:GS-2025A-Q-235-37-007
+PREV_EXPTIME:15.0
+ F2 OBJECT S20250427S0054 GS-2025A-Q-235-37-008 WARNING! ODB exposureTime = 15.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-235-37-009
+NEXT_EXPTIME:15.0
+
+
+PREV_DATALAB:GS-2025A-Q-237-14-005
+PREV_EXPTIME:1000.0
+ F2 OBJECT S20250427S0048 GS-2025A-Q-235-37-001 WARNING! ODB exposureTime = 15.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-235-37-002
+NEXT_EXPTIME:15.0
+
+
+PREV_DATALAB:GS-2025A-Q-307-15-003
+PREV_EXPTIME:2.0
+ F2 OBJECT S20250316S0094 GS-2025A-Q-307-16-001 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-2025A-Q-307-16-002
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2025A-Q-310-3-003
+PREV_EXPTIME:2.0
+ GMOS-S OBJECT S20250326S0055 GS-2025A-Q-310-4-001 WARNING! ODB exposureTime = 240.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2025A-Q-310-4-002
+NEXT_EXPTIME:4.0
+
+
+PREV_DATALAB:GS-2025A-Q-318-53-003
+PREV_EXPTIME:2.0
+ F2 OBJECT S20250208S0037 GS-2025A-Q-318-54-001 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:22 
+NEXT_DATALAB:GS-2025A-Q-318-54-002
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2025A-Q-318-54-001
+PREV_EXPTIME:8.0
+ F2 OBJECT S20250208S0038 GS-2025A-Q-318-54-002 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:15 
+NEXT_DATALAB:GS-2025A-Q-318-54-003
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2025A-Q-318-54-002
+PREV_EXPTIME:8.0
+ F2 OBJECT S20250208S0039 GS-2025A-Q-318-54-003 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:15 
+NEXT_DATALAB:GS-2025A-Q-318-54-004
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2025A-Q-318-54-003
+PREV_EXPTIME:8.0
+ F2 OBJECT S20250208S0040 GS-2025A-Q-318-54-004 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:15 
+NEXT_DATALAB:GS-2025A-Q-318-54-005
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2025A-Q-318-54-004
+PREV_EXPTIME:8.0
+ F2 OBJECT S20250208S0041 GS-2025A-Q-318-54-005 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-318-54-006
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2025A-Q-318-54-005
+PREV_EXPTIME:8.0
+ F2 OBJECT S20250208S0042 GS-2025A-Q-318-54-006 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-318-54-007
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2025A-Q-318-54-006
+PREV_EXPTIME:8.0
+ F2 OBJECT S20250208S0043 GS-2025A-Q-318-54-007 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-2025A-Q-318-54-008
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2025A-Q-318-54-007
+PREV_EXPTIME:8.0
+ F2 OBJECT S20250208S0044 GS-2025A-Q-318-54-008 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-2025A-Q-318-54-009
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2025A-Q-320-70-003
+PREV_EXPTIME:2.0
+ F2 OBJECT S20250315S0029 GS-2025A-Q-320-71-001 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-320-71-002
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2025A-Q-320-71-001
+PREV_EXPTIME:20.0
+ F2 OBJECT S20250315S0030 GS-2025A-Q-320-71-002 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-320-71-003
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2025A-Q-320-71-002
+PREV_EXPTIME:20.0
+ F2 OBJECT S20250315S0031 GS-2025A-Q-320-71-003 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-320-71-004
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2025A-Q-320-71-003
+PREV_EXPTIME:20.0
+ F2 OBJECT S20250315S0032 GS-2025A-Q-320-71-004 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-320-71-005
+NEXT_EXPTIME:90.0
+
+
+PREV_DATALAB:GS-2025A-Q-323-35-003
+PREV_EXPTIME:2.0
+ F2 OBJECT S20250112S0033 GS-2025A-Q-323-36-001 WARNING! ODB exposureTime = 3.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-2025A-Q-323-36-002
+NEXT_EXPTIME:3.0
+
+
+PREV_DATALAB:GS-2025A-Q-323-37-003
+PREV_EXPTIME:5.0
+ F2 OBJECT S20250112S0051 GS-2025A-Q-323-38-001 WARNING! ODB exposureTime = 25.0  and header EXPTIME = 0:00:50 
+NEXT_DATALAB:GS-2025A-Q-323-38-002
+NEXT_EXPTIME:25.0
+
+
+PREV_DATALAB:GS-2025A-Q-323-38-001
+PREV_EXPTIME:25.0
+ F2 OBJECT S20250112S0052 GS-2025A-Q-323-38-002 WARNING! ODB exposureTime = 25.0  and header EXPTIME = 0:00:50 
+NEXT_DATALAB:GS-2025A-Q-323-38-003
+NEXT_EXPTIME:25.0
+
+
+PREV_DATALAB:GS-2025A-Q-323-38-002
+PREV_EXPTIME:25.0
+ F2 OBJECT S20250112S0053 GS-2025A-Q-323-38-003 WARNING! ODB exposureTime = 25.0  and header EXPTIME = 0:00:50 
+NEXT_DATALAB:GS-2025A-Q-323-38-004
+NEXT_EXPTIME:25.0
+
+
+PREV_DATALAB:GS-2025A-Q-323-38-003
+PREV_EXPTIME:25.0
+ F2 OBJECT S20250112S0054 GS-2025A-Q-323-38-004 WARNING! ODB exposureTime = 25.0  and header EXPTIME = 0:00:50 
+NEXT_DATALAB:GS-2025A-Q-323-38-005
+NEXT_EXPTIME:25.0
+
+
+PREV_DATALAB:GS-2025A-Q-323-38-004
+PREV_EXPTIME:25.0
+ F2 OBJECT S20250112S0055 GS-2025A-Q-323-38-005 WARNING! ODB exposureTime = 25.0  and header EXPTIME = 0:00:50 
+NEXT_DATALAB:GS-2025A-Q-323-38-006
+NEXT_EXPTIME:25.0
+
+
+PREV_DATALAB:GS-2025A-Q-323-38-005
+PREV_EXPTIME:25.0
+ F2 OBJECT S20250112S0056 GS-2025A-Q-323-38-006 WARNING! ODB exposureTime = 25.0  and header EXPTIME = 0:00:50 
+NEXT_DATALAB:GS-2025A-Q-323-38-007
+NEXT_EXPTIME:25.0
+
+
+PREV_DATALAB:GS-2025A-Q-323-38-006
+PREV_EXPTIME:25.0
+ F2 OBJECT S20250112S0057 GS-2025A-Q-323-38-007 WARNING! ODB exposureTime = 25.0  and header EXPTIME = 0:00:50 
+NEXT_DATALAB:GS-2025A-Q-323-38-008
+NEXT_EXPTIME:25.0
+
+
+PREV_DATALAB:GS-2025A-Q-323-38-007
+PREV_EXPTIME:25.0
+ F2 OBJECT S20250112S0058 GS-2025A-Q-323-38-008 WARNING! ODB exposureTime = 25.0  and header EXPTIME = 0:00:50 
+NEXT_DATALAB:GS-2025A-Q-323-38-009
+NEXT_EXPTIME:25.0
+
+
+PREV_DATALAB:GS-2025A-Q-323-38-024
+PREV_EXPTIME:25.0
+ F2 FLAT S20250112S0075 GS-2025A-Q-323-38-025 WARNING! ODB exposureTime = 16.0  and header EXPTIME = 0:03:00 
+NEXT_DATALAB:GS-2025A-Q-323-38-026
+NEXT_EXPTIME:180.0
+
+
+PREV_DATALAB:GS-2025A-Q-325-25-001
+PREV_EXPTIME:10.0
+ GMOS-S OBJECT S20250409S0432 GS-2025A-Q-325-25-002 WARNING! ODB exposureTime = 1.0  and header EXPTIME = 0:00:08 
+NEXT_DATALAB:GS-2025A-Q-325-25-003
+NEXT_EXPTIME:1.0
+
+
+PREV_DATALAB:GS-2025A-Q-325-25-002
+PREV_EXPTIME:1.0
+ GMOS-S OBJECT S20250409S0433 GS-2025A-Q-325-25-003 WARNING! ODB exposureTime = 1.0  and header EXPTIME = 0:00:08 
+NEXT_DATALAB:GS-2025A-Q-325-25-004
+NEXT_EXPTIME:1.0
+
+
+PREV_DATALAB:GS-2025A-Q-327-9-003
+PREV_EXPTIME:['1800.0', '1800.0']
+ GHOST OBJECT S20250331S0006 GS-2025A-Q-327-13-001 WARNING! ODB redExposureTime = 600.0  and header REDEXPT = 0:30:00 ODB blueExposureTime = 600.0  and header BLUEEXPT = 0:30:00 
+
+
+
+PREV_DATALAB:GS-2025A-Q-402-59-006
+PREV_EXPTIME:3.0
+ GMOS-S OBJECT S20250521S0201 GS-2025A-Q-402-59-007 WARNING! ODB exposureTime = 950.0  and header EXPTIME = 0:00:20 
+NEXT_DATALAB:GS-2025A-Q-402-59-008
+NEXT_EXPTIME:950.0
+
+
+PREV_DATALAB:GS-2025A-Q-404-20-041
+PREV_EXPTIME:9.0
+ F2 FLAT S20250412S0154 GS-2025A-Q-404-20-042 WARNING! ODB exposureTime = 9.0  and header EXPTIME = 0:01:20 
+
+
+
+PREV_DATALAB:GS-2025A-Q-404-38-039
+PREV_EXPTIME:60.0
+ F2 OBJECT S20250419S0086 GS-2025A-Q-404-38-040 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:09 
+NEXT_DATALAB:GS-2025A-Q-404-38-041
+NEXT_EXPTIME:9.0
+
+
+PREV_DATALAB:GS-2025A-Q-404-76-007
+PREV_EXPTIME:150.0
+ F2 OBJECT S20250526S0067 GS-2025A-Q-404-76-008 WARNING! ODB exposureTime = 150.0  and header EXPTIME = 0:00:06 
+NEXT_DATALAB:GS-2025A-Q-404-76-009
+NEXT_EXPTIME:6.0
+
+
+PREV_DATALAB:GS-2025A-Q-405-3-003
+PREV_EXPTIME:2.0
+ GMOS-S OBJECT S20250606S0556 GS-2025A-Q-405-4-001 WARNING! ODB exposureTime = 120.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2025A-Q-405-4-002
+NEXT_EXPTIME:120.0
+
+
+PREV_DATALAB:GS-2025A-Q-407-10-001
+PREV_EXPTIME:30.0
+ GMOS-S OBJECT S20250331S0031 GS-2025A-Q-407-10-002 WARNING! ODB exposureTime = 30.0  and header EXPTIME = 0:02:30 
+NEXT_DATALAB:GS-2025A-Q-407-10-003
+NEXT_EXPTIME:30.0
+
+
+PREV_DATALAB:GS-2025A-Q-407-10-002
+PREV_EXPTIME:30.0
+ GMOS-S OBJECT S20250331S0033 GS-2025A-Q-407-10-003 WARNING! ODB exposureTime = 30.0  and header EXPTIME = 0:01:15 
+NEXT_DATALAB:GS-2025A-Q-407-10-004
+NEXT_EXPTIME:30.0
+
+
+PREV_DATALAB:GS-2025A-Q-407-7-003
+PREV_EXPTIME:10.0
+ GMOS-S OBJECT S20250331S0091 GS-2025A-Q-407-8-001 WARNING! ODB exposureTime = 1200.0  and header EXPTIME = 0:10:01 
+NEXT_DATALAB:GS-2025A-Q-407-8-004
+NEXT_EXPTIME:2.0
+
+
+PREV_DATALAB:GS-2025A-Q-407-9-003
+PREV_EXPTIME:2.0
+ GMOS-S OBJECT S20250331S0029 GS-2025A-Q-407-10-001 WARNING! ODB exposureTime = 30.0  and header EXPTIME = 0:05:00 
+NEXT_DATALAB:GS-2025A-Q-407-10-002
+NEXT_EXPTIME:30.0
+
+
+PREV_DATALAB:GS-2025A-Q-415-26-007
+PREV_EXPTIME:80.0
+ F2 OBJECT S20250605S0530 GS-2025A-Q-415-27-001 WARNING! ODB exposureTime = 2.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-415-27-002
+NEXT_EXPTIME:2.0
+
+
+PREV_DATALAB:GS-2025A-Q-415-27-001
+PREV_EXPTIME:2.0
+ F2 OBJECT S20250605S0531 GS-2025A-Q-415-27-002 WARNING! ODB exposureTime = 2.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-415-27-003
+NEXT_EXPTIME:2.0
+
+
+PREV_DATALAB:GS-2025A-Q-415-29-003
+PREV_EXPTIME:5.0
+ F2 OBJECT S20250606S0564 GS-2025A-Q-415-30-001 WARNING! ODB exposureTime = 15.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-2025A-Q-415-30-005
+NEXT_EXPTIME:15.0
+
+
+PREV_DATALAB:GS-2025A-Q-415-30-011
+PREV_EXPTIME:80.0
+ F2 OBJECT S20250606S0572 GS-2025A-Q-415-31-001 WARNING! ODB exposureTime = 5.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-415-31-002
+NEXT_EXPTIME:5.0
+
+
+PREV_DATALAB:GS-2025A-Q-415-31-001
+PREV_EXPTIME:5.0
+ F2 OBJECT S20250606S0573 GS-2025A-Q-415-31-002 WARNING! ODB exposureTime = 5.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2025A-Q-415-31-003
+NEXT_EXPTIME:5.0
+
+
+PREV_DATALAB:GS-2025A-Q-417-19-002
+PREV_EXPTIME:20.0
+ GMOS-S OBJECT S20250526S0110 GS-2025A-Q-417-19-003 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:00:30 
+NEXT_DATALAB:GS-2025A-Q-417-19-004
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-2025A-Q-419-11-001
+PREV_EXPTIME:10.0
+ GMOS-S OBJECT S20250606S0606 GS-2025A-Q-419-11-002 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:00:20 
+NEXT_DATALAB:GS-2025A-Q-405-23-001
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2025A-Q-420-34-003
+PREV_EXPTIME:5.0
+ F2 OBJECT S20250606S0111 GS-2025A-Q-420-35-001 WARNING! ODB exposureTime = 5.0  and header EXPTIME = 0:00:15 
+NEXT_DATALAB:GS-2025A-Q-420-35-002
+NEXT_EXPTIME:5.0
+
+
+PREV_DATALAB:GS-2025A-Q-420-35-001
+PREV_EXPTIME:5.0
+ F2 OBJECT S20250606S0112 GS-2025A-Q-420-35-002 WARNING! ODB exposureTime = 5.0  and header EXPTIME = 0:00:07 
+NEXT_DATALAB:GS-2025A-Q-420-35-003
+NEXT_EXPTIME:5.0
+
+
+PREV_DATALAB:GS-2025A-Q-420-36-001
+PREV_EXPTIME:8.0
+ F2 OBJECT S20250606S0122 GS-2025A-Q-420-36-002 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:13 
+NEXT_DATALAB:GS-2025A-Q-420-36-003
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2025A-Q-420-37-012
+PREV_EXPTIME:150.0
+ F2 FLAT S20250606S0140 GS-2025A-Q-420-37-013 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:40 
+NEXT_DATALAB:GS-2025A-Q-420-37-014
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2025A-Q-420-37-015
+PREV_EXPTIME:40.0
+ F2 OBJECT S20250606S0143 GS-2025A-Q-303-151-001 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:00:14 
+NEXT_DATALAB:GS-2025A-Q-303-151-002
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-2025A-Q-420-48-007
+PREV_EXPTIME:40.0
+ F2 OBJECT S20250606S0121 GS-2025A-Q-420-36-001 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:13 
+NEXT_DATALAB:GS-2025A-Q-420-36-002
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-CAL20250109-1-035
+PREV_EXPTIME:116.0
+ GMOS-S OBJECT S20250109S0041 GS-2024B-Q-230-7-001 WARNING! ODB exposureTime = 30.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2024B-Q-230-7-002
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-CAL20250112-1-011
+PREV_EXPTIME:0.0
+ F2 DARK S20250112S0106 GS-CAL20250112-2-015 WARNING! ODB exposureTime = 50.0  and header EXPTIME = 0:03:20 
+NEXT_DATALAB:GS-CAL20250112-1-012
+NEXT_EXPTIME:0.0
+
+
+PREV_DATALAB:GS-CAL20250412-1-020
+PREV_EXPTIME:7.0
+ F2 DARK S20250412S0880 GS-CAL20250412-1-021 WARNING! ODB exposureTime = 7.0  and header EXPTIME = 0:00:09 
+NEXT_DATALAB:GS-CAL20250412-1-022
+NEXT_EXPTIME:9.0
+
+
+PREV_DATALAB:GS-ENG20250119-1-006
+PREV_EXPTIME:30.0
+ F2 OBJECT S20250119S0026 GS-ENG20250119-7-005 WARNING! ODB exposureTime = 7.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-ENG20250119-7-006
+NEXT_EXPTIME:7.0
+
+
+PREV_DATALAB:GS-ENG20250331-2-001
+PREV_EXPTIME:['0.0', '0.0']
+ GHOST OBJECT S20250331S0009 GS-2025A-Q-327-13-002 WARNING! ODB redExposureTime = 600.0  and header REDEXPT = 0:30:00 ODB blueExposureTime = 600.0  and header BLUEEXPT = 0:30:00 
+NEXT_DATALAB:GS-2025A-Q-240-75-001
+NEXT_EXPTIME:10.0
+
+
+Day_time:
+
+
+
+F2 DARK S20250114S0007 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:18 Smaller than expected by -0:00:15 S20250114S0007 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 DARK S20250114S0009 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:19 Smaller than expected by -0:00:16 S20250114S0009 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 DARK S20250114S0301 keyword EXPTIME = 0:02:00 but UTEND - UTSTART - readout_time is 0:00:38 Bigger than expected by 0:01:22 
+
+
+F2 DARK S20250118S0473 keyword EXPTIME = 0:00:25 but UTEND - UTSTART - readout_time is 0:03:19 Smaller than expected by -0:02:54 
+
+
+F2 DARK S20250123S0016 keyword EXPTIME = 0:02:00 but UTEND - UTSTART - readout_time is 0:00:11 Bigger than expected by 0:01:49 S20250123S0016 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 DARK S20250128S0105 keyword EXPTIME = 0:00:20 but UTEND - UTSTART - readout_time is 0:00:05 Bigger than expected by 0:00:15 
+
+
+F2 DARK S20250128S0135 keyword EXPTIME = 0:01:00 but UTEND - UTSTART - readout_time is 0:00:45 Bigger than expected by 0:00:15 
+
+
+F2 DARK S20250130S0014 keyword EXPTIME = 0:02:00 but UTEND - UTSTART - readout_time is 0:01:45 Bigger than expected by 0:00:15 
+
+
+F2 DARK S20250201S0285 keyword EXPTIME = 0:00:16 but UTEND - UTSTART - readout_time is 0:00:01 Bigger than expected by 0:00:15 
+
+
+F2 DARK S20250201S0409 keyword EXPTIME = 0:01:15 but UTEND - UTSTART - readout_time is 0:00:39 Bigger than expected by 0:00:36 
+
+
+F2 DARK S20250201S0449 keyword EXPTIME = 0:01:20 but UTEND - UTSTART - readout_time is 0:01:05 Bigger than expected by 0:00:15 
+
+
+F2 DARK S20250201S0475 keyword EXPTIME = 0:03:00 but UTEND - UTSTART - readout_time is 0:02:45 Bigger than expected by 0:00:15 
+
+
+F2 DARK S20250301S0002 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:14 S20250301S0002 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 DARK S20250301S0016 keyword EXPTIME = 0:02:00 but UTEND - UTSTART - readout_time is 0:00:11 Bigger than expected by 0:01:49 S20250301S0016 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 DARK S20250311S0010 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:19 Smaller than expected by -0:00:16 S20250311S0010 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 DARK S20250311S0011 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:19 Smaller than expected by -0:00:16 S20250311S0011 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 DARK S20250311S0081 keyword EXPTIME = 0:00:04 but UTEND - UTSTART - readout_time is 0:00:19 Smaller than expected by -0:00:15 S20250311S0081 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 DARK S20250311S0084 keyword EXPTIME = 0:00:04 but UTEND - UTSTART - readout_time is 0:00:19 Smaller than expected by -0:00:15 S20250311S0084 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 DARK S20250311S0085 keyword EXPTIME = 0:00:04 but UTEND - UTSTART - readout_time is 0:00:18 Smaller than expected by -0:00:14 S20250311S0085 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 DARK S20250311S0090 keyword EXPTIME = 0:00:05 but UTEND - UTSTART - readout_time is 0:00:19 Smaller than expected by -0:00:14 S20250311S0090 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 DARK S20250311S0131 keyword EXPTIME = 0:01:00 but UTEND - UTSTART - readout_time is 0:00:45 Bigger than expected by 0:00:15 
+
+
+F2 DARK S20250314S0010 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:18 Smaller than expected by -0:00:15 S20250314S0010 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 DARK S20250314S0011 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:14 S20250314S0011 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 DARK S20250315S0264 keyword EXPTIME = 0:01:20 but UTEND - UTSTART - readout_time is 0:01:05 Bigger than expected by 0:00:15 
+
+
+F2 DARK S20250323S0326 keyword EXPTIME = 0:00:40 but UTEND - UTSTART - readout_time is 0:00:25 Bigger than expected by 0:00:15 
+
+
+F2 DARK S20250326S0014 keyword EXPTIME = 0:02:00 but UTEND - UTSTART - readout_time is 0:00:12 Bigger than expected by 0:01:48 S20250326S0014 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 DARK S20250330S0170 keyword EXPTIME = 0:00:30 but UTEND - UTSTART - readout_time is 0:00:10 Bigger than expected by 0:00:20 
+
+
+F2 DARK S20250330S0245 keyword EXPTIME = 0:01:20 but UTEND - UTSTART - readout_time is 0:01:05 Bigger than expected by 0:00:15 
+
+
+F2 DARK S20250331S0134 keyword EXPTIME = 0:03:00 but UTEND - UTSTART - readout_time is 0:02:45 Bigger than expected by 0:00:15 
+
+
+F2 DARK S20250412S1027 keyword EXPTIME = 0:01:30 but UTEND - UTSTART - readout_time is 0:01:15 Bigger than expected by 0:00:15 
+
+
+F2 DARK S20250417S0020 keyword EXPTIME = 0:02:00 but UTEND - UTSTART - readout_time is 0:01:45 Bigger than expected by 0:00:15 
+
+
+F2 DARK S20250418S0013 keyword EXPTIME = 0:02:00 but UTEND - UTSTART - readout_time is 0:00:12 Bigger than expected by 0:01:48 S20250418S0013 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 DARK S20250425S0018 keyword EXPTIME = 0:02:00 but UTEND - UTSTART - readout_time is 0:01:45 Bigger than expected by 0:00:15 
+
+
+F2 DARK S20250426S0085 keyword EXPTIME = 0:00:30 but UTEND - UTSTART - readout_time is 0:00:14 Bigger than expected by 0:00:16 
+
+
+F2 DARK S20250426S0110 keyword EXPTIME = 0:01:20 but UTEND - UTSTART - readout_time is 0:01:05 Bigger than expected by 0:00:15 
+
+
+F2 DARK S20250507S0015 keyword EXPTIME = 0:02:00 but UTEND - UTSTART - readout_time is 0:00:12 Bigger than expected by 0:01:48 S20250507S0015 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 DARK S20250507S0034 keyword EXPTIME = 0:02:00 but UTEND - UTSTART - readout_time is 0:00:11 Bigger than expected by 0:01:49 S20250507S0034 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 DARK S20250529S0011 keyword EXPTIME = 0:02:00 but UTEND - UTSTART - readout_time is 0:00:12 Bigger than expected by 0:01:48 S20250529S0011 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 DARK S20250531S0439 keyword EXPTIME = 0:01:15 but UTEND - UTSTART - readout_time is 0:00:45 Bigger than expected by 0:00:30 
+
+
+F2 DARK S20250531S0460 keyword EXPTIME = 0:03:00 but UTEND - UTSTART - readout_time is 0:02:00 Bigger than expected by 0:01:00 
+
+
+F2 DARK S20250607S0796 keyword EXPTIME = 0:01:00 but UTEND - UTSTART - readout_time is 0:00:29 Bigger than expected by 0:00:31 
+
+
+F2 DARK S20250612S0012 keyword EXPTIME = 0:02:00 but UTEND - UTSTART - readout_time is 0:00:12 Bigger than expected by 0:01:48 S20250612S0012 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250113S0318 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:18 Smaller than expected by -0:00:15 S20250113S0318 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250113S0322 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:14 S20250113S0322 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250113S0325 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:14 S20250113S0325 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250113S0326 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:19 Smaller than expected by -0:00:16 S20250113S0326 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250114S0041 keyword EXPTIME = 0:00:02 but UTEND - UTSTART - readout_time is 0:00:19 Smaller than expected by -0:00:17 S20250114S0041 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250114S0043 keyword EXPTIME = 0:00:02 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:15 S20250114S0043 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250114S0044 keyword EXPTIME = 0:00:02 but UTEND - UTSTART - readout_time is 0:00:18 Smaller than expected by -0:00:16 S20250114S0044 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250114S0046 keyword EXPTIME = 0:00:02 but UTEND - UTSTART - readout_time is 0:00:18 Smaller than expected by -0:00:16 S20250114S0046 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250114S0049 keyword EXPTIME = 0:00:02 but UTEND - UTSTART - readout_time is 0:00:18 Smaller than expected by -0:00:16 S20250114S0049 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250114S0058 keyword EXPTIME = 0:00:02 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:15 S20250114S0058 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250122S0032 keyword EXPTIME = 0:01:00 but UTEND - UTSTART - readout_time is 0:00:44 Bigger than expected by 0:00:16 
+
+
+F2 FLAT S20250122S0317 keyword EXPTIME = 0:00:13 but UTEND - UTSTART - readout_time is 0:00:28 Smaller than expected by -0:00:15 
+
+
+F2 FLAT S20250124S0021 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:01:48 Smaller than expected by -0:01:45 
+
+
+F2 FLAT S20250205S0017 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:14 S20250205S0017 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250206S0023 keyword EXPTIME = 0:01:20 but UTEND - UTSTART - readout_time is 0:01:04 Bigger than expected by 0:00:16 
+
+
+F2 FLAT S20250215S0022 keyword EXPTIME = 0:02:00 but UTEND - UTSTART - readout_time is 0:01:45 Bigger than expected by 0:00:15 
+
+
+F2 FLAT S20250219S0028 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:01:48 Smaller than expected by -0:01:45 
+
+
+F2 FLAT S20250301S0013 keyword EXPTIME = 0:02:00 but UTEND - UTSTART - readout_time is 0:01:44 Bigger than expected by 0:00:16 
+
+
+F2 FLAT S20250305S0137 keyword EXPTIME = 0:01:00 but UTEND - UTSTART - readout_time is 0:00:44 Bigger than expected by 0:00:16 
+
+
+F2 FLAT S20250310S0213 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:14 S20250310S0213 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250310S0214 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:19 Smaller than expected by -0:00:16 S20250310S0214 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250310S0215 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:18 Smaller than expected by -0:00:15 S20250310S0215 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250310S0216 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:19 Smaller than expected by -0:00:16 S20250310S0216 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250310S0217 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:14 S20250310S0217 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250310S0221 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:19 Smaller than expected by -0:00:16 S20250310S0221 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250310S0239 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:19 Smaller than expected by -0:00:16 S20250310S0239 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250310S0240 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:14 S20250310S0240 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250310S0243 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:19 Smaller than expected by -0:00:16 S20250310S0243 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250310S0248 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:14 S20250310S0248 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250310S0252 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:14 S20250310S0252 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250311S0016 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:14 S20250311S0016 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250311S0033 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:14 S20250311S0033 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250311S0034 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:14 S20250311S0034 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250311S0035 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:18 Smaller than expected by -0:00:15 S20250311S0035 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250311S0038 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:18 Smaller than expected by -0:00:15 S20250311S0038 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250311S0041 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:19 Smaller than expected by -0:00:16 S20250311S0041 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250311S0042 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:19 Smaller than expected by -0:00:16 S20250311S0042 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250311S0045 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:18 Smaller than expected by -0:00:15 S20250311S0045 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250311S0049 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:18 Smaller than expected by -0:00:15 S20250311S0049 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250311S0053 keyword EXPTIME = 0:01:00 but UTEND - UTSTART - readout_time is 0:00:45 Bigger than expected by 0:00:15 
+
+
+F2 FLAT S20250311S0069 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:18 Smaller than expected by -0:00:15 S20250311S0069 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250311S0072 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:18 Smaller than expected by -0:00:15 S20250311S0072 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250311S0076 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:19 Smaller than expected by -0:00:16 S20250311S0076 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250311S0077 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:14 S20250311S0077 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250311S0079 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:18 Smaller than expected by -0:00:15 S20250311S0079 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250312S0016 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:14 S20250312S0016 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250314S0018 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:23 Smaller than expected by -0:00:20 
+
+
+F2 FLAT S20250329S0027 keyword EXPTIME = 0:01:00 but UTEND - UTSTART - readout_time is 0:00:45 Bigger than expected by 0:00:15 
+
+
+F2 FLAT S20250408S0002 keyword EXPTIME = 0:01:00 but UTEND - UTSTART - readout_time is 0:00:45 Bigger than expected by 0:00:15 
+
+
+F2 FLAT S20250409S0479 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:14 S20250409S0479 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250411S0030 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:00:17 Smaller than expected by -0:00:14 S20250411S0030 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 FLAT S20250424S0015 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:01:48 Smaller than expected by -0:01:45 
+
+
+F2 FLAT S20250507S0025 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:01:48 Smaller than expected by -0:01:45 
+
+
+F2 FLAT S20250606S0013 keyword EXPTIME = 0:00:03 but UTEND - UTSTART - readout_time is 0:01:47 Smaller than expected by -0:01:44 
+
+
+F2 S20250109S0062 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250114S0194 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250114S0308 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250114S0313 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250114S0321 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250116S0027 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250118S0137 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250118S0152 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250118S0159 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250118S0198 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250120S0288 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250121S0176 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250123S0016 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250125S0176 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250128S0027 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250130S0227 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250131S0161 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250209S0269 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250209S0280 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250209S0281 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250211S0034 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250213S0145 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250213S0157 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250213S0337 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250214S0017 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250214S0309 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250215S0093 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250218S0046 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250220S0014 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250221S0023 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250221S0087 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250223S0125 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250223S0133 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250223S0140 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250223S0172 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250223S0187 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250301S0016 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250308S0207 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250309S0206 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250311S0091 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250312S0010 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250315S0115 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250317S0445 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250318S0277 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250318S0278 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250319S0320 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250322S0010 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250322S0386 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250326S0014 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250327S0020 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250329S0240 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250401S0011 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250406S0177 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250408S0009 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250409S0484 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250412S0761 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250412S0880 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250414S0181 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250415S0573 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250417S0252 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250508S0320 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250508S0386 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250508S0432 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250521S0217 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250524S0234 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250524S0361 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250530S0145 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250531S0261 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250531S0277 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+F2 S20250606S0639 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+GMOS-S OBJECT S20250528S0366 keyword EXPTIME = 0:00:45 but UTEND - UTSTART - readout_time is 0:02:46 Smaller than expected by -0:02:01 
+
+
+GMOS-S OBJECT S20250604S0660 keyword EXPTIME = 0:00:21 but UTEND - UTSTART - readout_time is 0:00:43 Smaller than expected by -0:00:22 
+
+
+GMOS-S OBJECT S20250604S0663 keyword EXPTIME = 0:00:21 but UTEND - UTSTART - readout_time is 0:00:36 Smaller than expected by -0:00:15 
+
+
+PREV_DATALAB:GS-2024B-ENG-222-20-010
+PREV_EXPTIME:2.0
+ F2 FLAT S20250114S0050 GS-2024B-ENG-222-20-011 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:02 
+NEXT_DATALAB:GS-2024B-ENG-222-20-012
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2024B-ENG-222-20-011
+PREV_EXPTIME:8.0
+ F2 FLAT S20250114S0051 GS-2024B-ENG-222-20-012 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:02 
+NEXT_DATALAB:GS-2024B-ENG-222-20-013
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2024B-ENG-222-21-001
+PREV_EXPTIME:2.0
+ F2 FLAT S20250114S0058 GS-2024B-ENG-222-21-006 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:02 
+NEXT_DATALAB:GS-2024B-ENG-222-21-007
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2024B-ENG-222-21-006
+PREV_EXPTIME:8.0
+ F2 FLAT S20250114S0059 GS-2024B-ENG-222-21-007 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:02 
+NEXT_DATALAB:GS-2024B-ENG-222-21-008
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2024B-ENG-222-21-007
+PREV_EXPTIME:8.0
+ F2 FLAT S20250114S0060 GS-2024B-ENG-222-21-008 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:04 
+NEXT_DATALAB:GS-2024B-ENG-222-21-009
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-001
+PREV_EXPTIME:8.0
+ F2 FLAT S20250122S0298 GS-2024B-ENG-222-26-002 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:50 
+NEXT_DATALAB:GS-2024B-ENG-222-26-003
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-002
+PREV_EXPTIME:8.0
+ F2 FLAT S20250122S0299 GS-2024B-ENG-222-26-003 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:20 
+NEXT_DATALAB:GS-2024B-ENG-222-26-004
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-003
+PREV_EXPTIME:8.0
+ F2 FLAT S20250122S0300 GS-2024B-ENG-222-26-004 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:12 
+NEXT_DATALAB:GS-2024B-ENG-222-26-005
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-004
+PREV_EXPTIME:8.0
+ F2 FLAT S20250122S0301 GS-2024B-ENG-222-26-005 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:12 
+NEXT_DATALAB:GS-2024B-ENG-222-26-006
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-005
+PREV_EXPTIME:8.0
+ F2 FLAT S20250122S0302 GS-2024B-ENG-222-26-006 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:11 
+NEXT_DATALAB:GS-2024B-ENG-222-26-007
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-006
+PREV_EXPTIME:8.0
+ F2 FLAT S20250122S0303 GS-2024B-ENG-222-26-007 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-2024B-ENG-222-26-008
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-007
+PREV_EXPTIME:8.0
+ F2 FLAT S20250122S0304 GS-2024B-ENG-222-26-008 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:09 
+NEXT_DATALAB:GS-2024B-ENG-222-26-009
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-009
+PREV_EXPTIME:8.0
+ F2 FLAT S20250122S0306 GS-2024B-ENG-222-26-010 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:00:07 
+NEXT_DATALAB:GS-2024B-ENG-222-26-011
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-011
+PREV_EXPTIME:8.0
+ F2 FLAT S20250122S0311 GS-2024B-ENG-222-26-013 WARNING! ODB exposureTime = 8.1  and header EXPTIME = 0:00:20 
+NEXT_DATALAB:GS-2024B-ENG-222-26-014
+NEXT_EXPTIME:8.1
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-013
+PREV_EXPTIME:8.1
+ F2 FLAT S20250122S0312 GS-2024B-ENG-222-26-014 WARNING! ODB exposureTime = 8.1  and header EXPTIME = 0:00:18 
+NEXT_DATALAB:GS-2024B-ENG-222-26-015
+NEXT_EXPTIME:8.1
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-014
+PREV_EXPTIME:8.1
+ F2 FLAT S20250122S0313 GS-2024B-ENG-222-26-015 WARNING! ODB exposureTime = 8.1  and header EXPTIME = 0:00:17 
+NEXT_DATALAB:GS-2024B-ENG-222-26-016
+NEXT_EXPTIME:8.1
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-015
+PREV_EXPTIME:8.1
+ F2 FLAT S20250122S0314 GS-2024B-ENG-222-26-016 WARNING! ODB exposureTime = 8.1  and header EXPTIME = 0:00:16 
+NEXT_DATALAB:GS-2024B-ENG-222-26-017
+NEXT_EXPTIME:8.1
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-016
+PREV_EXPTIME:8.1
+ F2 FLAT S20250122S0315 GS-2024B-ENG-222-26-017 WARNING! ODB exposureTime = 8.1  and header EXPTIME = 0:00:15 
+NEXT_DATALAB:GS-2024B-ENG-222-26-018
+NEXT_EXPTIME:8.1
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-017
+PREV_EXPTIME:8.1
+ F2 FLAT S20250122S0316 GS-2024B-ENG-222-26-018 WARNING! ODB exposureTime = 8.1  and header EXPTIME = 0:00:14 
+NEXT_DATALAB:GS-2024B-ENG-222-26-019
+NEXT_EXPTIME:8.1
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-018
+PREV_EXPTIME:8.1
+ F2 FLAT S20250122S0317 GS-2024B-ENG-222-26-019 WARNING! ODB exposureTime = 8.1  and header EXPTIME = 0:00:13 
+NEXT_DATALAB:GS-2024B-ENG-222-26-020
+NEXT_EXPTIME:8.1
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-019
+PREV_EXPTIME:8.1
+ F2 FLAT S20250122S0324 GS-2024B-ENG-222-26-020 WARNING! ODB exposureTime = 8.1  and header EXPTIME = 0:00:14 
+
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-021
+PREV_EXPTIME:8.1
+ F2 FLAT S20250123S0026 GS-2024B-ENG-222-26-022 WARNING! ODB exposureTime = 8.1  and header EXPTIME = 0:00:08 
+NEXT_DATALAB:GS-2024B-ENG-222-26-023
+NEXT_EXPTIME:8.1
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-022
+PREV_EXPTIME:8.1
+ F2 FLAT S20250123S0027 GS-2024B-ENG-222-26-023 WARNING! ODB exposureTime = 8.1  and header EXPTIME = 0:00:08 
+NEXT_DATALAB:GS-2024B-ENG-222-26-025
+NEXT_EXPTIME:6.9
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-023
+PREV_EXPTIME:8.1
+ F2 FLAT S20250123S0028 GS-2024B-ENG-222-26-025 WARNING! ODB exposureTime = 6.9  and header EXPTIME = 0:00:02 
+NEXT_DATALAB:GS-2024B-ENG-222-26-026
+NEXT_EXPTIME:6.9
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-025
+PREV_EXPTIME:6.9
+ F2 FLAT S20250123S0029 GS-2024B-ENG-222-26-026 WARNING! ODB exposureTime = 6.9  and header EXPTIME = 0:00:02 
+NEXT_DATALAB:GS-2024B-ENG-222-26-027
+NEXT_EXPTIME:6.9
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-026
+PREV_EXPTIME:6.9
+ F2 FLAT S20250123S0030 GS-2024B-ENG-222-26-027 WARNING! ODB exposureTime = 6.9  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-2024B-ENG-222-26-028
+NEXT_EXPTIME:6.9
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-027
+PREV_EXPTIME:6.9
+ F2 FLAT S20250123S0031 GS-2024B-ENG-222-26-028 WARNING! ODB exposureTime = 6.9  and header EXPTIME = 0:00:04 
+NEXT_DATALAB:GS-2024B-ENG-222-26-029
+NEXT_EXPTIME:6.9
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-028
+PREV_EXPTIME:6.9
+ F2 FLAT S20250123S0032 GS-2024B-ENG-222-26-029 WARNING! ODB exposureTime = 6.9  and header EXPTIME = 0:00:04 
+NEXT_DATALAB:GS-2024B-ENG-222-26-030
+NEXT_EXPTIME:6.9
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-029
+PREV_EXPTIME:6.9
+ F2 FLAT S20250123S0033 GS-2024B-ENG-222-26-030 WARNING! ODB exposureTime = 6.9  and header EXPTIME = 0:00:02 
+NEXT_DATALAB:GS-2024B-ENG-222-26-031
+NEXT_EXPTIME:6.9
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-030
+PREV_EXPTIME:6.9
+ F2 FLAT S20250123S0034 GS-2024B-ENG-222-26-031 WARNING! ODB exposureTime = 6.9  and header EXPTIME = 0:00:02 
+NEXT_DATALAB:GS-2024B-ENG-222-26-032
+NEXT_EXPTIME:6.9
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-031
+PREV_EXPTIME:6.9
+ F2 FLAT S20250123S0035 GS-2024B-ENG-222-26-032 WARNING! ODB exposureTime = 6.9  and header EXPTIME = 0:00:02 
+NEXT_DATALAB:GS-2024B-ENG-222-26-033
+NEXT_EXPTIME:6.9
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-032
+PREV_EXPTIME:6.9
+ F2 FLAT S20250123S0036 GS-2024B-ENG-222-26-033 WARNING! ODB exposureTime = 6.9  and header EXPTIME = 0:00:02 
+NEXT_DATALAB:GS-2024B-ENG-222-26-034
+NEXT_EXPTIME:6.9
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-033
+PREV_EXPTIME:6.9
+ F2 FLAT S20250123S0037 GS-2024B-ENG-222-26-034 WARNING! ODB exposureTime = 6.9  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-2024B-ENG-222-26-035
+NEXT_EXPTIME:6.9
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-034
+PREV_EXPTIME:6.9
+ F2 FLAT S20250123S0038 GS-2024B-ENG-222-26-035 WARNING! ODB exposureTime = 6.9  and header EXPTIME = 0:00:07 
+NEXT_DATALAB:GS-2024B-ENG-222-26-036
+NEXT_EXPTIME:6.9
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-035
+PREV_EXPTIME:6.9
+ F2 FLAT S20250123S0039 GS-2024B-ENG-222-26-036 WARNING! ODB exposureTime = 6.9  and header EXPTIME = 0:00:06 
+NEXT_DATALAB:GS-2024B-ENG-222-26-037
+NEXT_EXPTIME:6.9
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-036
+PREV_EXPTIME:6.9
+ F2 FLAT S20250123S0040 GS-2024B-ENG-222-26-037 WARNING! ODB exposureTime = 6.9  and header EXPTIME = 0:00:06 
+NEXT_DATALAB:GS-2024B-ENG-222-26-038
+NEXT_EXPTIME:6.9
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-037
+PREV_EXPTIME:6.9
+ F2 FLAT S20250123S0041 GS-2024B-ENG-222-26-038 WARNING! ODB exposureTime = 6.9  and header EXPTIME = 0:00:06 
+NEXT_DATALAB:GS-2024B-ENG-222-26-039
+NEXT_EXPTIME:6.9
+
+
+PREV_DATALAB:GS-2024B-ENG-222-26-038
+PREV_EXPTIME:6.9
+ F2 FLAT S20250123S0042 GS-2024B-ENG-222-26-039 WARNING! ODB exposureTime = 6.9  and header EXPTIME = 0:00:06 
+NEXT_DATALAB:GS-2024B-FT-112-107-001
+NEXT_EXPTIME:180.0
+
+
+PREV_DATALAB:GS-2025A-DD-105-19-001
+PREV_EXPTIME:60.0
+ GMOS-S OBJECT S20250424S0095 GS-2025A-DD-105-19-002 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:30 
+NEXT_DATALAB:GS-2025A-DD-105-19-003
+NEXT_EXPTIME:30.0
+
+
+PREV_DATALAB:GS-2025A-DD-105-19-004
+PREV_EXPTIME:30.0
+ GMOS-S OBJECT S20250424S0098 GS-2025A-DD-105-19-005 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:30 
+NEXT_DATALAB:GS-2025A-DD-105-19-006
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2025A-DD-105-19-006
+PREV_EXPTIME:60.0
+ GMOS-S OBJECT S20250424S0100 GS-2025A-DD-105-19-007 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-CAL20250424-15-001
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-2025A-DD-105-19-012
+PREV_EXPTIME:10.0
+ GMOS-S OBJECT S20250426S0057 GS-2025A-DD-105-19-013 WARNING! ODB exposureTime = 80.0  and header EXPTIME = 0:01:40 
+NEXT_DATALAB:GS-2025A-DD-105-19-014
+NEXT_EXPTIME:80.0
+
+
+PREV_DATALAB:GS-2025A-FT-206-19-001
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20250528S0359 GS-ENG20250528-2-001 WARNING! ODB exposureTime = 6.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-ENG20250528-3-001
+NEXT_EXPTIME:3.0
+
+
+PREV_DATALAB:GS-2025A-Q-108-15-001
+PREV_EXPTIME:15.0
+ GMOS-S OBJECT S20250305S0028 GS-2025A-Q-110-35-001 WARNING! ODB exposureTime = 18.0  and header EXPTIME = 0:00:15 
+NEXT_DATALAB:GS-2025A-FT-205-4-001
+NEXT_EXPTIME:152.0
+
+
+PREV_DATALAB:GS-2025A-Q-317-31-001
+PREV_EXPTIME:240.0
+ F2 OBJECT S20250607S0034 GS-2025A-Q-420-26-001 WARNING! ODB exposureTime = 25.0  and header EXPTIME = 0:00:30 
+NEXT_DATALAB:GS-2025A-Q-420-26-002
+NEXT_EXPTIME:25.0
+
+
+PREV_DATALAB:GS-2025A-Q-317-55-001
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20250413S0002 GS-2025A-Q-317-55-002 WARNING! ODB exposureTime = 50.0  and header EXPTIME = 0:00:40 
+NEXT_DATALAB:GS-2025A-Q-325-6-001
+NEXT_EXPTIME:30.0
+
+
+PREV_DATALAB:GS-2025A-Q-317-59-002
+PREV_EXPTIME:4.0
+ GMOS-S OBJECT S20250502S0003 GS-2025A-Q-317-35-001 WARNING! ODB exposureTime = 7.0  and header EXPTIME = 0:00:08 
+NEXT_DATALAB:GS-2025A-Q-317-35-002
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-2025A-Q-320-115-012
+PREV_EXPTIME:60.0
+ F2 FLAT S20250326S0212 GS-2025A-Q-320-115-013 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-2025A-Q-320-115-014
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2025A-Q-320-115-013
+PREV_EXPTIME:60.0
+ F2 FLAT S20250326S0213 GS-2025A-Q-320-115-014 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-2025A-Q-320-115-015
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2025A-Q-320-115-014
+PREV_EXPTIME:60.0
+ F2 FLAT S20250326S0214 GS-2025A-Q-320-115-015 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-2025A-Q-320-115-016
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2025A-Q-320-115-015
+PREV_EXPTIME:60.0
+ F2 FLAT S20250326S0215 GS-2025A-Q-320-115-016 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-2025A-Q-320-115-017
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2025A-Q-320-115-016
+PREV_EXPTIME:60.0
+ F2 FLAT S20250326S0216 GS-2025A-Q-320-115-017 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-2025A-Q-320-115-018
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2025A-Q-320-115-017
+PREV_EXPTIME:60.0
+ F2 FLAT S20250326S0217 GS-2025A-Q-320-115-018 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-2025A-Q-320-115-019
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2025A-Q-320-115-018
+PREV_EXPTIME:60.0
+ F2 FLAT S20250326S0218 GS-2025A-Q-320-115-019 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-2025A-Q-320-115-020
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2025A-Q-320-115-019
+PREV_EXPTIME:60.0
+ F2 FLAT S20250326S0219 GS-2025A-Q-320-115-020 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-2025A-Q-320-115-021
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2025A-Q-320-115-020
+PREV_EXPTIME:60.0
+ F2 FLAT S20250326S0220 GS-2025A-Q-320-115-021 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-2025A-Q-320-115-022
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2025A-Q-320-115-021
+PREV_EXPTIME:60.0
+ F2 FLAT S20250326S0221 GS-2025A-Q-320-115-022 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-2025A-Q-320-115-023
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2025A-Q-320-115-022
+PREV_EXPTIME:60.0
+ F2 FLAT S20250326S0222 GS-2025A-Q-320-115-023 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-2025A-Q-320-115-024
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2025A-Q-320-115-023
+PREV_EXPTIME:60.0
+ F2 FLAT S20250326S0223 GS-2025A-Q-320-115-024 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:03 
+
+
+
+PREV_DATALAB:GS-2025A-Q-321-3-004
+PREV_EXPTIME:2.0
+ GMOS-S OBJECT S20250404S0220 GS-2025A-Q-321-4-001 WARNING! ODB exposureTime = 45.0  and header EXPTIME = 0:01:40 
+NEXT_DATALAB:GS-2025A-Q-321-4-002
+NEXT_EXPTIME:1.0
+
+
+PREV_DATALAB:GS-2025A-Q-405-6-001
+PREV_EXPTIME:1.0
+ GMOS-S OBJECT S20250607S0030 GS-2025A-Q-405-6-002 WARNING! ODB exposureTime = 30.0  and header EXPTIME = 0:00:01 
+NEXT_DATALAB:GS-2025A-Q-405-6-003
+NEXT_EXPTIME:30.0
+
+
+PREV_DATALAB:GS-2025A-Q-420-26-001
+PREV_EXPTIME:25.0
+ F2 OBJECT S20250607S0035 GS-2025A-Q-420-26-002 WARNING! ODB exposureTime = 25.0  and header EXPTIME = 0:00:30 
+NEXT_DATALAB:GS-2025A-Q-420-26-003
+NEXT_EXPTIME:25.0
+
+
+PREV_DATALAB:GS-CAL20250118-1-027
+PREV_EXPTIME:5.0
+ F2 DARK S20250118S0176 GS-CAL20250118-1-028 WARNING! ODB exposureTime = 5.0  and header EXPTIME = 0:00:06 
+NEXT_DATALAB:GS-CAL20250118-2-015
+NEXT_EXPTIME:0.0
+
+
+PREV_DATALAB:GS-CAL20250118-1-153
+PREV_EXPTIME:200.0
+ F2 DARK S20250118S0473 GS-CAL20250118-1-154 WARNING! ODB exposureTime = 200.0  and header EXPTIME = 0:00:25 
+NEXT_DATALAB:GS-CAL20250118-1-155
+NEXT_EXPTIME:25.0
+
+
+PREV_DATALAB:GS-CAL20250122-10-001
+PREV_EXPTIME:['0.0', '0.0']
+ F2 FLAT S20250122S0297 GS-2024B-ENG-222-26-001 WARNING! ODB exposureTime = 8.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024B-ENG-222-26-002
+NEXT_EXPTIME:8.0
+
+
+PREV_DATALAB:GS-CAL20250127-6-001
+PREV_EXPTIME:['0.0', '0.0']
+ GMOS-S FLAT S20250127S0216 GS-ENG20250127-1-001 WARNING! ODB exposureTime = 6.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-ENG20250127-1-002
+NEXT_EXPTIME:6.0
+
+
+PREV_DATALAB:GS-CAL20250201-3-071
+PREV_EXPTIME:0.0
+ F2 DARK S20250201S0409 GS-CAL20250201-1-091 WARNING! ODB exposureTime = 50.0  and header EXPTIME = 0:01:15 
+NEXT_DATALAB:GS-CAL20250201-3-072
+NEXT_EXPTIME:0.0
+
+
+PREV_DATALAB:GS-CAL20250302-2-018
+PREV_EXPTIME:22.0
+ GMOS-S OBJECT S20250302S0035 GS-2025A-FT-205-2-001 WARNING! ODB exposureTime = 150.0  and header EXPTIME = 0:05:03 
+NEXT_DATALAB:GS-2025A-FT-205-2-002
+NEXT_EXPTIME:150.0
+
+
+PREV_DATALAB:GS-CAL20250303-1-008
+PREV_EXPTIME:2.0
+ GMOS-S OBJECT S20250303S0009 GS-CAL20250303-1-009 WARNING! ODB exposureTime = 2.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-CAL20250303-1-010
+NEXT_EXPTIME:2.0
+
+
+PREV_DATALAB:GS-CAL20250303-1-009
+PREV_EXPTIME:2.0
+ GMOS-S OBJECT S20250303S0010 GS-CAL20250303-1-010 WARNING! ODB exposureTime = 2.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-CAL20250303-1-011
+NEXT_EXPTIME:2.0
+
+
+PREV_DATALAB:GS-CAL20250303-1-010
+PREV_EXPTIME:2.0
+ GMOS-S OBJECT S20250303S0011 GS-CAL20250303-1-011 WARNING! ODB exposureTime = 2.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-CAL20250303-1-012
+NEXT_EXPTIME:2.0
+
+
+PREV_DATALAB:GS-CAL20250330-2-045
+PREV_EXPTIME:0.0
+ F2 DARK S20250330S0170 GS-CAL20250330-1-042 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:00:30 
+NEXT_DATALAB:GS-CAL20250330-2-046
+NEXT_EXPTIME:0.0
+
+
+PREV_DATALAB:GS-CAL20250414-3-012
+PREV_EXPTIME:12.0
+ GMOS-S OBJECT S20250414S0165 GS-CAL20250414-4-001 WARNING! ODB exposureTime = 1.0  and header EXPTIME = 0:00:10 
+NEXT_DATALAB:GS-CAL20250414-4-002
+NEXT_EXPTIME:1.0
+
+
+PREV_DATALAB:GS-CAL20250424-14-005
+PREV_EXPTIME:4.0
+ GMOS-S OBJECT S20250424S0094 GS-2025A-DD-105-19-001 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:30 
+NEXT_DATALAB:GS-2025A-DD-105-19-002
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-CAL20250429-1-006
+PREV_EXPTIME:3.0
+ GMOS-S OBJECT S20250429S0029 GS-CAL20250429-1-007 WARNING! ODB exposureTime = 3.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-CAL20250429-1-008
+NEXT_EXPTIME:3.0
+
+
+PREV_DATALAB:GS-CAL20250531-1-118
+PREV_EXPTIME:45.0
+ F2 DARK S20250531S0439 GS-CAL20250531-1-119 WARNING! ODB exposureTime = 45.0  and header EXPTIME = 0:01:15 
+NEXT_DATALAB:GS-CAL20250531-1-120
+NEXT_EXPTIME:75.0
+
+
+PREV_DATALAB:GS-CAL20250531-1-139
+PREV_EXPTIME:120.0
+ F2 DARK S20250531S0460 GS-CAL20250531-1-140 WARNING! ODB exposureTime = 120.0  and header EXPTIME = 0:03:00 
+NEXT_DATALAB:GS-CAL20250531-1-141
+NEXT_EXPTIME:180.0
+
+
+PREV_DATALAB:GS-CAL20250531-4-001
+PREV_EXPTIME:['12.0', '12.0']
+ F2 DARK S20250531S0277 GS-CAL20250531-1-056 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:00:13 
+NEXT_DATALAB:GS-CAL20250531-1-057
+NEXT_EXPTIME:13.0
+
+
+PREV_DATALAB:GS-CAL20250601-13-090
+PREV_EXPTIME:0.0
+ GMOS-S OBJECT S20250602S0101 GS-2025A-Q-406-6-001 WARNING! ODB exposureTime = 30.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-2025A-Q-406-6-002
+NEXT_EXPTIME:30.0
+
+
+PREV_DATALAB:GS-CAL20250607-7-087
+PREV_EXPTIME:0.0
+ F2 DARK S20250607S0796 GS-CAL20250607-1-077 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-CAL20250607-7-088
+NEXT_EXPTIME:0.0
+
+
+PREV_DATALAB:GS-CAL20250614-1-006
+PREV_EXPTIME:3.0
+ F2 DARK S20250614S0007 GS-CAL20250614-1-007 WARNING! ODB exposureTime = 3.0  and header EXPTIME = 0:00:04 
+NEXT_DATALAB:GS-CAL20250614-1-008
+NEXT_EXPTIME:4.0
+
+
+PREV_DATALAB:GS-ENG20250114-8-004
+PREV_EXPTIME:50.0
+ F2 DARK S20250114S0301 GS-ENG20250114-8-005 WARNING! ODB exposureTime = 50.0  and header EXPTIME = 0:02:00 
+NEXT_DATALAB:GS-ENG20250114-8-006
+NEXT_EXPTIME:120.0
+
+
+PREV_DATALAB:GS-ENG20250115-5-002
+PREV_EXPTIME:6.0
+ GMOS-S FLAT S20250115S0033 GS-ENG20250115-5-004 WARNING! ODB exposureTime = 6.0  and header EXPTIME = 0:00:03 
+
+
+
+PREV_DATALAB:GS-ENG20250123-3-002
+PREV_EXPTIME:3.0
+ F2 DARK S20250123S0016 GS-ENG20250123-3-003 WARNING! ODB exposureTime = 3.0  and header EXPTIME = 0:02:00 
+NEXT_DATALAB:GS-ENG20250123-3-004
+NEXT_EXPTIME:120.0
+
+
+PREV_DATALAB:GS-ENG20250123-5-001
+PREV_EXPTIME:['300.0', '300.0']
+ F2 FLAT S20250123S0025 GS-2024B-ENG-222-26-021 WARNING! ODB exposureTime = 8.1  and header EXPTIME = 0:00:14 
+NEXT_DATALAB:GS-2024B-ENG-222-26-022
+NEXT_EXPTIME:8.1
+
+
+PREV_DATALAB:GS-ENG20250124-3-004
+PREV_EXPTIME:120.0
+ F2 FLAT S20250124S0021 GS-ENG20250124-3-005 WARNING! ODB exposureTime = 120.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-ENG20250124-3-006
+NEXT_EXPTIME:3.0
+
+
+PREV_DATALAB:GS-ENG20250219-5-004
+PREV_EXPTIME:120.0
+ F2 FLAT S20250219S0028 GS-ENG20250219-5-005 WARNING! ODB exposureTime = 120.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-ENG20250219-5-006
+NEXT_EXPTIME:3.0
+
+
+PREV_DATALAB:GS-ENG20250301-7-002
+PREV_EXPTIME:3.0
+ F2 DARK S20250301S0016 GS-ENG20250301-7-003 WARNING! ODB exposureTime = 3.0  and header EXPTIME = 0:02:00 
+NEXT_DATALAB:GS-ENG20250301-7-004
+NEXT_EXPTIME:120.0
+
+
+PREV_DATALAB:GS-ENG20250319-8-001
+PREV_EXPTIME:['18.0', '18.0']
+ F2 FLAT S20250319S0023 GS-CAL20250318-19-001 WARNING! ODB exposureTime = 80.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-CAL20250318-19-002
+NEXT_EXPTIME:80.0
+
+
+PREV_DATALAB:GS-ENG20250326-3-002
+PREV_EXPTIME:3.0
+ F2 DARK S20250326S0014 GS-ENG20250326-3-003 WARNING! ODB exposureTime = 3.0  and header EXPTIME = 0:02:00 
+NEXT_DATALAB:GS-ENG20250326-3-004
+NEXT_EXPTIME:120.0
+
+
+PREV_DATALAB:GS-ENG20250407-6-001
+PREV_EXPTIME:4.0
+ F2 FLAT S20250408S0009 GS-ENG20250407-9-001 WARNING! ODB exposureTime = 4.0  and header EXPTIME = 0:00:09 
+NEXT_DATALAB:GS-ENG20250407-8-001
+NEXT_EXPTIME:9.0
+
+
+PREV_DATALAB:GS-ENG20250418-3-002
+PREV_EXPTIME:3.0
+ F2 DARK S20250418S0013 GS-ENG20250418-3-003 WARNING! ODB exposureTime = 3.0  and header EXPTIME = 0:02:00 
+NEXT_DATALAB:GS-ENG20250418-3-004
+NEXT_EXPTIME:120.0
+
+
+PREV_DATALAB:GS-ENG20250424-3-004
+PREV_EXPTIME:120.0
+ F2 FLAT S20250424S0015 GS-ENG20250424-3-005 WARNING! ODB exposureTime = 120.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-ENG20250424-3-006
+NEXT_EXPTIME:3.0
+
+
+PREV_DATALAB:GS-ENG20250506-2-002
+PREV_EXPTIME:6.0
+ GMOS-S FLAT S20250506S0052 GS-ENG20250506-2-003 WARNING! ODB exposureTime = 6.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-ENG20250506-2-004
+NEXT_EXPTIME:6.0
+
+
+PREV_DATALAB:GS-ENG20250507-3-002
+PREV_EXPTIME:3.0
+ F2 DARK S20250507S0015 GS-ENG20250507-3-003 WARNING! ODB exposureTime = 3.0  and header EXPTIME = 0:02:00 
+NEXT_DATALAB:GS-ENG20250507-3-004
+NEXT_EXPTIME:120.0
+
+
+PREV_DATALAB:GS-ENG20250507-7-004
+PREV_EXPTIME:120.0
+ F2 FLAT S20250507S0025 GS-ENG20250507-7-005 WARNING! ODB exposureTime = 120.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-ENG20250507-7-006
+NEXT_EXPTIME:3.0
+
+
+PREV_DATALAB:GS-ENG20250507-8-002
+PREV_EXPTIME:3.0
+ F2 DARK S20250507S0034 GS-ENG20250507-8-003 WARNING! ODB exposureTime = 3.0  and header EXPTIME = 0:02:00 
+NEXT_DATALAB:GS-ENG20250507-8-004
+NEXT_EXPTIME:120.0
+
+
+PREV_DATALAB:GS-ENG20250520-9-001
+PREV_EXPTIME:['0.0', '0.0']
+ F2 FLAT S20250520S0024 GS-2025A-Q-303-185-001 WARNING! ODB exposureTime = 2.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-ENG20250520-10-001
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-ENG20250528-2-001
+PREV_EXPTIME:6.0
+ GMOS-S OBJECT S20250528S0360 GS-ENG20250528-3-001 WARNING! ODB exposureTime = 3.0  and header EXPTIME = 0:00:05 
+
+
+
+PREV_DATALAB:GS-ENG20250529-3-002
+PREV_EXPTIME:3.0
+ F2 DARK S20250529S0011 GS-ENG20250529-3-003 WARNING! ODB exposureTime = 3.0  and header EXPTIME = 0:02:00 
+NEXT_DATALAB:GS-ENG20250529-3-004
+NEXT_EXPTIME:120.0
+
+
+PREV_DATALAB:GS-ENG20250604-10-003
+PREV_EXPTIME:10.0
+ GMOS-S OBJECT S20250604S0660 GS-ENG20250604-11-001 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:00:21 
+NEXT_DATALAB:GS-ENG20250604-11-002
+NEXT_EXPTIME:2.0
+
+
+PREV_DATALAB:GS-ENG20250604-11-003
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20250604S0663 GS-ENG20250604-12-001 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:00:21 
+NEXT_DATALAB:GS-ENG20250604-13-001
+NEXT_EXPTIME:5.0
+
+
+PREV_DATALAB:GS-ENG20250604-9-005
+PREV_EXPTIME:5.0
+ GMOS-S OBJECT S20250604S0657 GS-ENG20250604-10-002 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-ENG20250604-10-003
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-ENG20250606-6-004
+PREV_EXPTIME:120.0
+ F2 FLAT S20250606S0013 GS-ENG20250606-6-005 WARNING! ODB exposureTime = 120.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-ENG20250606-6-006
+NEXT_EXPTIME:3.0
+
+
+PREV_DATALAB:GS-ENG20250612-3-002
+PREV_EXPTIME:3.0
+ F2 DARK S20250612S0012 GS-ENG20250612-3-003 WARNING! ODB exposureTime = 3.0  and header EXPTIME = 0:02:00 
+NEXT_DATALAB:GS-ENG20250612-4-003
+NEXT_EXPTIME:25.0
+
+
+S20250109S0001, UTSTART and UTEND 00:00:00.0
+
+
+S20250109S0002, UTSTART and UTEND 00:00:00.0
+
+
+S20250110S0154, UTSTART and UTEND 00:00:00.0
+
+
+S20250110S0155, UTSTART and UTEND 00:00:00.0
+
+
+S20250110S0156, UTSTART and UTEND 00:00:00.0
+
+
+S20250110S0157, UTSTART and UTEND 00:00:00.0
+
+
+S20250110S0158, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0017, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0018, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0019, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0020, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0021, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0022, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0023, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0024, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0025, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0026, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0027, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0028, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0029, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0030, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0031, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0032, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0033, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0034, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0035, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0036, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0037, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0038, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0039, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0040, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0041, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0042, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0043, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0044, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0045, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0046, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0047, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0048, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0049, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0050, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0051, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0052, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0053, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0054, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0055, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0056, UTSTART and UTEND 00:00:00.0
+
+
+S20250111S0057, UTSTART and UTEND 00:00:00.0
+
+
+S20250114S0303, UTSTART and UTEND 00:00:00.0
+
+
+S20250114S0304, UTSTART and UTEND 00:00:00.0
+
+
+S20250116S0274, UTSTART and UTEND 00:00:00.0
+
+
+S20250508S0066, UTSTART and UTEND 00:00:00.0
+
+
+S20250508S0067, UTSTART and UTEND 00:00:00.0
+
+
+S20250508S0068, UTSTART and UTEND 00:00:00.0
+
+
+S20250508S0069, UTSTART and UTEND 00:00:00.0
+
+
+S20250509S0011, UTSTART and UTEND 00:00:00.0
+
+
+S20250509S0012, UTSTART and UTEND 00:00:00.0
+
+
+S20250509S0013, UTSTART and UTEND 00:00:00.0
+
+
+S20250509S0014, UTSTART and UTEND 00:00:00.0
+
+
+S20250509S0015, UTSTART and UTEND 00:00:00.0
+
+
+S20250509S0018, UTSTART and UTEND 00:00:00.0
+
+
+S20250509S0021, UTSTART and UTEND 00:00:00.0
+
+
+S20250520S0001, UTSTART and UTEND 00:00:00.0
+
+
+S20250605S0691, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0021, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0022, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0023, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0024, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0025, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0026, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0027, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0028, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0029, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0030, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0031, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0032, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0033, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0034, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0035, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0036, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0049, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0050, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0051, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0052, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0053, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0054, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0055, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0056, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0057, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0058, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0059, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0060, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0061, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0062, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0063, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0064, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0065, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0066, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0067, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0068, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0069, UTSTART and UTEND 00:00:00.0
+
+
+S20250606S0070, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0039, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0040, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0041, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0042, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0043, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0044, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0045, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0046, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0047, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0048, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0049, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0050, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0051, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0052, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0053, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0054, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0055, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0056, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0057, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0058, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0059, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0060, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0061, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0062, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0064, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0065, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0066, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0067, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0068, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0069, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0070, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0071, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0072, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0073, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0074, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0075, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0076, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0077, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0078, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0079, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0080, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0081, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0082, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0083, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0084, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0085, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0086, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0087, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0088, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0089, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0090, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0091, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0092, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0093, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0094, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0095, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0096, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0097, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0098, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0099, UTSTART and UTEND 00:00:00.0
+
+
+S20250610S0100, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0006, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0007, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0008, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0009, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0010, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0011, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0012, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0041, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0042, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0043, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0044, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0045, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0046, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0047, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0048, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0049, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0080, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0081, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0082, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0083, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0084, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0085, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0086, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0087, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0088, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0089, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0090, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0091, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0092, UTSTART and UTEND 00:00:00.0
+
+
+S20250611S0093, UTSTART and UTEND 00:00:00.0
+
+F2  No exposureTime found in file S20250205S0210
+
+F2  No exposureTime found in file S20250403S0118
+
+F2  No exposureTime found in file S20250408S0020
+
+F2  No exposureTime found in file S20250507S0043
+
+F2  No exposureTime found in file S20250610S0212
+
+F2  No exposureTime found in file S20250611S0004
+
+F2  No exposureTime found in file S20250611S0005
+
+F2  No exposureTime found in file S20250611S0024
+
+F2 Empty entry for OBSTYPE S20250513S0004 keyword EXPTIME = 0:00:03 utend = null
+
+F2 Empty entry for OBSTYPE S20250610S0208 keyword EXPTIME = 0:00:03 utend = null
+
+F2 G-2025A-ENG-F2-01 No exposureTime found in file S20250612S0177
+
+F2 GS-2025A-Q-320 No exposureTime found in file S20250326S0224
+
+F2 GS-2025A-Q-320 No exposureTime found in file S20250326S0225
+
+F2 GS-2025A-Q-320 No exposureTime found in file S20250326S0226
+
+F2 GS-2025A-Q-320 No exposureTime found in file S20250326S0227
+
+F2 GS-2025A-Q-320 No exposureTime found in file S20250326S0228
+
+F2 GS-2025A-Q-320 No exposureTime found in file S20250326S0229
+
+F2 GS-2025A-Q-404 No exposureTime found in file S20250412S0155
+
+F2 GS-ENG20250528 No exposureTime found in file S20250528S0361
+
+F2 GS-ENG20250528 No exposureTime found in file S20250528S0362
+
+F2 GS-ENG20250528 No exposureTime found in file S20250528S0363
+
+F2 GS-ENG20250528 No exposureTime found in file S20250530S0292
+
+F2, S20250205S0210 do not have a value for DATE-OBS
+
+F2, S20250403S0118 do not have a value for DATE-OBS
+
+F2, S20250408S0020 do not have a value for DATE-OBS
+
+F2, S20250507S0043 do not have a value for DATE-OBS
+
+F2, S20250610S0212 do not have a value for DATE-OBS
+
+F2, S20250611S0004 do not have a value for DATE-OBS
+
+F2, S20250611S0005 do not have a value for DATE-OBS
+
+F2, S20250611S0024 do not have a value for DATE-OBS
+
+GHOST GS-ENG20250528 No exposureTime found in file S20250528S0367
+
+GHOST GS-ENG20250528 No exposureTime found in file S20250530S0298
+
+GMOS-S  No exposureTime found in file S20250103S0208
+
+GMOS-S  No exposureTime found in file S20250207S0235
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250220S0226
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250220S0227
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250220S0228
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250220S0229
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250220S0230
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250220S0231
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250220S0232
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250220S0233
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250220S0234
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250220S0235
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250220S0236
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250220S0237
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250220S0238
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250220S0239
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250220S0240
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250220S0241
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250220S0242
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0124
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0125
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0126
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0127
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0128
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0129
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0130
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0131
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0132
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0133
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0134
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0135
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0136
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0137
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0138
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0139
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0140
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0141
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0142
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0143
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0144
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0145
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0146
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250312S0147
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250319S0042
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250319S0043
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250319S0044
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250319S0045
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250319S0046
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250319S0047
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250319S0048
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250319S0049
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250319S0050
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250319S0051
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250319S0052
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250319S0053
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250319S0054
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250319S0055
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250319S0056
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250319S0057
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250430S0195
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250430S0196
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250430S0197
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250430S0198
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250430S0199
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250430S0200
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250430S0201
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250430S0202
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250430S0203
+
+GMOS-S G-2025A-ENG-GMOSS-01 No exposureTime found in file S20250430S0204
+
+GMOS-S GS-ENG20250115 No exposureTime found in file S20250115S0034
+
+GMOS-S GS-ENG20250115 No exposureTime found in file S20250115S0035
+
+GMOS-S GS-ENG20250528 No exposureTime found in file S20250528S0364
+
+GMOS-S GS-ENG20250528 No exposureTime found in file S20250528S0365
+
+GMOS-S GS-ENG20250528 No exposureTime found in file S20250528S0366
+
+GMOS-S GS-ENG20250528 No exposureTime found in file S20250530S0293
+
+GMOS-S GS-ENG20250528 No exposureTime found in file S20250530S0294
+
+GMOS-S GS-ENG20250528 No exposureTime found in file S20250530S0295
+
+GMOS-S GS-ENG20250528 No exposureTime found in file S20250530S0296
+
+GMOS-S GS-ENG20250528 No exposureTime found in file S20250530S0297
+
+GMOS-S GS-ENG20250528 No exposureTime found in file S20250530S0299
+
+GMOS-S GS-ENG20250528 No exposureTime found in file S20250530S0300
+
+GMOS-S GS-ENG20250528 No exposureTime found in file S20250530S0301
+
+GMOS-S GS-ENG20250528 No exposureTime found in file S20250530S0302
+
+GMOS-S GS-ENG20250528 No exposureTime found in file S20250530S0303
+
+GMOS-S OBJECT S20250105S0047 keyword EXPTIME = 0:20:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250106S0033 keyword EXPTIME = 0:15:20 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250115S0290 keyword EXPTIME = 0:08:20 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250115S0291 keyword EXPTIME = 0:08:20 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250116S0160 keyword EXPTIME = 0:02:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250121S0085 keyword EXPTIME = 0:00:35 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250125S0086 keyword EXPTIME = 0:05:13 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250125S0135 keyword EXPTIME = 0:05:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250127S0070 keyword EXPTIME = 0:05:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250220S0044 keyword EXPTIME = 0:13:20 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250221S0072 keyword EXPTIME = 0:10:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250303S0045 keyword EXPTIME = 0:10:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250323S0066 keyword EXPTIME = 0:12:30 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250323S0125 keyword EXPTIME = 0:00:45 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250324S0025 keyword EXPTIME = 0:02:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250324S0076 keyword EXPTIME = 0:04:10 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250325S0141 keyword EXPTIME = 0:01:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250327S0065 keyword EXPTIME = 0:15:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250327S0066 keyword EXPTIME = 0:15:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250327S0100 keyword EXPTIME = 0:00:10 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250327S0104 keyword EXPTIME = 0:00:50 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250327S0108 keyword EXPTIME = 0:06:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250327S0109 keyword EXPTIME = 0:06:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250329S0172 keyword EXPTIME = 0:15:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250329S0183 keyword EXPTIME = 0:20:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250329S0195 keyword EXPTIME = 0:05:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250406S0044 keyword EXPTIME = 0:02:51 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250406S0081 keyword EXPTIME = 0:10:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250413S0410 keyword EXPTIME = 0:20:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250413S0417 keyword EXPTIME = 0:20:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250415S0324 keyword EXPTIME = 0:20:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250419S0039 keyword EXPTIME = 0:15:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250419S0117 keyword EXPTIME = 0:20:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250422S0075 keyword EXPTIME = 0:02:20 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250427S0035 keyword EXPTIME = 0:15:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250427S0045 keyword EXPTIME = 0:00:40 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250430S0053 keyword EXPTIME = 0:05:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250430S0064 keyword EXPTIME = 0:16:40 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250507S0051 keyword EXPTIME = 0:13:20 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250509S0167 keyword EXPTIME = 0:10:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250521S0195 keyword EXPTIME = 0:15:50 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250524S0119 keyword EXPTIME = 0:04:45 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250525S0050 keyword EXPTIME = 0:11:18 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250526S0075 keyword EXPTIME = 0:05:30 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250531S0058 keyword EXPTIME = 0:05:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250531S0200 keyword EXPTIME = 0:15:50 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250603S0074 keyword EXPTIME = 0:01:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250603S0075 keyword EXPTIME = 0:01:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250603S0081 keyword EXPTIME = 0:13:52 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250604S0656 keyword EXPTIME = 0:00:10 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250605S0559 keyword EXPTIME = 0:00:10 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250606S0609 keyword EXPTIME = 0:00:30 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250607S0490 keyword EXPTIME = 0:07:45 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250607S0496 keyword EXPTIME = 0:14:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+------------------------------------------------------------List for keyword DATE-OBS:
+S20250612S0177 had the keyword DATE-OBS corrupted: 20190101. It is now 20250612 - OBSTYPE: BIAS
+
+06:41  Nautical 12 deg twilight18:46  Nautical 12 deg twilight

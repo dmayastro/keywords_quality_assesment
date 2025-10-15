@@ -1,0 +1,59 @@
+List for keyword CTYPE:
+------------------------------------------------------------List for keyword EXPTIME:
+
+Night_time:
+
+
+
+F2 S20250620S0136 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+
+
+Day_time:
+
+
+
+F2 DARK S20250620S0296 keyword EXPTIME = 0:01:15 but UTEND - UTSTART - readout_time is 0:00:33 Bigger than expected by 0:00:42 
+
+
+PREV_DATALAB:GS-CAL20250620-2-035
+PREV_EXPTIME:0.0
+ F2 DARK S20250620S0296 GS-CAL20250620-19-042 WARNING! ODB exposureTime = 45.0  and header EXPTIME = 0:01:15 
+NEXT_DATALAB:GS-CAL20250620-2-036
+NEXT_EXPTIME:0.0
+
+
+PREV_DATALAB:GS-CAL20250621-5-013
+PREV_EXPTIME:9.0
+ GMOS-S OBJECT S20250621S0116 GS-CAL20250621-5-014 WARNING! ODB exposureTime = 9.0  and header EXPTIME = 0:00:07 
+NEXT_DATALAB:GS-CAL20250621-5-015
+NEXT_EXPTIME:7.0
+
+
+S20250617S0053, DATALABEL does not exist in json
+
+
+S20250617S0100, DATALABEL does not exist in json
+
+
+S20250617S0101, DATALABEL does not exist in json
+
+
+S20250617S0102, DATALABEL does not exist in json
+
+
+S20250617S0103, DATALABEL does not exist in json
+
+
+S20250617S0104, DATALABEL does not exist in json
+
+
+S20250617S0105, DATALABEL does not exist in json
+
+GMOS-S OBJECT S20250619S0100 keyword EXPTIME = 0:05:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250621S0023 keyword EXPTIME = 0:05:33 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20250621S0105 keyword EXPTIME = 0:01:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+------------------------------------------------------------List for keyword DATE-OBS:
+06:43  Nautical 12 deg twilight18:47  Nautical 12 deg twilight

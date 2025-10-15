@@ -1,0 +1,4 @@
+
+Flamingos2 dayCal GS-ENG20241112-3-003 S20241112S0013.fits: ODB exptime is: 3.0 but header exptime is 120.0
+Flamingos2 science GS-2024B-Q-215-20-020 S20241118S0025.fits: ODB exptime is: 120.0 but header exptime is 4.0
+Flamingos2 dayCal GS-ENG20241119-14-003 S20241119S0143.fits: ODB exptime is: 3.0 but header exptime is 120.0

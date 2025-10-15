@@ -1,0 +1,72 @@
+DATALABEL: GS-2020B-Q-222-11-001 File_name: S20201119S0020
+ODB exptime: 550.0 Header exptime: 96.0 
+
+DATALABEL: GS-2020B-Q-222-11-002 File_name: S20201119S0024
+ODB exptime: 550.0 Header exptime: 338.0 
+
+DATALABEL: GS-2020B-Q-134-28-001 File_name: S20201123S0001
+ODB exptime: 8.0 Header exptime: 1.0 
+
+DATALABEL: GS-2020B-Q-134-25-005 File_name: S20201121S0029
+ODB exptime: 926.0 Header exptime: 911.0 
+
+DATALABEL: GS-2020B-Q-132-7-007 File_name: S20201201S0013
+ODB exptime: 3.0 Header exptime: 1.0 
+
+DATALABEL: GS-2020B-Q-132-7-008 File_name: S20201201S0014
+ODB exptime: 3.0 Header exptime: 1.0 
+
+DATALABEL: GS-2020B-Q-221-76-001 File_name: S20201113S0013
+ODB exptime: 60.0 Header exptime: 30.0 
+
+DATALABEL: GS-2020B-Q-221-76-002 File_name: S20201113S0014
+ODB exptime: 60.0 Header exptime: 45.0 
+
+DATALABEL: GS-2020B-Q-321-59-003 File_name: S20201221S0003
+ODB exptime: 5.0 Header exptime: 1.0 
+
+DATALABEL: GS-2020B-ENG-201-27-001 File_name: S20201224S0030
+ODB exptime: 900.0 Header exptime: 500.0 
+
+DATALABEL: GS-ENG20201231-2-002 File_name: S20201231S0006
+ODB exptime: 6.0 Header exptime: 3.0 
+
+DATALABEL: GS-ENG20201231-2-003 File_name: S20201231S0007
+ODB exptime: 6.0 Header exptime: 3.0 
+
+DATALABEL: GS-ENG20201231-2-004 File_name: S20201231S0008
+ODB exptime: 6.0 Header exptime: 3.0 
+
+DATALABEL: GS-ENG20201209-2-001 File_name: S20201209S0680
+ODB exptime: 20.0 Header exptime: 2.0 
+
+DATALABEL: GS-ENG20201209-2-002 File_name: S20201209S0681
+ODB exptime: 20.0 Header exptime: 2.0 
+
+DATALABEL: GS-ENG20201209-2-003 File_name: S20201209S0682
+ODB exptime: 20.0 Header exptime: 2.0 
+
+DATALABEL: GS-ENG20201209-2-004 File_name: S20201209S0684
+ODB exptime: 20.0 Header exptime: 2.0 
+
+DATALABEL: GS-ENG20201209-2-005 File_name: S20201209S0685
+ODB exptime: 20.0 Header exptime: 2.0 
+
+DATALABEL: GS-ENG20201209-2-006 File_name: S20201209S0686
+ODB exptime: 20.0 Header exptime: 2.0 
+
+DATALABEL: GS-ENG20201209-2-007 File_name: S20201209S0687
+ODB exptime: 20.0 Header exptime: 2.0 
+
+DATALABEL: GS-ENG20201209-2-008 File_name: S20201209S0689
+ODB exptime: 20.0 Header exptime: 6.0 
+
+DATALABEL: GS-ENG20201230-2-002 File_name: S20201230S0006
+ODB exptime: 6.0 Header exptime: 3.0 
+
+DATALABEL: GS-ENG20201230-2-003 File_name: S20201230S0007
+ODB exptime: 6.0 Header exptime: 3.0 
+
+DATALABEL: GS-CAL20201215-7-014 File_name: S20201215S0090
+ODB exptime: 9.0 Header exptime: 7.0 
+

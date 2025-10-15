@@ -1,0 +1,3 @@
+
+Flamingos2 dayCal GS-CAL20240504-15-056 S20240504S0392.fits: ODB exptime is: 20.0 but header exptime is 30.0
+GMOS-S dayCal GS-ENG20240523-2-001 S20240523S0022.fits: ODB exptime is: 6.0 but header exptime is 3.0

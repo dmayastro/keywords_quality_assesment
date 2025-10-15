@@ -1,0 +1,4 @@
+
+GHOST science GS-2025B-Q-112-97-001 S20250811S0001.fits: ODB exptime is: 30.0 but header exptime is 30.0
+
+/net/cpostonfs-nv1/dataflow/S20250811S0001.fits = null

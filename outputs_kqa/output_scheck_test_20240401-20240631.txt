@@ -1,0 +1,6605 @@
+List for keyword CTYPE:
+------------------------------------------------------------List for keyword EXPTIME:
+
+Night_time:
+
+
+
+GMOS-S OBJECT S20240423S0195 keyword EXPTIME = 0:09:09 but UTEND - UTSTART - readout_time is 0:14:58 Smaller than expected by -0:05:49 
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-001
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0011 GS-2024A-DD-104-16-002 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-003
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-002
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0012 GS-2024A-DD-104-16-003 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-004
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-003
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0013 GS-2024A-DD-104-16-004 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-005
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-004
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0014 GS-2024A-DD-104-16-005 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-006
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-005
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0015 GS-2024A-DD-104-16-006 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-007
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-006
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0016 GS-2024A-DD-104-16-007 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-008
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-007
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0017 GS-2024A-DD-104-16-008 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-009
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-008
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0018 GS-2024A-DD-104-16-009 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-010
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-009
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0019 GS-2024A-DD-104-16-010 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-011
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-010
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0020 GS-2024A-DD-104-16-011 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-012
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-011
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0021 GS-2024A-DD-104-16-012 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-013
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-012
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0022 GS-2024A-DD-104-16-013 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-014
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-013
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0023 GS-2024A-DD-104-16-014 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-015
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-014
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0024 GS-2024A-DD-104-16-015 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-016
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-015
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0025 GS-2024A-DD-104-16-016 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-017
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-016
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0026 GS-2024A-DD-104-16-017 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-018
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-017
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0027 GS-2024A-DD-104-16-018 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-019
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-018
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0028 GS-2024A-DD-104-16-019 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-020
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-019
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0029 GS-2024A-DD-104-16-020 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-021
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-020
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0030 GS-2024A-DD-104-16-021 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-022
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-021
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0031 GS-2024A-DD-104-16-022 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-023
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-022
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0032 GS-2024A-DD-104-16-023 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-024
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-023
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0033 GS-2024A-DD-104-16-024 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-025
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-024
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0034 GS-2024A-DD-104-16-025 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-026
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-DD-104-16-025
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240630S0035 GS-2024A-DD-104-16-026 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-027
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-ENG-201-53-002
+PREV_EXPTIME:10.0
+ GMOS-S OBJECT S20240423S0195 GS-2024A-ENG-201-50-001 WARNING! ODB exposureTime = 30.0  and header EXPTIME = 0:09:09 
+NEXT_DATALAB:GS-2024A-ENG-201-50-002
+NEXT_EXPTIME:9.0
+
+
+PREV_DATALAB:GS-2024A-ENG-201-56-004
+PREV_EXPTIME:2.0
+ GMOS-S OBJECT S20240519S0086 GS-2024A-ENG-201-57-001 WARNING! ODB exposureTime = 250.0  and header EXPTIME = 0:02:30 
+NEXT_DATALAB:GS-2024A-ENG-201-57-002
+NEXT_EXPTIME:250.0
+
+
+PREV_DATALAB:GS-2024A-Q-102-26-003
+PREV_EXPTIME:2.0
+ GMOS-S OBJECT S20240417S0046 GS-2024A-Q-102-27-001 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:02:00 
+NEXT_DATALAB:GS-2024A-Q-102-27-002
+NEXT_EXPTIME:3.0
+
+
+PREV_DATALAB:GS-2024A-Q-102-61-003
+PREV_EXPTIME:30.0
+ GMOS-S OBJECT S20240626S0084 GS-2024A-Q-102-61-004 WARNING! ODB exposureTime = 30.0  and header EXPTIME = 0:00:45 
+NEXT_DATALAB:GS-2024A-Q-102-61-005
+NEXT_EXPTIME:45.0
+
+
+PREV_DATALAB:GS-2024A-Q-102-63-001
+PREV_EXPTIME:10.0
+ GMOS-S OBJECT S20240624S0022 GS-2024A-Q-102-63-002 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:00:20 
+NEXT_DATALAB:GS-2024A-Q-102-65-001
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-2024A-Q-127-4-005
+PREV_EXPTIME:['1020.0', '1020.0']
+ GMOS-S OBJECT S20240630S0010 GS-2024A-DD-104-16-001 WARNING! ODB exposureTime = 40.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-DD-104-16-002
+NEXT_EXPTIME:40.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-10-002
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240424S0090 GS-2024A-Q-410-10-003 WARNING! ODB exposureTime = 180.0  and header EXPTIME = 0:02:00 
+NEXT_DATALAB:GS-2024A-Q-410-10-004
+NEXT_EXPTIME:180.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-13-002
+PREV_EXPTIME:40.0
+ GMOS-S OBJECT S20240402S0033 GS-2024A-Q-410-13-003 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-Q-410-13-004
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-13-003
+PREV_EXPTIME:20.0
+ GMOS-S OBJECT S20240402S0034 GS-2024A-Q-410-13-004 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-Q-410-13-005
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-13-004
+PREV_EXPTIME:20.0
+ GMOS-S OBJECT S20240402S0035 GS-2024A-Q-410-13-005 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-Q-410-13-006
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-13-005
+PREV_EXPTIME:20.0
+ GMOS-S OBJECT S20240402S0036 GS-2024A-Q-410-13-006 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-Q-410-13-007
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-13-006
+PREV_EXPTIME:20.0
+ GMOS-S OBJECT S20240402S0037 GS-2024A-Q-410-13-007 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-Q-410-13-008
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-13-007
+PREV_EXPTIME:20.0
+ GMOS-S OBJECT S20240402S0038 GS-2024A-Q-410-13-008 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-Q-410-13-009
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-13-008
+PREV_EXPTIME:20.0
+ GMOS-S OBJECT S20240402S0039 GS-2024A-Q-410-13-009 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-Q-410-13-010
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-13-009
+PREV_EXPTIME:20.0
+ GMOS-S OBJECT S20240402S0040 GS-2024A-Q-410-13-010 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-Q-410-13-011
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-13-010
+PREV_EXPTIME:20.0
+ GMOS-S OBJECT S20240402S0041 GS-2024A-Q-410-13-011 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-Q-410-13-012
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-13-011
+PREV_EXPTIME:20.0
+ GMOS-S OBJECT S20240402S0042 GS-2024A-Q-410-13-012 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-Q-410-13-013
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-13-012
+PREV_EXPTIME:20.0
+ GMOS-S OBJECT S20240402S0043 GS-2024A-Q-410-13-013 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:00:40 
+NEXT_DATALAB:GS-2024A-Q-410-13-014
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-13-013
+PREV_EXPTIME:20.0
+ GMOS-S OBJECT S20240402S0044 GS-2024A-Q-410-13-014 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:00:40 
+NEXT_DATALAB:GS-2024A-Q-410-13-015
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-13-014
+PREV_EXPTIME:20.0
+ GMOS-S OBJECT S20240402S0045 GS-2024A-Q-410-13-015 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:00:40 
+NEXT_DATALAB:GS-2024A-Q-410-13-016
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-13-015
+PREV_EXPTIME:20.0
+ GMOS-S OBJECT S20240402S0046 GS-2024A-Q-410-13-016 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:00:40 
+NEXT_DATALAB:GS-2024A-Q-410-13-017
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-13-016
+PREV_EXPTIME:20.0
+ GMOS-S OBJECT S20240402S0047 GS-2024A-Q-410-13-017 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:00:40 
+NEXT_DATALAB:GS-2024A-Q-410-13-018
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-13-017
+PREV_EXPTIME:20.0
+ GMOS-S OBJECT S20240402S0048 GS-2024A-Q-410-13-018 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:00:40 
+NEXT_DATALAB:GS-2024A-Q-410-13-019
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-13-018
+PREV_EXPTIME:20.0
+ GMOS-S OBJECT S20240402S0049 GS-2024A-Q-410-13-019 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:00:25 
+NEXT_DATALAB:GS-2024A-Q-410-13-020
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-13-019
+PREV_EXPTIME:20.0
+ GMOS-S OBJECT S20240402S0050 GS-2024A-Q-410-13-020 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:00:25 
+NEXT_DATALAB:GS-2024A-Q-410-13-021
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-13-020
+PREV_EXPTIME:20.0
+ GMOS-S OBJECT S20240402S0051 GS-2024A-Q-410-13-021 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:00:25 
+NEXT_DATALAB:GS-2024A-Q-410-13-022
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-13-021
+PREV_EXPTIME:20.0
+ GMOS-S OBJECT S20240402S0052 GS-2024A-Q-410-13-022 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:00:25 
+NEXT_DATALAB:GS-2024A-Q-410-13-023
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-13-022
+PREV_EXPTIME:20.0
+ GMOS-S OBJECT S20240402S0053 GS-2024A-Q-410-13-023 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:00:25 
+NEXT_DATALAB:GS-2024A-Q-410-13-024
+NEXT_EXPTIME:20.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-32-001
+PREV_EXPTIME:5.0
+ GMOS-S OBJECT S20240424S0077 GS-2024A-Q-410-32-003 WARNING! ODB exposureTime = 120.0  and header EXPTIME = 0:01:00 
+NEXT_DATALAB:GS-2024A-Q-410-32-004
+NEXT_EXPTIME:120.0
+
+
+PREV_DATALAB:GS-2024A-Q-410-36-052
+PREV_EXPTIME:90.0
+ GMOS-S OBJECT S20240506S0053 GS-2024A-Q-410-36-053 WARNING! ODB exposureTime = 3.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-2024A-Q-410-44-001
+NEXT_EXPTIME:3.0
+
+
+PREV_DATALAB:GS-2024A-Q-414-15-001
+PREV_EXPTIME:['450.0', '900.0']
+ GHOST OBJECT S20240502S0124 GS-2024A-Q-414-12-001 WARNING! ODB redExposureTime = 900.0  and header REDEXPT = 0:15:00 ODB blueExposureTime = 450.0  and header BLUEEXPT = 0:15:00 
+NEXT_DATALAB:GS-CAL20240502-9-001
+NEXT_EXPTIME:['0.0', '0.0']
+
+
+PREV_DATALAB:GS-2024A-Q-416-15-001
+PREV_EXPTIME:60.0
+ GMOS-S FLAT S20240608S0084 GS-2024A-Q-416-15-002 WARNING! ODB exposureTime = 60.0  and header EXPTIME = 0:00:06 
+NEXT_DATALAB:GS-2024A-Q-410-86-001
+NEXT_EXPTIME:5.0
+
+
+PREV_DATALAB:GS-CAL20240502-16-005
+PREV_EXPTIME:4.0
+ GHOST OBJECT S20240502S0123 GS-2024A-Q-414-15-001 WARNING! ODB redExposureTime = 450.0  and header REDEXPT = 0:15:00 ODB blueExposureTime = 900.0  and header BLUEEXPT = 0:15:00 
+NEXT_DATALAB:GS-2024A-Q-414-12-001
+NEXT_EXPTIME:['900.0', '450.0']
+
+
+Day_time:
+
+
+
+GMOS-S OBJECT S20240604S0121 keyword EXPTIME = 0:00:42 but UTEND - UTSTART - readout_time is 0:01:17 Smaller than expected by -0:00:35 
+
+
+GMOS-S OBJECT S20240604S0123 keyword EXPTIME = 0:00:42 but UTEND - UTSTART - readout_time is 0:01:15 Smaller than expected by -0:00:33 
+
+
+GMOS-S OBJECT S20240604S0124 keyword EXPTIME = 0:01:24 but UTEND - UTSTART - readout_time is 0:03:05 Smaller than expected by -0:01:41 
+
+
+PREV_DATALAB:GS-2024A-FT-104-24-002
+PREV_EXPTIME:30.0
+ GMOS-S OBJECT S20240405S0033 GS-2024A-Q-328-58-001 WARNING! ODB exposureTime = 20.0  and header EXPTIME = 0:00:30 
+NEXT_DATALAB:GS-2024A-Q-328-58-002
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-2024A-Q-101-109-001
+PREV_EXPTIME:5.0
+ GMOS-S OBJECT S20240504S0036 GS-2024A-Q-101-109-002 WARNING! ODB exposureTime = 30.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-2024A-Q-101-109-003
+NEXT_EXPTIME:60.0
+
+
+PREV_DATALAB:GS-2024A-Q-311-7-001
+PREV_EXPTIME:30.0
+ GMOS-S OBJECT S20240407S0006 GS-2024A-Q-410-8-002 WARNING! ODB exposureTime = 30.0  and header EXPTIME = 0:01:00 
+
+
+
+PREV_DATALAB:GS-2024A-Q-418-6-001
+PREV_EXPTIME:10.0
+ GHOST OBJECT S20240531S0361 GS-ENG20240531-4-001 WARNING! ODB redExposureTime = 0.0  and header REDEXPT = 0:00:01 ODB blueExposureTime = 0.0  and header BLUEEXPT = 0:00:01 
+
+
+
+PREV_DATALAB:GS-CAL20240517-13-090
+PREV_EXPTIME:0.0
+ GMOS-S FLAT S20240517S0209 GS-ENG20240517-9-001 WARNING! ODB exposureTime = 6.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-ENG20240517-9-002
+NEXT_EXPTIME:6.0
+
+
+PREV_DATALAB:GS-CAL20240528-14-090
+PREV_EXPTIME:0.0
+ GMOS-S FLAT S20240528S0378 GS-ENG20240528-2-005 WARNING! ODB exposureTime = 3.0  and header EXPTIME = 0:00:02 
+NEXT_DATALAB:GS-ENG20240528-3-001
+NEXT_EXPTIME:['12.0', '12.0']
+
+
+PREV_DATALAB:GS-CAL20240618-4-002
+PREV_EXPTIME:['0.0', '0.0']
+ GHOST FLAT S20240619S0001 GS-CAL20240618-5-001 WARNING! ODB redExposureTime = 6.0  and header REDEXPT = 0:00:12 ODB blueExposureTime = 6.0  and header BLUEEXPT = 0:00:12 
+NEXT_DATALAB:GS-CAL20240618-5-002
+NEXT_EXPTIME:['6.0', '6.0']
+
+
+PREV_DATALAB:GS-CAL20240618-5-001
+PREV_EXPTIME:['6.0', '6.0']
+ GHOST FLAT S20240619S0002 GS-CAL20240618-5-002 WARNING! ODB redExposureTime = 6.0  and header REDEXPT = 0:00:03 ODB blueExposureTime = 6.0  and header BLUEEXPT = 0:00:03 
+NEXT_DATALAB:GS-CAL20240618-5-003
+NEXT_EXPTIME:['6.0', '6.0']
+
+
+PREV_DATALAB:GS-ENG20240418-1-001
+PREV_EXPTIME:10.0
+ GMOS-S FLAT S20240418S0018 GS-ENG20240418-1-002 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:00:01 
+NEXT_DATALAB:GS-ENG20240418-2-001
+NEXT_EXPTIME:3.0
+
+
+PREV_DATALAB:GS-ENG20240418-2-004
+PREV_EXPTIME:3.0
+ GMOS-S FLAT S20240418S0023 GS-ENG20240418-1-003 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:00:01 
+NEXT_DATALAB:GS-ENG20240418-1-004
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-ENG20240418-3-016
+PREV_EXPTIME:4.0
+ GMOS-S FLAT S20240418S0017 GS-ENG20240418-1-001 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:00:01 
+NEXT_DATALAB:GS-ENG20240418-1-002
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-ENG20240509-10-002
+PREV_EXPTIME:['10.0', '10.0']
+ GHOST DARK S20240509S0026 GS-ENG20240509-10-003 WARNING! ODB redExposureTime = 10.0  and header REDEXPT = 0:00:30 ODB blueExposureTime = 10.0  and header BLUEEXPT = 0:00:30 
+NEXT_DATALAB:GS-ENG20240509-10-004
+NEXT_EXPTIME:['10.0', '10.0']
+
+
+PREV_DATALAB:GS-ENG20240509-10-003
+PREV_EXPTIME:['10.0', '10.0']
+ GHOST DARK S20240509S0027 GS-ENG20240509-10-004 WARNING! ODB redExposureTime = 10.0  and header REDEXPT = 0:00:30 ODB blueExposureTime = 10.0  and header BLUEEXPT = 0:00:30 
+NEXT_DATALAB:GS-ENG20240509-10-005
+NEXT_EXPTIME:['10.0', '10.0']
+
+
+PREV_DATALAB:GS-ENG20240509-10-004
+PREV_EXPTIME:['10.0', '10.0']
+ GHOST DARK S20240509S0028 GS-ENG20240509-10-005 WARNING! ODB redExposureTime = 10.0  and header REDEXPT = 0:00:30 ODB blueExposureTime = 10.0  and header BLUEEXPT = 0:00:30 
+
+
+
+PREV_DATALAB:GS-ENG20240517-9-001
+PREV_EXPTIME:6.0
+ GMOS-S FLAT S20240517S0210 GS-ENG20240517-9-002 WARNING! ODB exposureTime = 6.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-ENG20240517-9-003
+NEXT_EXPTIME:6.0
+
+
+PREV_DATALAB:GS-ENG20240517-9-002
+PREV_EXPTIME:6.0
+ GMOS-S FLAT S20240517S0211 GS-ENG20240517-9-003 WARNING! ODB exposureTime = 6.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-ENG20240517-9-004
+NEXT_EXPTIME:6.0
+
+
+PREV_DATALAB:GS-ENG20240517-9-003
+PREV_EXPTIME:6.0
+ GMOS-S FLAT S20240517S0212 GS-ENG20240517-9-004 WARNING! ODB exposureTime = 6.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-ENG20240517-9-005
+NEXT_EXPTIME:6.0
+
+
+PREV_DATALAB:GS-ENG20240523-1-004
+PREV_EXPTIME:1.0
+ GMOS-S FLAT S20240523S0022 GS-ENG20240523-2-001 WARNING! ODB exposureTime = 6.0  and header EXPTIME = 0:00:03 
+NEXT_DATALAB:GS-ENG20240523-2-002
+NEXT_EXPTIME:3.0
+
+
+PREV_DATALAB:GS-ENG20240528-2-005
+PREV_EXPTIME:3.0
+ GMOS-S OBJECT S20240528S0383 GS-ENG20240528-5-001 WARNING! ODB exposureTime = 0.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-ENG20240528-5-002
+NEXT_EXPTIME:0.0
+
+
+PREV_DATALAB:GS-ENG20240528-5-001
+PREV_EXPTIME:0.0
+ GMOS-S OBJECT S20240528S0384 GS-ENG20240528-5-002 WARNING! ODB exposureTime = 0.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-ENG20240528-5-003
+NEXT_EXPTIME:0.0
+
+
+PREV_DATALAB:GS-ENG20240528-5-002
+PREV_EXPTIME:0.0
+ GMOS-S OBJECT S20240528S0385 GS-ENG20240528-5-003 WARNING! ODB exposureTime = 0.0  and header EXPTIME = 0:00:05 
+
+
+
+PREV_DATALAB:GS-ENG20240604-16-004
+PREV_EXPTIME:2.0
+ GMOS-S OBJECT S20240604S0121 GS-ENG20240604-17-001 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:00:42 
+NEXT_DATALAB:GS-ENG20240604-17-002
+NEXT_EXPTIME:2.0
+
+
+PREV_DATALAB:GS-ENG20240604-17-002
+PREV_EXPTIME:2.0
+ GMOS-S OBJECT S20240604S0123 GS-ENG20240604-17-003 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:00:42 
+NEXT_DATALAB:GS-ENG20240604-18-001
+NEXT_EXPTIME:10.0
+
+
+PREV_DATALAB:GS-ENG20240604-17-003
+PREV_EXPTIME:10.0
+ GMOS-S OBJECT S20240604S0124 GS-ENG20240604-18-001 WARNING! ODB exposureTime = 10.0  and header EXPTIME = 0:01:24 
+NEXT_DATALAB:GS-ENG20240604-18-002
+NEXT_EXPTIME:2.0
+
+
+PREV_DATALAB:GS-ENG20240629-2-005
+PREV_EXPTIME:6.0
+ GMOS-S FLAT S20240629S0006 GS-ENG20240629-2-006 WARNING! ODB exposureTime = 6.0  and header EXPTIME = 0:00:03 
+
+
+
+S20240402S0011, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0012, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0013, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0014, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0015, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0016, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0017, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0018, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0189, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0190, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0191, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0192, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0193, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0194, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0195, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0196, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0197, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0198, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0199, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0200, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0201, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0202, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0203, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0204, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0205, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0206, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0207, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0208, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0209, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0210, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0211, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0212, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0213, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0214, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0215, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0216, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0217, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0218, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0219, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0220, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0221, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0222, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0223, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0224, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0228, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0229, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0230, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0231, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0232, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0233, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0234, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0235, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0236, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0237, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0238, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0239, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0240, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0241, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0242, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0243, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0244, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0245, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0246, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0247, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0248, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0249, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0250, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0251, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0252, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0253, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0254, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0255, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0256, Divergence with INSTRUME keyword between header and json file
+
+
+S20240402S0257, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0011, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0012, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0013, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0014, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0015, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0016, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0017, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0018, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0038, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0039, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0040, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0041, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0042, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0043, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0044, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0045, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0046, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0047, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0048, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0049, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0050, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0051, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0052, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0053, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0084, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0085, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0086, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0087, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0088, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0089, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0090, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0091, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0092, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0093, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0094, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0095, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0096, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0097, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0098, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0099, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0100, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0101, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0193, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0194, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0195, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0196, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0197, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0198, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0199, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0200, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0201, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0202, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0203, Divergence with INSTRUME keyword between header and json file
+
+
+S20240403S0204, Divergence with INSTRUME keyword between header and json file
+
+
+S20240404S0009, Divergence with INSTRUME keyword between header and json file
+
+
+S20240404S0010, Divergence with INSTRUME keyword between header and json file
+
+
+S20240404S0011, Divergence with INSTRUME keyword between header and json file
+
+
+S20240404S0012, Divergence with INSTRUME keyword between header and json file
+
+
+S20240404S0013, Divergence with INSTRUME keyword between header and json file
+
+
+S20240404S0014, Divergence with INSTRUME keyword between header and json file
+
+
+S20240404S0015, Divergence with INSTRUME keyword between header and json file
+
+
+S20240404S0016, Divergence with INSTRUME keyword between header and json file
+
+
+S20240405S0013, Divergence with INSTRUME keyword between header and json file
+
+
+S20240405S0014, Divergence with INSTRUME keyword between header and json file
+
+
+S20240405S0015, Divergence with INSTRUME keyword between header and json file
+
+
+S20240405S0016, Divergence with INSTRUME keyword between header and json file
+
+
+S20240405S0017, Divergence with INSTRUME keyword between header and json file
+
+
+S20240405S0018, Divergence with INSTRUME keyword between header and json file
+
+
+S20240405S0019, Divergence with INSTRUME keyword between header and json file
+
+
+S20240405S0020, Divergence with INSTRUME keyword between header and json file
+
+
+S20240405S0021, Divergence with INSTRUME keyword between header and json file
+
+
+S20240405S0022, Divergence with INSTRUME keyword between header and json file
+
+
+S20240405S0023, Divergence with INSTRUME keyword between header and json file
+
+
+S20240405S0024, Divergence with INSTRUME keyword between header and json file
+
+
+S20240405S0025, Divergence with INSTRUME keyword between header and json file
+
+
+S20240405S0026, Divergence with INSTRUME keyword between header and json file
+
+
+S20240405S0027, Divergence with INSTRUME keyword between header and json file
+
+
+S20240405S0028, Divergence with INSTRUME keyword between header and json file
+
+
+S20240405S0029, Divergence with INSTRUME keyword between header and json file
+
+
+S20240405S0030, Divergence with INSTRUME keyword between header and json file
+
+
+S20240405S0031, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0011, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0012, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0013, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0014, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0015, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0016, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0017, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0018, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0022, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0023, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0024, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0025, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0026, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0027, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0028, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0029, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0030, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0031, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0032, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0033, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0034, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0035, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0036, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0037, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0038, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0039, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0040, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0041, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0042, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0043, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0044, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0045, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0046, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0047, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0048, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0049, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0050, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0062, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0063, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0064, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0065, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0066, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0126, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0127, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0129, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0130, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0131, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0132, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0133, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0134, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0135, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0137, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0138, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0139, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0141, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0142, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0143, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0145, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0146, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0147, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0148, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0149, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0151, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0152, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0154, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0155, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0157, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0158, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0159, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0161, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0162, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0164, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0165, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0166, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0168, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0169, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0171, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0172, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0173, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0175, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0177, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0178, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0180, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0182, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0183, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0185, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0187, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0189, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0191, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0193, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0195, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0197, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0200, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0202, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0205, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0207, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0210, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0212, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0215, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0218, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0221, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0225, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0228, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0232, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0237, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0241, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0245, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0250, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0254, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0259, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0265, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0270, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0276, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0291, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0294, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0295, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0296, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0297, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0298, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0299, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0300, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0301, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0302, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0303, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0304, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0305, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0306, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0307, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0308, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0309, Divergence with INSTRUME keyword between header and json file
+
+
+S20240406S0310, Divergence with INSTRUME keyword between header and json file
+
+
+S20240410S0004, DATALABEL does not exist in json
+
+
+S20240410S0008, DATALABEL does not exist in json
+
+
+S20240410S0009, DATALABEL does not exist in json
+
+
+S20240410S0013, DATALABEL does not exist in json
+
+
+S20240410S0175, DATALABEL does not exist in json
+
+
+S20240410S0176, DATALABEL does not exist in json
+
+
+S20240412S0159, DATALABEL does not exist in json
+
+
+S20240412S0160, DATALABEL does not exist in json
+
+
+S20240412S0161, DATALABEL does not exist in json
+
+
+S20240412S0162, DATALABEL does not exist in json
+
+
+S20240412S0163, DATALABEL does not exist in json
+
+
+S20240415S0001, DATALABEL does not exist in json
+
+
+S20240415S0002, DATALABEL does not exist in json
+
+
+S20240415S0003, DATALABEL does not exist in json
+
+
+S20240415S0004, DATALABEL does not exist in json
+
+
+S20240415S0005, DATALABEL does not exist in json
+
+
+S20240415S0006, DATALABEL does not exist in json
+
+
+S20240415S0007, DATALABEL does not exist in json
+
+
+S20240416S0001, DATALABEL does not exist in json
+
+
+S20240416S0002, DATALABEL does not exist in json
+
+
+S20240416S0003, DATALABEL does not exist in json
+
+
+S20240416S0004, DATALABEL does not exist in json
+
+
+S20240416S0005, DATALABEL does not exist in json
+
+
+S20240416S0006, DATALABEL does not exist in json
+
+
+S20240416S0007, DATALABEL does not exist in json
+
+
+S20240416S0008, DATALABEL does not exist in json
+
+
+S20240416S0009, DATALABEL does not exist in json
+
+
+S20240416S0010, DATALABEL does not exist in json
+
+
+S20240422S0268, DATALABEL does not exist in json
+
+
+S20240422S0269, DATALABEL does not exist in json
+
+
+S20240422S0270, DATALABEL does not exist in json
+
+
+S20240422S0271, DATALABEL does not exist in json
+
+
+S20240422S0272, DATALABEL does not exist in json
+
+
+S20240423S0004, DATALABEL does not exist in json
+
+
+S20240423S0017, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0018, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0019, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0020, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0021, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0022, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0023, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0024, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0032, DATALABEL does not exist in json
+
+
+S20240423S0052, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0053, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0054, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0055, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0056, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0057, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0058, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0059, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0060, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0061, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0062, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0063, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0064, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0065, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0066, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0067, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0068, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0069, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0070, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0071, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0072, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0073, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0074, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0075, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0076, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0077, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0078, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0079, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0080, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0081, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0082, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0083, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0084, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0085, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0086, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0087, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0088, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0089, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0090, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0091, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0092, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0093, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0094, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0095, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0096, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0097, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0098, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0099, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0100, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0101, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0102, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0103, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0104, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0105, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0106, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0107, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0108, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0109, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0110, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0111, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0112, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0113, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0114, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0115, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0116, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0117, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0118, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0119, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0120, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0121, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0122, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0123, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0124, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0125, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0126, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0127, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0128, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0129, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0130, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0131, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0132, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0133, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0134, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0135, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0136, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0137, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0138, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0139, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0140, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0141, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0142, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0143, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0144, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0145, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0146, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0147, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0148, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0149, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0150, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0151, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0152, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0153, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0154, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0155, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0156, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0157, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0158, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0159, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0160, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0161, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0162, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0163, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0164, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0165, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0166, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0167, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0168, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0169, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0170, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0171, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0172, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0173, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0174, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0175, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0176, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0177, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0178, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0179, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0180, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0181, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0182, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0183, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0184, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0185, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0186, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0187, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0188, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0189, Divergence with INSTRUME keyword between header and json file
+
+
+S20240423S0190, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0002, DATALABEL does not exist in json
+
+
+S20240424S0003, DATALABEL does not exist in json
+
+
+S20240424S0004, DATALABEL does not exist in json
+
+
+S20240424S0005, DATALABEL does not exist in json
+
+
+S20240424S0006, DATALABEL does not exist in json
+
+
+S20240424S0007, DATALABEL does not exist in json
+
+
+S20240424S0021, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0022, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0023, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0024, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0025, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0026, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0027, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0028, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0029, UTSTART and UTEND 00:00:00.0
+
+
+S20240424S0030, UTSTART and UTEND 00:00:00.0
+
+
+S20240424S0031, UTSTART and UTEND 00:00:00.0
+
+
+S20240424S0032, UTSTART and UTEND 00:00:00.0
+
+
+S20240424S0033, UTSTART and UTEND 00:00:00.0
+
+
+S20240424S0034, UTSTART and UTEND 00:00:00.0
+
+
+S20240424S0035, UTSTART and UTEND 00:00:00.0
+
+
+S20240424S0036, DATALABEL does not exist in json
+
+
+S20240424S0037, DATALABEL does not exist in json
+
+
+S20240424S0038, UTSTART and UTEND 00:00:00.0
+
+
+S20240424S0039, UTSTART and UTEND 00:00:00.0
+
+
+S20240424S0040, UTSTART and UTEND 00:00:00.0
+
+
+S20240424S0041, UTSTART and UTEND 00:00:00.0
+
+
+S20240424S0042, UTSTART and UTEND 00:00:00.0
+
+
+S20240424S0043, UTSTART and UTEND 00:00:00.0
+
+
+S20240424S0044, UTSTART and UTEND 00:00:00.0
+
+
+S20240424S0045, UTSTART and UTEND 00:00:00.0
+
+
+S20240424S0046, UTSTART and UTEND 00:00:00.0
+
+
+S20240424S0047, UTSTART and UTEND 00:00:00.0
+
+
+S20240424S0048, DATALABEL does not exist in json
+
+
+S20240424S0049, DATALABEL does not exist in json
+
+
+S20240424S0050, DATALABEL does not exist in json
+
+
+S20240424S0051, DATALABEL does not exist in json
+
+
+S20240424S0052, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0053, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0054, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0055, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0056, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0057, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0058, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0059, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0060, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0061, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0062, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0063, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0064, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0065, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0066, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0067, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0068, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0069, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0070, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0071, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0072, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0073, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0074, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0137, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0138, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0139, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0140, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0141, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0142, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0143, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0144, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0145, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0146, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0147, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0148, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0149, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0150, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0151, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0152, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0153, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0154, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0155, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0156, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0157, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0158, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0159, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0160, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0161, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0162, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0163, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0164, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0165, Divergence with INSTRUME keyword between header and json file
+
+
+S20240424S0166, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0009, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0010, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0011, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0012, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0013, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0014, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0015, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0016, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0017, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0018, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0019, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0020, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0021, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0022, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0023, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0043, DATALABEL does not exist in json
+
+
+S20240425S0044, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0045, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0046, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0047, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0048, DATALABEL does not exist in json
+
+
+S20240425S0049, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0050, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0051, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0076, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0077, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0078, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0079, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0080, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0081, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0082, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0083, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0084, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0085, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0086, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0087, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0088, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0089, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0090, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0091, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0092, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0093, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0094, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0095, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0096, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0097, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0098, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0099, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0100, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0101, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0102, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0103, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0104, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0105, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0106, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0107, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0108, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0109, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0110, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0111, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0112, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0113, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0114, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0115, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0116, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0117, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0118, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0119, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0120, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0121, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0122, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0123, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0124, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0125, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0126, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0127, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0128, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0129, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0130, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0131, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0132, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0133, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0134, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0135, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0136, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0137, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0138, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0139, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0140, UTSTART and UTEND 00:00:00.0
+
+
+S20240425S0223, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0224, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0225, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0226, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0227, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0228, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0229, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0230, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0231, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0232, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0233, Divergence with INSTRUME keyword between header and json file
+
+
+S20240425S0234, Divergence with INSTRUME keyword between header and json file
+
+
+S20240426S0009, Divergence with INSTRUME keyword between header and json file
+
+
+S20240426S0010, Divergence with INSTRUME keyword between header and json file
+
+
+S20240426S0011, Divergence with INSTRUME keyword between header and json file
+
+
+S20240426S0012, Divergence with INSTRUME keyword between header and json file
+
+
+S20240426S0013, Divergence with INSTRUME keyword between header and json file
+
+
+S20240426S0014, Divergence with INSTRUME keyword between header and json file
+
+
+S20240426S0015, Divergence with INSTRUME keyword between header and json file
+
+
+S20240426S0016, Divergence with INSTRUME keyword between header and json file
+
+
+S20240426S0017, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0018, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0019, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0020, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0021, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0022, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0023, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0024, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0025, DUPLICATE DATALAB, should be an unique label
+
+
+S20240426S0026, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0027, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0028, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0029, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0030, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0031, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0032, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0033, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0034, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0035, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0036, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0037, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0038, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0039, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0040, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0041, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0042, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0043, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0044, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0045, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0046, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0047, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0048, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0049, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0050, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0051, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0052, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0053, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0054, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0055, DUPLICATE DATALAB, should be an unique label
+
+
+S20240426S0056, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0057, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0058, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0059, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0060, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0061, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0062, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0063, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0064, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0065, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0066, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0067, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0068, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0069, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0070, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0071, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0072, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0073, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0074, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0075, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0076, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0077, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0078, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0079, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0080, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0081, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0082, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0083, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0084, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0085, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0086, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0087, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0088, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0089, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0090, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0091, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0092, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0093, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0094, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0095, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0096, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0097, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0098, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0099, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0100, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0101, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0102, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0103, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0104, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0105, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0106, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0107, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0108, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0109, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0110, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0111, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0112, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0113, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0114, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0115, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0116, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0117, DUPLICATE DATALAB, should be an unique label
+
+
+S20240426S0118, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0119, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0120, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0121, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0122, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0123, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0124, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0125, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0126, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0127, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0128, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0129, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0130, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0131, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0132, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0133, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0134, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0135, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0136, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0137, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0138, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0139, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0140, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0141, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0142, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0143, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0144, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0145, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0146, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0147, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0148, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0149, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0150, DUPLICATE DATALAB, should be an unique label
+
+
+S20240426S0151, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0152, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0153, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0154, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0155, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0156, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0157, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0158, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0159, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0160, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0161, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0162, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0163, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0164, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0165, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0166, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0167, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0168, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0169, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0170, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0171, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0172, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0173, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0174, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0175, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0176, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0177, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0180, UTSTART and UTEND 00:00:00.0
+
+
+S20240426S0181, DATALABEL does not exist in json
+
+
+S20240426S0182, DATALABEL does not exist in json
+
+
+S20240426S0183, DATALABEL does not exist in json
+
+
+S20240426S0184, DATALABEL does not exist in json
+
+
+S20240426S0185, DATALABEL does not exist in json
+
+
+S20240426S0186, DATALABEL does not exist in json
+
+
+S20240426S0187, DATALABEL does not exist in json
+
+
+S20240426S0188, DATALABEL does not exist in json
+
+
+S20240426S0189, DATALABEL does not exist in json
+
+
+S20240426S0190, DATALABEL does not exist in json
+
+
+S20240426S0191, DATALABEL does not exist in json
+
+
+S20240426S0192, DATALABEL does not exist in json
+
+
+S20240426S0193, DATALABEL does not exist in json
+
+
+S20240426S0194, DATALABEL does not exist in json
+
+
+S20240426S0195, DATALABEL does not exist in json
+
+
+S20240426S0196, DATALABEL does not exist in json
+
+
+S20240426S0197, DATALABEL does not exist in json
+
+
+S20240426S0198, DATALABEL does not exist in json
+
+
+S20240426S0199, DATALABEL does not exist in json
+
+
+S20240426S0200, DATALABEL does not exist in json
+
+
+S20240426S0201, DATALABEL does not exist in json
+
+
+S20240426S0202, DATALABEL does not exist in json
+
+
+S20240426S0203, DATALABEL does not exist in json
+
+
+S20240426S0204, DATALABEL does not exist in json
+
+
+S20240426S0205, DATALABEL does not exist in json
+
+
+S20240426S0206, DATALABEL does not exist in json
+
+
+S20240426S0207, DATALABEL does not exist in json
+
+
+S20240426S0208, DATALABEL does not exist in json
+
+
+S20240426S0209, DATALABEL does not exist in json
+
+
+S20240426S0210, DATALABEL does not exist in json
+
+
+S20240426S0211, DATALABEL does not exist in json
+
+
+S20240426S0212, DATALABEL does not exist in json
+
+
+S20240426S0213, DATALABEL does not exist in json
+
+
+S20240426S0214, DATALABEL does not exist in json
+
+
+S20240426S0215, DATALABEL does not exist in json
+
+
+S20240426S0216, DATALABEL does not exist in json
+
+
+S20240427S0009, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0010, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0011, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0012, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0013, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0014, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0015, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0016, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0017, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0018, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0019, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0020, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0021, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0022, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0023, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0024, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0025, DUPLICATE DATALAB, should be an unique label
+
+
+S20240427S0026, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0027, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0028, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0029, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0030, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0031, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0032, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0033, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0034, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0035, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0036, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0037, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0038, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0039, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0040, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0041, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0042, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0043, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0044, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0045, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0046, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0047, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0048, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0049, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0050, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0051, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0052, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0053, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0054, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0055, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0056, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0057, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0058, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0059, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0060, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0061, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0062, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0063, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0064, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0065, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0066, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0067, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0068, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0069, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0070, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0072, UTSTART and UTEND 00:00:00.0
+
+
+S20240427S0363, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0364, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0366, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0367, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0368, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0370, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0372, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0373, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0374, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0376, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0377, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0378, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0380, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0381, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0382, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0383, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0385, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0386, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0388, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0389, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0390, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0392, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0393, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0395, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0396, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0398, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0399, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0401, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0402, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0404, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0406, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0407, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0409, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0411, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0412, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0414, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0416, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0418, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0420, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0423, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0425, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0427, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0429, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0431, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0433, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0435, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0438, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0440, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0443, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0445, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0448, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0451, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0455, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0459, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0463, Divergence with INSTRUME keyword between header and json file
+
+
+S20240427S0466, Divergence with INSTRUME keyword between header and json file
+
+
+S20240429S0001, DATALABEL does not exist in json
+
+
+S20240429S0002, DATALABEL does not exist in json
+
+
+S20240429S0003, DATALABEL does not exist in json
+
+
+S20240429S0004, DATALABEL does not exist in json
+
+
+S20240429S0005, DATALABEL does not exist in json
+
+
+S20240429S0006, DATALABEL does not exist in json
+
+
+S20240429S0007, DATALABEL does not exist in json
+
+
+S20240429S0008, DATALABEL does not exist in json
+
+
+S20240429S0009, DATALABEL does not exist in json
+
+
+S20240429S0010, DATALABEL does not exist in json
+
+
+S20240429S0011, DATALABEL does not exist in json
+
+
+S20240429S0012, DATALABEL does not exist in json
+
+
+S20240429S0013, DATALABEL does not exist in json
+
+
+S20240429S0014, DATALABEL does not exist in json
+
+
+S20240429S0015, DATALABEL does not exist in json
+
+
+S20240429S0016, DATALABEL does not exist in json
+
+
+S20240429S0018, DUPLICATE DATALAB, should be an unique label
+
+
+S20240429S0035, DUPLICATE DATALAB, should be an unique label
+
+
+S20240429S0050, DUPLICATE DATALAB, should be an unique label
+
+
+S20240429S0140, DATALABEL does not exist in json
+
+
+S20240429S0141, DATALABEL does not exist in json
+
+
+S20240429S0142, DATALABEL does not exist in json
+
+
+S20240429S0143, DATALABEL does not exist in json
+
+
+S20240429S0144, DATALABEL does not exist in json
+
+
+S20240429S0145, DATALABEL does not exist in json
+
+
+S20240429S0146, DATALABEL does not exist in json
+
+
+S20240429S0147, DATALABEL does not exist in json
+
+
+S20240429S0148, DATALABEL does not exist in json
+
+
+S20240429S0149, DATALABEL does not exist in json
+
+
+S20240429S0150, DATALABEL does not exist in json
+
+
+S20240429S0151, DATALABEL does not exist in json
+
+
+S20240429S0152, DATALABEL does not exist in json
+
+
+S20240429S0199, DUPLICATE DATALAB, should be an unique label
+
+
+S20240429S0331, DATALABEL does not exist in json
+
+
+S20240429S0332, DATALABEL does not exist in json
+
+
+S20240430S0015, Divergence with INSTRUME keyword between header and json file
+
+
+S20240430S0016, Divergence with INSTRUME keyword between header and json file
+
+
+S20240430S0017, Divergence with INSTRUME keyword between header and json file
+
+
+S20240430S0018, Divergence with INSTRUME keyword between header and json file
+
+
+S20240430S0019, Divergence with INSTRUME keyword between header and json file
+
+
+S20240430S0020, Divergence with INSTRUME keyword between header and json file
+
+
+S20240430S0021, Divergence with INSTRUME keyword between header and json file
+
+
+S20240430S0022, Divergence with INSTRUME keyword between header and json file
+
+
+S20240501S0001, Divergence with INSTRUME keyword between header and json file
+
+
+S20240501S0002, Divergence with INSTRUME keyword between header and json file
+
+
+S20240501S0003, Divergence with INSTRUME keyword between header and json file
+
+
+S20240501S0004, Divergence with INSTRUME keyword between header and json file
+
+
+S20240501S0005, Divergence with INSTRUME keyword between header and json file
+
+
+S20240501S0006, Divergence with INSTRUME keyword between header and json file
+
+
+S20240501S0007, Divergence with INSTRUME keyword between header and json file
+
+
+S20240501S0008, Divergence with INSTRUME keyword between header and json file
+
+
+S20240503S0011, Divergence with INSTRUME keyword between header and json file
+
+
+S20240503S0012, Divergence with INSTRUME keyword between header and json file
+
+
+S20240503S0013, Divergence with INSTRUME keyword between header and json file
+
+
+S20240503S0014, Divergence with INSTRUME keyword between header and json file
+
+
+S20240503S0015, Divergence with INSTRUME keyword between header and json file
+
+
+S20240503S0016, Divergence with INSTRUME keyword between header and json file
+
+
+S20240503S0017, Divergence with INSTRUME keyword between header and json file
+
+
+S20240503S0018, Divergence with INSTRUME keyword between header and json file
+
+
+S20240503S0326, DUPLICATE DATALAB, should be an unique label
+
+
+S20240504S0017, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0018, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0019, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0020, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0021, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0022, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0023, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0024, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0039, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0040, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0041, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0042, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0043, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0044, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0045, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0046, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0047, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0048, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0049, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0050, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0051, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0052, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0053, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0054, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0055, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0056, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0057, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0058, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0059, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0060, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0061, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0062, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0063, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0064, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0065, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0066, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0067, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0068, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0069, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0070, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0071, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0072, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0073, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0074, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0075, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0076, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0077, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0078, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0079, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0080, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0081, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0082, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0083, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0246, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0337, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0338, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0339, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0340, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0341, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0342, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0343, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0344, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0345, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0346, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0347, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0348, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0349, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0350, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0351, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0352, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0353, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0354, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0355, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0356, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0357, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0358, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0359, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0360, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0361, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0362, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0363, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0364, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0365, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0366, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0367, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0368, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0369, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0370, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0371, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0372, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0373, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0374, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0375, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0376, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0377, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0378, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0379, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0380, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0381, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0382, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0383, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0384, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0385, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0386, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0387, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0388, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0389, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0390, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0391, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0392, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0393, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0394, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0395, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0396, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0397, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0398, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0399, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0400, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0401, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0402, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0403, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0404, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0405, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0406, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0407, Divergence with INSTRUME keyword between header and json file
+
+
+S20240504S0408, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0001, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0002, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0003, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0004, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0005, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0006, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0007, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0008, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0009, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0010, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0011, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0012, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0013, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0014, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0015, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0016, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0017, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0018, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0019, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0020, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0021, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0022, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0023, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0024, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0025, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0026, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0027, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0028, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0029, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0030, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0031, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0032, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0033, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0034, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0035, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0036, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0037, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0038, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0039, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0040, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0041, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0260, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0261, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0262, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0263, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0264, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0265, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0266, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0267, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0268, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0269, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0270, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0271, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0362, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0363, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0364, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0365, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0366, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0367, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0368, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0369, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0370, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0371, Divergence with INSTRUME keyword between header and json file
+
+
+S20240505S0372, Divergence with INSTRUME keyword between header and json file
+
+
+S20240507S0007, Divergence with INSTRUME keyword between header and json file
+
+
+S20240507S0008, Divergence with INSTRUME keyword between header and json file
+
+
+S20240507S0009, Divergence with INSTRUME keyword between header and json file
+
+
+S20240507S0010, Divergence with INSTRUME keyword between header and json file
+
+
+S20240507S0011, Divergence with INSTRUME keyword between header and json file
+
+
+S20240507S0012, Divergence with INSTRUME keyword between header and json file
+
+
+S20240507S0013, Divergence with INSTRUME keyword between header and json file
+
+
+S20240507S0014, Divergence with INSTRUME keyword between header and json file
+
+
+S20240508S0025, Divergence with INSTRUME keyword between header and json file
+
+
+S20240508S0026, Divergence with INSTRUME keyword between header and json file
+
+
+S20240508S0027, Divergence with INSTRUME keyword between header and json file
+
+
+S20240511S0001, Divergence with INSTRUME keyword between header and json file
+
+
+S20240511S0002, Divergence with INSTRUME keyword between header and json file
+
+
+S20240511S0003, Divergence with INSTRUME keyword between header and json file
+
+
+S20240511S0004, Divergence with INSTRUME keyword between header and json file
+
+
+S20240511S0005, Divergence with INSTRUME keyword between header and json file
+
+
+S20240511S0006, Divergence with INSTRUME keyword between header and json file
+
+
+S20240511S0007, Divergence with INSTRUME keyword between header and json file
+
+
+S20240511S0008, Divergence with INSTRUME keyword between header and json file
+
+
+S20240511S0009, Divergence with INSTRUME keyword between header and json file
+
+
+S20240511S0010, Divergence with INSTRUME keyword between header and json file
+
+
+S20240511S0021, Divergence with INSTRUME keyword between header and json file
+
+
+S20240511S0022, Divergence with INSTRUME keyword between header and json file
+
+
+S20240511S0025, Divergence with INSTRUME keyword between header and json file
+
+
+S20240514S0001, Divergence with INSTRUME keyword between header and json file
+
+
+S20240514S0002, Divergence with INSTRUME keyword between header and json file
+
+
+S20240514S0003, Divergence with INSTRUME keyword between header and json file
+
+
+S20240514S0004, Divergence with INSTRUME keyword between header and json file
+
+
+S20240514S0005, Divergence with INSTRUME keyword between header and json file
+
+
+S20240514S0006, Divergence with INSTRUME keyword between header and json file
+
+
+S20240514S0007, Divergence with INSTRUME keyword between header and json file
+
+
+S20240514S0008, Divergence with INSTRUME keyword between header and json file
+
+
+S20240514S0013, Divergence with INSTRUME keyword between header and json file
+
+
+S20240514S0014, Divergence with INSTRUME keyword between header and json file
+
+
+S20240514S0015, Divergence with INSTRUME keyword between header and json file
+
+
+S20240514S0016, Divergence with INSTRUME keyword between header and json file
+
+
+S20240514S0130, Divergence with INSTRUME keyword between header and json file
+
+
+S20240514S0131, Divergence with INSTRUME keyword between header and json file
+
+
+S20240514S0132, Divergence with INSTRUME keyword between header and json file
+
+
+S20240514S0133, Divergence with INSTRUME keyword between header and json file
+
+
+S20240514S0134, Divergence with INSTRUME keyword between header and json file
+
+
+S20240514S0135, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0014, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0015, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0016, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0017, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0018, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0019, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0020, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0021, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0046, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0047, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0050, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0051, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0052, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0053, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0054, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0055, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0056, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0057, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0058, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0059, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0060, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0061, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0062, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0063, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0064, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0065, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0066, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0067, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0068, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0069, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0070, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0071, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0072, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0073, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0074, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0075, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0076, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0077, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0078, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0079, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0080, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0081, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0082, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0083, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0084, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0085, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0086, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0087, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0088, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0089, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0090, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0091, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0092, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0093, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0094, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0095, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0096, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0097, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0098, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0099, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0100, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0101, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0102, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0103, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0104, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0105, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0106, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0107, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0108, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0109, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0110, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0111, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0112, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0113, Divergence with INSTRUME keyword between header and json file
+
+
+S20240515S0114, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0012, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0013, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0014, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0015, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0016, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0017, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0018, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0019, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0031, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0032, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0033, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0034, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0035, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0036, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0037, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0038, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0039, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0040, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0041, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0042, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0043, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0044, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0045, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0046, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0047, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0048, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0049, Divergence with INSTRUME keyword between header and json file
+
+
+S20240516S0050, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0013, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0014, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0015, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0016, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0017, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0018, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0019, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0020, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0024, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0025, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0029, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0031, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0031-1, DATALABEL does not exist in json
+
+
+S20240517S0043, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0044, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0048, DATALABEL does not exist in json
+
+
+S20240517S0049, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0050, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0051, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0052, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0056, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0057, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0058, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0059, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0060, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0061, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0062, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0063, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0064, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0065, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0066, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0067, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0068, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0069, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0070, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0071, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0072, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0073, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0074, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0075, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0076, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0077, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0078, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0079, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0080, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0081, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0082, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0083, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0084, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0085, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0089, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0090, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0091, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0092, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0093, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0094, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0095, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0096, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0097, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0098, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0099, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0100, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0101, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0102, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0103, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0104, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0105, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0106, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0107, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0108, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0109, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0110, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0204, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0205, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0206, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0207, Divergence with INSTRUME keyword between header and json file
+
+
+S20240517S0208, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0010, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0011, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0012, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0013, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0014, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0015, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0016, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0017, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0018, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0019, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0020, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0021, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0022, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0036, DATALABEL does not exist in json
+
+
+S20240518S0061, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0063, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0064, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0065, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0066, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0067, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0068, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0069, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0070, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0071, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0072, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0073, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0074, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0075, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0076, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0077, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0078, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0079, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0080, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0081, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0082, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0083, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0084, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0085, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0086, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0087, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0088, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0089, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0090, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0091, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0092, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0093, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0094, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0095, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0096, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0097, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0098, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0099, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0100, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0101, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0102, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0103, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0104, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0105, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0106, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0107, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0108, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0109, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0110, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0112, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0113, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0114, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0115, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0116, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0117, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0118, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0119, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0120, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0121, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0122, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0123, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0124, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0125, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0126, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0127, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0128, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0129, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0130, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0131, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0132, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0133, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0134, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0135, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0136, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0137, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0138, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0139, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0140, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0141, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0143, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0144, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0145, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0147, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0148, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0149, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0151, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0323, DATALABEL does not exist in json
+
+
+S20240518S0324, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0325, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0326, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0327, Divergence with INSTRUME keyword between header and json file
+
+
+S20240518S0328, DATALABEL does not exist in json
+
+
+S20240519S0001, DATALABEL does not exist in json
+
+
+S20240519S0002, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0003, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0004, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0005, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0006, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0019, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0020, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0021, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0022, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0023, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0024, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0025, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0026, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0027, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0028, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0029, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0030, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0031, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0032, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0033, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0034, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0035, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0036, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0037, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0038, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0039, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0040, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0041, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0042, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0043, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0044, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0045, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0046, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0047, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0048, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0049, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0050, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0051, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0052, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0053, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0054, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0055, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0056, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0057, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0058, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0059, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0060, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0061, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0062, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0063, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0064, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0065, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0066, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0067, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0068, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0069, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0070, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0071, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0072, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0073, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0074, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0075, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0076, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0077, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0078, Divergence with INSTRUME keyword between header and json file
+
+
+S20240519S0079, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0001, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0002, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0003, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0004, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0005, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0006, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0007, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0008, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0009, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0010, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0011, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0012, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0013, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0014, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0015, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0016, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0017, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0018, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0019, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0022, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0035, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0036, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0037, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0038, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0039, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0040, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0041, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0042, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0043, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0044, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0048, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0049, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0050, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0051, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0052, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0053, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0054, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0055, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0056, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0057, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0058, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0059, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0060, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0061, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0062, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0063, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0064, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0065, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0066, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0067, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0068, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0069, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0070, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0071, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0072, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0073, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0074, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0075, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0076, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0077, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0078, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0079, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0080, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0081, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0082, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0083, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0084, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0085, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0086, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0087, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0088, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0089, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0090, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0091, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0092, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0093, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0094, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0095, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0096, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0097, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0098, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0099, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0100, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0101, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0102, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0103, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0104, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0105, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0106, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0107, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0108, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0109, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0110, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0111, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0112, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0113, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0114, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0115, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0116, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0117, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0118, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0119, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0120, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0121, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0122, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0123, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0124, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0125, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0126, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0127, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0128, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0129, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0130, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0131, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0132, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0133, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0134, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0135, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0136, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0137, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0138, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0139, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0140, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0141, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0142, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0143, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0144, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0145, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0146, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0147, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0148, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0240, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0241, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0242, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0243, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0244, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0245, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0246, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0247, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0248, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0249, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0250, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0251, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0252, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0253, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0254, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0255, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0256, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0257, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0258, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0259, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0260, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0261, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0262, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0263, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0264, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0265, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0266, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0267, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0268, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0269, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0270, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0271, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0272, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0273, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0274, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0275, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0276, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0277, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0278, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0279, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0280, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0281, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0282, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0283, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0284, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0285, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0286, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0287, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0288, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0289, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0290, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0291, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0292, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0293, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0294, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0295, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0296, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0297, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0298, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0299, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0300, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0301, Divergence with INSTRUME keyword between header and json file
+
+
+S20240520S0302, Divergence with INSTRUME keyword between header and json file
+
+
+S20240521S0015, Divergence with INSTRUME keyword between header and json file
+
+
+S20240521S0016, Divergence with INSTRUME keyword between header and json file
+
+
+S20240521S0017, Divergence with INSTRUME keyword between header and json file
+
+
+S20240521S0018, Divergence with INSTRUME keyword between header and json file
+
+
+S20240521S0019, Divergence with INSTRUME keyword between header and json file
+
+
+S20240521S0020, Divergence with INSTRUME keyword between header and json file
+
+
+S20240521S0021, Divergence with INSTRUME keyword between header and json file
+
+
+S20240521S0022, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0002, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0003, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0004, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0005, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0006, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0007, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0008, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0009, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0010, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0011, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0012, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0013, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0014, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0015, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0016, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0017, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0018, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0019, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0020, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0021, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0022, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0023, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0024, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0025, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0026, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0027, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0028, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0029, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0030, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0031, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0032, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0033, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0034, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0035, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0036, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0037, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0038, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0039, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0040, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0041, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0042, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0043, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0044, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0045, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0046, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0047, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0048, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0049, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0050, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0051, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0052, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0053, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0054, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0055, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0056, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0057, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0058, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0059, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0060, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0061, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0062, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0063, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0064, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0065, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0066, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0067, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0068, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0069, Divergence with INSTRUME keyword between header and json file
+
+
+S20240522S0070, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0001, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0002, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0003, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0004, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0005, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0006, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0007, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0008, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0009, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0010, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0011, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0012, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0013, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0014, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0015, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0016, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0017, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0026, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0027, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0028, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0029, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0030, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0031, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0032, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0033, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0034, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0035, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0036, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0037, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0038, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0039, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0040, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0041, Divergence with INSTRUME keyword between header and json file
+
+
+S20240523S0042, Divergence with INSTRUME keyword between header and json file
+
+
+S20240524S0001, DATALABEL does not exist in json
+
+
+S20240524S0006, DATALABEL does not exist in json
+
+
+S20240528S0371, DUPLICATE DATALAB, should be an unique label
+
+
+S20240528S0372, DUPLICATE DATALAB, should be an unique label
+
+
+S20240528S0373, DUPLICATE DATALAB, should be an unique label
+
+
+S20240528S0374, DUPLICATE DATALAB, should be an unique label
+
+
+S20240528S0375, DUPLICATE DATALAB, should be an unique label
+
+
+S20240528S0376, DUPLICATE DATALAB, should be an unique label
+
+
+S20240528S0377, DUPLICATE DATALAB, should be an unique label
+
+
+S20240528S0379, Divergence with INSTRUME keyword between header and json file
+
+
+S20240528S0380, DATALABEL does not exist in json
+
+
+S20240528S0381, DATALABEL does not exist in json
+
+
+S20240528S0382, DATALABEL does not exist in json
+
+
+S20240528S0386, DATALABEL does not exist in json
+
+
+S20240528S0391, Divergence with INSTRUME keyword between header and json file
+
+
+S20240528S0392, DATALABEL does not exist in json
+
+
+S20240528S0393, DATALABEL does not exist in json
+
+
+S20240528S0394, DATALABEL does not exist in json
+
+
+S20240531S0356, Divergence with INSTRUME keyword between header and json file
+
+
+S20240531S0357, Divergence with INSTRUME keyword between header and json file
+
+
+S20240531S0358, Divergence with INSTRUME keyword between header and json file
+
+
+S20240531S0359, DUPLICATE DATALAB, should be an unique label
+
+
+S20240531S0360, DATALABEL does not exist in json
+
+
+S20240531S0362, DATALABEL does not exist in json
+
+
+S20240531S0363, DATALABEL does not exist in json
+
+
+S20240531S0364, Divergence with INSTRUME keyword between header and json file
+
+
+S20240531S0365, Divergence with INSTRUME keyword between header and json file
+
+
+S20240531S0366, Divergence with INSTRUME keyword between header and json file
+
+
+S20240531S0367, Divergence with INSTRUME keyword between header and json file
+
+
+S20240531S0368, Divergence with INSTRUME keyword between header and json file
+
+
+S20240531S0369, Divergence with INSTRUME keyword between header and json file
+
+
+S20240531S0371, DATALABEL does not exist in json
+
+
+S20240617S0004, DATALABEL does not exist in json
+
+
+S20240617S0008, DATALABEL does not exist in json
+
+
+S20240617S0009, DATALABEL does not exist in json
+
+
+S20240617S0010, DATALABEL does not exist in json
+
+
+S20240621S0106, DATALABEL does not exist in json
+
+
+S20240621S0110, DATALABEL does not exist in json
+
+
+S20240621S0111, DATALABEL does not exist in json
+
+
+S20240621S0112, DATALABEL does not exist in json
+
+
+S20240621S0113, DATALABEL does not exist in json
+
+
+S20240621S0114, DATALABEL does not exist in json
+
+
+S20240629S0007, DATALABEL does not exist in json
+
+GMOS-S FLAT S20240418S0024 keyword EXPTIME = 0:00:12 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240404S0037 keyword EXPTIME = 0:01:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240404S0146 keyword EXPTIME = 0:16:40 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240407S0020 keyword EXPTIME = 0:13:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240412S0164 keyword EXPTIME = 0:00:30 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240424S0076 keyword EXPTIME = 0:00:18 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240505S0145 keyword EXPTIME = 0:01:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240507S0297 keyword EXPTIME = 0:01:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240510S0067 keyword EXPTIME = 0:02:30 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240510S0248 keyword EXPTIME = 0:01:30 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240512S0093 keyword EXPTIME = 0:01:30 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240516S0067 keyword EXPTIME = 0:01:30 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240516S0097 keyword EXPTIME = 0:01:30 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240516S0098 keyword EXPTIME = 0:01:30 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240516S0106 keyword EXPTIME = 0:01:30 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240516S0190 keyword EXPTIME = 0:01:30 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240516S0194 keyword EXPTIME = 0:01:30 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240516S0242 keyword EXPTIME = 0:00:05 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240602S0049 keyword EXPTIME = 0:10:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240604S0127 keyword EXPTIME = 0:01:01 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240608S0105 keyword EXPTIME = 0:01:30 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240624S0018 keyword EXPTIME = 0:05:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240624S0042 keyword EXPTIME = 0:15:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240629S0127 keyword EXPTIME = 0:02:00 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+GMOS-S OBJECT S20240630S0099 keyword EXPTIME = 0:05:50 ERROR: keyword COMMENT BAD found between UTSTART and UTEND.
+
+------------------------------------------------------------List for keyword DATE-OBS:
+S20240425S0196 had the keyword DATE-OBS corrupted: 20241006. It is now 20240425 - OBSTYPE: OBJECT
+
+S20240425S0197 had the keyword DATE-OBS corrupted: 20241006. It is now 20240425 - OBSTYPE: OBJECT
+
+S20240425S0198 had the keyword DATE-OBS corrupted: 20241006. It is now 20240425 - OBSTYPE: OBJECT
+
+S20240425S0199 had the keyword DATE-OBS corrupted: 20241006. It is now 20240425 - OBSTYPE: OBJECT
+
+S20240425S0200 had the keyword DATE-OBS corrupted: 20241006. It is now 20240425 - OBSTYPE: OBJECT
+
+S20240425S0201 had the keyword DATE-OBS corrupted: 20241006. It is now 20240425 - OBSTYPE: OBJECT
+
+S20240425S0202 had the keyword DATE-OBS corrupted: 20241006. It is now 20240425 - OBSTYPE: OBJECT
+
+S20240425S0203 had the keyword DATE-OBS corrupted: 20241006. It is now 20240425 - OBSTYPE: OBJECT
+
+S20240425S0204 had the keyword DATE-OBS corrupted: 20241006. It is now 20240425 - OBSTYPE: OBJECT
+
+S20240425S0205 had the keyword DATE-OBS corrupted: 20241006. It is now 20240425 - OBSTYPE: OBJECT
+
+S20240425S0206 had the keyword DATE-OBS corrupted: 20241006. It is now 20240425 - OBSTYPE: OBJECT
+
+S20240425S0207 had the keyword DATE-OBS corrupted: 20241006. It is now 20240425 - OBSTYPE: OBJECT
+
+06:43  Nautical 12 deg twilight18:47  Nautical 12 deg twilight

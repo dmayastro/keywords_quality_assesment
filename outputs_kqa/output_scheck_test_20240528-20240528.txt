@@ -1,0 +1,87 @@
+List for keyword CTYPE:
+------------------------------------------------------------List for keyword EXPTIME:
+
+Night_time:
+
+
+
+Day_time:
+
+
+
+PREV_DATALAB:GS-CAL20240528-14-090
+PREV_EXPTIME:0.0
+ GMOS-S FLAT S20240528S0378 GS-ENG20240528-2-005 WARNING! ODB exposureTime = 3.0  and header EXPTIME = 0:00:02 
+NEXT_DATALAB:GS-ENG20240528-3-001
+NEXT_EXPTIME:['12.0', '12.0']
+
+
+PREV_DATALAB:GS-ENG20240528-2-005
+PREV_EXPTIME:3.0
+ GMOS-S OBJECT S20240528S0383 GS-ENG20240528-5-001 WARNING! ODB exposureTime = 0.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-ENG20240528-5-002
+NEXT_EXPTIME:0.0
+
+
+PREV_DATALAB:GS-ENG20240528-5-001
+PREV_EXPTIME:0.0
+ GMOS-S OBJECT S20240528S0384 GS-ENG20240528-5-002 WARNING! ODB exposureTime = 0.0  and header EXPTIME = 0:00:05 
+NEXT_DATALAB:GS-ENG20240528-5-003
+NEXT_EXPTIME:0.0
+
+
+PREV_DATALAB:GS-ENG20240528-5-002
+PREV_EXPTIME:0.0
+ GMOS-S OBJECT S20240528S0385 GS-ENG20240528-5-003 WARNING! ODB exposureTime = 0.0  and header EXPTIME = 0:00:05 
+
+
+
+S20240528S0371, DUPLICATE DATALAB, should be an unique label
+
+
+S20240528S0372, DUPLICATE DATALAB, should be an unique label
+
+
+S20240528S0373, DUPLICATE DATALAB, should be an unique label
+
+
+S20240528S0374, DUPLICATE DATALAB, should be an unique label
+
+
+S20240528S0375, DUPLICATE DATALAB, should be an unique label
+
+
+S20240528S0376, DUPLICATE DATALAB, should be an unique label
+
+
+S20240528S0377, DUPLICATE DATALAB, should be an unique label
+
+
+S20240528S0379, Divergence with INSTRUME keyword between header and json file
+
+
+S20240528S0380, DATALABEL does not exist in json
+
+
+S20240528S0381, DATALABEL does not exist in json
+
+
+S20240528S0382, DATALABEL does not exist in json
+
+
+S20240528S0386, DATALABEL does not exist in json
+
+
+S20240528S0391, Divergence with INSTRUME keyword between header and json file
+
+
+S20240528S0392, DATALABEL does not exist in json
+
+
+S20240528S0393, DATALABEL does not exist in json
+
+
+S20240528S0394, DATALABEL does not exist in json
+
+------------------------------------------------------------List for keyword DATE-OBS:
+06:42  Nautical 12 deg twilight18:46  Nautical 12 deg twilight

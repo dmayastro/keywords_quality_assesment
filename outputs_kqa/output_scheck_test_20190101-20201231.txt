@@ -1,0 +1,21 @@
+List for keyword CTYPE:
+------------------------------------------------------------List for keyword EXPTIME:
+
+Night_time:
+
+
+
+Day_time:
+
+
+
+Unable to open S20190126S0213_bpm
+
+
+Unable to open S20190403S0227-S20190403S0050_bpm
+
+
+Unable to open S20190426S0003_bpm
+
+------------------------------------------------------------List for keyword DATE-OBS:
+06:42  Nautical 12 deg twilight18:55  Nautical 12 deg twilight

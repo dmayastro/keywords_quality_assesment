@@ -1,0 +1,81 @@
+
+IGRINS2 dayCal GN-2025A-ENG-141-1-010 N20250204S0022.fits: ODB exptime is: 1.63 but header exptime is 3.08
+GN-2025A-ENG-141-5-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-ENG-141-5-002 ERROR: archive jsonsummary exposure_time None
+GN-2025A-ENG-141-6-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-ENG-141-6-002 ERROR: archive jsonsummary exposure_time None
+GN-2025A-ENG-141-6-003 ERROR: archive jsonsummary exposure_time None
+GN-2025A-ENG-141-6-004 ERROR: archive jsonsummary exposure_time None
+GN-2025A-ENG-141-6-005 ERROR: archive jsonsummary exposure_time None
+GN-2025A-ENG-141-6-006 ERROR: archive jsonsummary exposure_time None
+GN-2025A-ENG-141-6-007 ERROR: archive jsonsummary exposure_time None
+GN-2025A-ENG-141-6-008 ERROR: archive jsonsummary exposure_time None
+GN-2025A-ENG-141-6-009 ERROR: archive jsonsummary exposure_time None
+GN-2025A-ENG-141-6-010 ERROR: archive jsonsummary exposure_time None
+GN-2025A-ENG-141-6-011 ERROR: archive jsonsummary exposure_time None
+GN-2025A-ENG-141-6-012 ERROR: archive jsonsummary exposure_time None
+GN-2025A-ENG-141-6-013 ERROR: archive jsonsummary exposure_time None
+GN-2025A-ENG-141-6-014 ERROR: archive jsonsummary exposure_time None
+GN-2025A-ENG-141-6-015 ERROR: archive jsonsummary exposure_time None
+GN-2025A-ENG-141-6-016 ERROR: archive jsonsummary exposure_time None
+GN-2025A-ENG-141-6-017 ERROR: archive jsonsummary exposure_time None
+GN-2025A-ENG-141-6-018 ERROR: archive jsonsummary exposure_time None
+GN-2025A-ENG-141-6-019 ERROR: archive jsonsummary exposure_time None
+GN-2025A-ENG-141-6-020 ERROR: archive jsonsummary exposure_time None
+GN-2025A-ENG-141-6-021 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-18-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-18-002 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-19-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-20-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-98-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-98-002 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-99-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-100-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-102-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-102-002 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-103-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-104-001 ERROR: archive jsonsummary exposure_time None
+IGRINS2 dayCal GN-CAL20250204-14-011 N20250204S0268.fits: ODB exptime is: 1.63 but header exptime is 3.08
+IGRINS2 dayCal GN-CAL20250205-3-010 N20250205S0160.fits: ODB exptime is: 1.63 but header exptime is 3.08
+IGRINS2 dayCal GN-CAL20250206-11-011 N20250206S0211.fits: ODB exptime is: 1.63 but header exptime is 3.08
+IGRINS2 dayCal GN-2025A-ENG-141-7-001 N20250207S0072.fits: ODB exptime is: 24.0 but header exptime is 25.45
+IGRINS2 dayCal GN-2025A-ENG-141-7-002 N20250207S0073.fits: ODB exptime is: 25.0 but header exptime is 26.45
+IGRINS2 dayCal GN-2025A-ENG-141-7-003 N20250207S0074.fits: ODB exptime is: 26.0 but header exptime is 27.45
+IGRINS2 dayCal GN-2025A-ENG-141-7-004 N20250207S0075.fits: ODB exptime is: 27.0 but header exptime is 28.45
+IGRINS2 dayCal GN-2025A-ENG-141-7-005 N20250207S0076.fits: ODB exptime is: 28.0 but header exptime is 29.45
+IGRINS2 dayCal GN-2025A-ENG-141-7-006 N20250207S0077.fits: ODB exptime is: 29.0 but header exptime is 30.45
+IGRINS2 dayCal GN-CAL20250208-3-010 N20250208S0258.fits: ODB exptime is: 1.63 but header exptime is 3.08
+IGRINS2 dayCal GN-CAL20250209-3-010 N20250209S0036.fits: ODB exptime is: 1.63 but header exptime is 3.08
+GN-2025A-Q-304-142-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-304-142-002 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-304-143-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-304-144-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-304-333-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-304-334-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-304-334-002 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-304-335-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-61-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-62-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-62-002 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-63-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-66-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-66-002 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-67-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-68-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-90-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-90-002 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-91-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-92-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-30-001 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-30-002 ERROR: archive jsonsummary exposure_time None
+GN-2025A-Q-139-31-001 ERROR: archive jsonsummary exposure_time None
+IGRINS2 dayCal GN-CAL20250212-3-010 N20250212S0055.fits: ODB exptime is: 1.63 but header exptime is 3.08
+IGRINS2 dayCal GN-2025A-ENG-141-9-001 N20250212S0306.fits: ODB exptime is: 24.0 but header exptime is 25.45
+IGRINS2 dayCal GN-2025A-ENG-141-9-002 N20250212S0307.fits: ODB exptime is: 25.0 but header exptime is 26.45
+IGRINS2 dayCal GN-2025A-ENG-141-9-003 N20250212S0308.fits: ODB exptime is: 26.0 but header exptime is 27.45
+IGRINS2 dayCal GN-2025A-ENG-141-9-004 N20250212S0309.fits: ODB exptime is: 27.0 but header exptime is 28.45
+IGRINS2 dayCal GN-2025A-ENG-141-9-005 N20250212S0310.fits: ODB exptime is: 28.0 but header exptime is 29.45
+IGRINS2 dayCal GN-2025A-ENG-141-9-006 N20250212S0311.fits: ODB exptime is: 29.0 but header exptime is 30.45
+IGRINS2 dayCal GN-CAL20250213-19-010 N20250213S0058.fits: ODB exptime is: 1.63 but header exptime is 3.08
+IGRINS2 dayCal GN-CAL20250214-14-010 N20250214S0075.fits: ODB exptime is: 1.63 but header exptime is 3.08
+IGRINS2 dayCal GN-CAL20250215-14-010 N20250215S0033.fits: ODB exptime is: 1.63 but header exptime is 3.08

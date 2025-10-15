@@ -1,0 +1,11 @@
+
+Flamingos2 dayCal GS-ENG20241217-8-015 S20241217S0382.fits: ODB exptime is: 50.0 but header exptime is 200.0
+
+S20241217S0382 keyword EXPTIME = 0:03:20 but UTEND = 15:03:26 - UTSTART = 15:02:17 - readout time = 0:00:12 is 0:00:57 Bigger than expected by 0:02:23
+Flamingos2 dayCal GS-ENG20241219-7-010 S20241219S0033.fits: ODB exptime is: 3.0 but header exptime is 50.0
+
+
+Flamingos2 S20241219S0033 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+Flamingos2 dayCal GS-ENG20241220-7-010 S20241220S0034.fits: ODB exptime is: 3.0 but header exptime is 50.0
+
+S20241220S0034 keyword EXPTIME = 0:00:50 but UTEND = 20:02:48 - UTSTART = 20:02:36 - readout time = 0:00:12 is 0:00:00 Bigger than expected by 0:00:50

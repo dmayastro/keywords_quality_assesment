@@ -1,0 +1,3 @@
+Total data and errors per instrument:
+GMOS-S     :    0/45   = 0.00%
+GHOST      :    0/12   = 0.00%

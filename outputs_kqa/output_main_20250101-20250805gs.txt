@@ -1,0 +1,88 @@
+
+Flamingos2 partnerCal GS-2025A-Q-323-38-025 S20250112S0075.fits: ODB exptime is: 16.0 but header exptime is 180.0
+
+S20250112S0075 keyword EXPTIME = 0:03:00 but UTEND = 4:06:31 - UTSTART = 4:06:05 - readout time = 0:00:12 is 0:00:14 Bigger than expected by 0:02:46
+Flamingos2 dayCal GS-ENG20250114-8-005 S20250114S0301.fits: ODB exptime is: 50.0 but header exptime is 120.0
+
+S20250114S0301 keyword EXPTIME = 0:02:00 but UTEND = 12:29:53 - UTSTART = 12:28:55 - readout time = 0:00:12 is 0:00:46 Bigger than expected by 0:01:14
+Flamingos2 dayCal GS-CAL20250118-1-154 S20250118S0473.fits: ODB exptime is: 200.0 but header exptime is 25.0
+
+S20250118S0473 keyword EXPTIME = 0:00:25 but UTEND = 12:30:12 - UTSTART = 12:26:33 - readout time = 0:00:12 is 0:03:27 Smaller than expected by -0:03:02
+Flamingos2 dayCal GS-ENG20250123-3-003 S20250123S0016.fits: ODB exptime is: 3.0 but header exptime is 120.0
+
+
+Flamingos2 S20250123S0016 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+Flamingos2 dayCal GS-ENG20250124-3-005 S20250124S0021.fits: ODB exptime is: 120.0 but header exptime is 3.0
+
+S20250124S0021 keyword EXPTIME = 0:00:03 but UTEND = 19:46:19 - UTSTART = 19:44:11 - readout time = 0:00:12 is 0:01:56 Smaller than expected by -0:01:53
+Flamingos2 partnerCal GS-2024B-Q-135-102-001 S20250205S0040.fits: ODB exptime is: 9.0 but header exptime is 80.0
+
+S20250205S0040 keyword EXPTIME = 0:01:20 but UTEND = 2:50:48 - UTSTART = 2:50:31 - readout time = 0:00:12 is 0:00:05 Bigger than expected by 0:01:15
+Flamingos2 partnerCal GS-2025A-DD-103-18-004 S20250213S0157.fits: ODB exptime is: 5.0 but header exptime is 40.0
+
+S20250213S0157 keyword EXPTIME = 0:00:40 but UTEND = 6:43:51 - UTSTART = 6:43:39 - readout time = 0:00:12 is 0:00:00 Bigger than expected by 0:00:40
+Flamingos2 dayCal GS-ENG20250219-5-005 S20250219S0028.fits: ODB exptime is: 120.0 but header exptime is 3.0
+
+S20250219S0028 keyword EXPTIME = 0:00:03 but UTEND = 19:39:24 - UTSTART = 19:37:16 - readout time = 0:00:12 is 0:01:56 Smaller than expected by -0:01:53
+Flamingos2 dayCal GS-ENG20250301-7-003 S20250301S0016.fits: ODB exptime is: 3.0 but header exptime is 120.0
+
+
+Flamingos2 S20250301S0016 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+Flamingos2 partnerCal GS-2024B-Q-135-118-010 S20250317S0073.fits: ODB exptime is: 9.0 but header exptime is 80.0
+
+S20250317S0073 keyword EXPTIME = 0:01:20 but UTEND = 1:37:02 - UTSTART = 1:36:45 - readout time = 0:00:12 is 0:00:05 Bigger than expected by 0:01:15
+Flamingos2 dayCal GS-ENG20250326-3-003 S20250326S0014.fits: ODB exptime is: 3.0 but header exptime is 120.0
+
+S20250326S0014 keyword EXPTIME = 0:02:00 but UTEND = 19:33:53 - UTSTART = 19:33:41 - readout time = 0:00:12 is 0:00:00 Bigger than expected by 0:02:00
+Flamingos2 dayCal GS-ENG20250418-3-003 S20250418S0013.fits: ODB exptime is: 3.0 but header exptime is 120.0
+
+S20250418S0013 keyword EXPTIME = 0:02:00 but UTEND = 20:06:07 - UTSTART = 20:05:55 - readout time = 0:00:12 is 0:00:00 Bigger than expected by 0:02:00
+Flamingos2 science GS-2025A-Q-404-38-040 S20250419S0086.fits: ODB exptime is: 60.0 but header exptime is 9.0
+
+S20250419S0086 keyword EXPTIME = 0:00:09 but UTEND = 4:10:14 - UTSTART = 4:09:06 - readout time = 0:00:12 is 0:00:56 Smaller than expected by -0:00:47
+Flamingos2 dayCal GS-ENG20250424-3-005 S20250424S0015.fits: ODB exptime is: 120.0 but header exptime is 3.0
+
+S20250424S0015 keyword EXPTIME = 0:00:03 but UTEND = 19:48:17 - UTSTART = 19:46:09 - readout time = 0:00:12 is 0:01:56 Smaller than expected by -0:01:53
+Flamingos2 dayCal GS-ENG20250507-3-003 S20250507S0015.fits: ODB exptime is: 3.0 but header exptime is 120.0
+
+S20250507S0015 keyword EXPTIME = 0:02:00 but UTEND = 20:25:44 - UTSTART = 20:25:32 - readout time = 0:00:12 is 0:00:00 Bigger than expected by 0:02:00
+Flamingos2 dayCal GS-ENG20250507-7-005 S20250507S0025.fits: ODB exptime is: 120.0 but header exptime is 3.0
+
+S20250507S0025 keyword EXPTIME = 0:00:03 but UTEND = 20:55:26 - UTSTART = 20:53:18 - readout time = 0:00:12 is 0:01:56 Smaller than expected by -0:01:53
+Flamingos2 dayCal GS-ENG20250507-8-003 S20250507S0034.fits: ODB exptime is: 3.0 but header exptime is 120.0
+
+
+Flamingos2 S20250507S0034 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+Flamingos2 partnerCal GS-2025A-Q-140-399-017 S20250507S0105.fits: ODB exptime is: 9.0 but header exptime is 80.0
+
+S20250507S0105 keyword EXPTIME = 0:01:20 but UTEND = 4:45:42 - UTSTART = 4:45:26 - readout time = 0:00:12 is 0:00:04 Bigger than expected by 0:01:16
+Flamingos2 partnerCal GS-2024B-DD-109-143-008 S20250521S0072.fits: ODB exptime is: 180.0 but header exptime is 360.0
+
+S20250521S0072 keyword EXPTIME = 0:06:00 but UTEND = 2:31:41 - UTSTART = 2:28:33 - readout time = 0:00:12 is 0:02:56 Bigger than expected by 0:03:04
+Flamingos2 partnerCal GS-2024B-DD-109-161-017 S20250523S0141.fits: ODB exptime is: 7.0 but header exptime is 180.0
+
+S20250523S0141 keyword EXPTIME = 0:03:00 but UTEND = 4:08:36 - UTSTART = 4:08:22 - readout time = 0:00:12 is 0:00:02 Bigger than expected by 0:02:58
+Flamingos2 partnerCal GS-2025A-Q-140-508-013 S20250524S0108.fits: ODB exptime is: 9.0 but header exptime is 80.0
+
+S20250524S0108 keyword EXPTIME = 0:01:20 but UTEND = 1:06:58 - UTSTART = 1:06:41 - readout time = 0:00:12 is 0:00:05 Bigger than expected by 0:01:15
+Flamingos2 partnerCal GS-2025A-Q-404-76-008 S20250526S0067.fits: ODB exptime is: 150.0 but header exptime is 6.0
+
+S20250526S0067 keyword EXPTIME = 0:00:06 but UTEND = 1:45:57 - UTSTART = 1:43:20 - readout time = 0:00:12 is 0:02:25 Smaller than expected by -0:02:19
+Flamingos2 dayCal GS-ENG20250529-3-003 S20250529S0011.fits: ODB exptime is: 3.0 but header exptime is 120.0
+
+S20250529S0011 keyword EXPTIME = 0:02:00 but UTEND = 20:16:24 - UTSTART = 20:16:12 - readout time = 0:00:12 is 0:00:00 Bigger than expected by 0:02:00
+Flamingos2 dayCal GS-CAL20250531-1-119 S20250531S0439.fits: ODB exptime is: 45.0 but header exptime is 75.0
+
+S20250531S0439 keyword EXPTIME = 0:01:15 but UTEND = 13:02:20 - UTSTART = 13:01:15 - readout time = 0:00:12 is 0:00:53 Bigger than expected by 0:00:22
+Flamingos2 dayCal GS-CAL20250531-1-140 S20250531S0460.fits: ODB exptime is: 120.0 but header exptime is 180.0
+
+S20250531S0460 keyword EXPTIME = 0:03:00 but UTEND = 13:46:06 - UTSTART = 13:43:46 - readout time = 0:00:12 is 0:02:08 Bigger than expected by 0:00:52
+Flamingos2 dayCal GS-ENG20250606-6-005 S20250606S0013.fits: ODB exptime is: 120.0 but header exptime is 3.0
+
+S20250606S0013 keyword EXPTIME = 0:00:03 but UTEND = 20:13:22 - UTSTART = 20:11:15 - readout time = 0:00:12 is 0:01:55 Smaller than expected by -0:01:52
+Flamingos2 partnerCal GS-2025A-Q-420-37-013 S20250606S0140.fits: ODB exptime is: 60.0 but header exptime is 40.0
+
+S20250606S0140 keyword EXPTIME = 0:00:40 but UTEND = 0:41:11 - UTSTART = 0:40:04 - readout time = 0:00:12 is 0:00:55 Smaller than expected by -0:00:15
+Flamingos2 dayCal GS-ENG20250701-3-003 S20250701S0013.fits: ODB exptime is: 3.0 but header exptime is 120.0
+
+S20250701S0013 keyword EXPTIME = 0:02:00 but UTEND = 19:36:17 - UTSTART = 19:36:05 - readout time = 0:00:12 is 0:00:00 Bigger than expected by 0:02:00

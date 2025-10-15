@@ -1,0 +1,114 @@
+
+Flamingos2 dayCal GS-ENG20240103-3-005 S20240103S0019.fits: ODB exptime is: 120.0 but header exptime is 3.0
+GS-2024A-DD-101-11-003 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-2024A-Q-315-18-001 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-CAL20240113-3-005 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+Flamingos2 dayCal GS-ENG20240117-5-005 S20240117S0025.fits: ODB exptime is: 120.0 but header exptime is 3.0
+GS-2023B-Q-330-15-001 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-2024A-Q-330-18-005 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-2024A-Q-330-27-005 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+Flamingos2 dayCal GS-ENG20240127-5-009 S20240127S0030.fits: ODB exptime is: 60.0 but header exptime is 6.0
+GS-CAL20240225-9-005 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-CAL20240225-9-013 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-CAL20240225-9-029 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+Flamingos2 dayCal GS-ENG20240301-4-003 S20240301S0014.fits: ODB exptime is: 3.0 but header exptime is 120.0
+Flamingos2 dayCal GS-ENG20240305-3-003 S20240305S0015.fits: ODB exptime is: 3.0 but header exptime is 120.0
+Flamingos2 dayCal GS-CAL20240306-4-014 S20240306S0032.fits: ODB exptime is: 4.0 but header exptime is 5.0
+Flamingos2 dayCal GS-CAL20240306-4-049 S20240306S0067.fits: ODB exptime is: 12.0 but header exptime is 40.0
+GS-2024A-Q-404-25-003 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-CAL20240113-3-003 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-2024A-Q-330-18-006 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+Flamingos2 acq GS-2024A-Q-122-57-002 S20240329S0057.fits: ODB exptime is: 30.0 but header exptime is 10.0
+Flamingos2 dayCal GS-2024A-Q-133-21-012 S20240330S0293.fits: ODB exptime is: 60.0 but header exptime is 3.0
+GS-CAL20240225-9-004 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+Flamingos2 dayCal GS-CAL20240406-2-042 S20240406S0182.fits: ODB exptime is: 15.0 but header exptime is 20.0
+Flamingos2 science GS-ENG20240423-8-001 S20240423S0052.fits: ODB exptime is: 4.0 but header exptime is 2.0
+Flamingos2 science GS-2024A-FT-203-133-004 S20240424S0055.fits: ODB exptime is: 30.0 but header exptime is 20.0
+Flamingos2 dayCal GS-CAL20240504-15-056 S20240504S0392.fits: ODB exptime is: 20.0 but header exptime is 30.0
+GMOS-S dayCal GS-ENG20240523-2-001 S20240523S0022.fits: ODB exptime is: 6.0 but header exptime is 3.0
+GMOS-S acq GS-2024A-Q-102-61-004 S20240626S0084.fits: ODB exptime is: 30.0 but header exptime is 45.0
+Flamingos2 partnerCal GS-2024A-C-1-28-008 S20240710S0162.fits: ODB exptime is: 10.0 but header exptime is 9.0
+Flamingos2 science GS-2024A-C-1-54-147 S20240710S0314.fits: ODB exptime is: 30.0 but header exptime is 12.0
+Flamingos2 partnerCal GS-2024A-Q-122-94-004 S20240718S0107.fits: ODB exptime is: 5.0 but header exptime is 4.0
+GS-ENG20240327-1-002 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+Flamingos2 partnerCal GS-2024A-C-1-426-010 S20240722S0027.fits: ODB exptime is: 9.0 but header exptime is 80.0
+Flamingos2 partnerCal GS-2024A-C-1-428-004 S20240722S0046.fits: ODB exptime is: 5.0 but header exptime is 3.0
+Flamingos2 partnerCal GS-2024A-C-1-443-001 S20240722S0132.fits: ODB exptime is: 6.0 but header exptime is 80.0
+GMOS-S dayCal GS-ENG20240824-6-009 S20240824S0024.fits: ODB exptime is: 6.0 but header exptime is 3.0
+Flamingos2 science GS-2024B-FT-105-31-008 S20240826S0053.fits: ODB exptime is: 10.0 but header exptime is 4.0
+GS-2024A-DD-101-11-001 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+Flamingos2 science GS-2024B-FT-105-67-008 S20241017S0058.fits: ODB exptime is: 6.0 but header exptime is 4.0
+Flamingos2 acq GS-2024B-DD-106-54-002 S20241017S0141.fits: ODB exptime is: 30.0 but header exptime is 10.0
+Flamingos2 science GS-2024B-Q-116-120-006 S20241018S0136.fits: ODB exptime is: 240.0 but header exptime is 40.0
+Flamingos2 acq GS-2024B-Q-207-144-002 S20241019S0033.fits: ODB exptime is: 15.0 but header exptime is 10.0
+Flamingos2 partnerCal GS-2024B-Q-216-50-008 S20241028S0039.fits: ODB exptime is: 3.0 but header exptime is 6.0
+Flamingos2 dayCal GS-CAL20241031-1-050 S20241101S0005.fits: ODB exptime is: 9.0 but header exptime is 10.0
+Flamingos2 dayCal GS-CAL20241031-1-057 S20241101S0012.fits: ODB exptime is: 10.0 but header exptime is 25.0
+Flamingos2 dayCal GS-CAL20241031-1-064 S20241101S0019.fits: ODB exptime is: 25.0 but header exptime is 30.0
+Flamingos2 dayCal GS-CAL20241031-1-071 S20241101S0026.fits: ODB exptime is: 30.0 but header exptime is 40.0
+Flamingos2 dayCal GS-CAL20241031-1-078 S20241101S0033.fits: ODB exptime is: 40.0 but header exptime is 60.0
+Flamingos2 dayCal GS-CAL20241031-1-085 S20241101S0040.fits: ODB exptime is: 60.0 but header exptime is 80.0
+Flamingos2 dayCal GS-CAL20241031-1-092 S20241101S0047.fits: ODB exptime is: 80.0 but header exptime is 25.0
+Flamingos2 dayCal GS-CAL20241031-1-099 S20241101S0054.fits: ODB exptime is: 25.0 but header exptime is 30.0
+Flamingos2 dayCal GS-CAL20241031-1-113 S20241101S0153.fits: ODB exptime is: 120.0 but header exptime is 180.0
+Flamingos2 dayCal GS-CAL20241031-1-120 S20241101S0161.fits: ODB exptime is: 180.0 but header exptime is 25.0
+Flamingos2 dayCal GS-CAL20241031-1-127 S20241101S0168.fits: ODB exptime is: 25.0 but header exptime is 80.0
+Flamingos2 dayCal GS-CAL20241031-1-134 S20241101S0175.fits: ODB exptime is: 80.0 but header exptime is 310.0
+Flamingos2 dayCal GS-ENG20241112-3-003 S20241112S0013.fits: ODB exptime is: 3.0 but header exptime is 120.0
+Flamingos2 science GS-2024B-Q-215-20-020 S20241118S0025.fits: ODB exptime is: 120.0 but header exptime is 4.0
+Flamingos2 dayCal GS-ENG20241119-14-003 S20241119S0143.fits: ODB exptime is: 3.0 but header exptime is 120.0
+Flamingos2 dayCal GS-ENG20241122-6-007 S20241122S0245.fits: ODB exptime is: 3.0 but header exptime is 10.0
+Flamingos2 dayCal GS-CAL20241125-19-007 S20241125S0094.fits: ODB exptime is: 2.0 but header exptime is 3.0
+GMOS-S partnerCal GS-CAL20241130-16-002 S20241130S0103.fits: ODB exptime is: 45.0 but header exptime is 5.0
+Flamingos2 dayCal GS-ENG20241217-8-015 S20241217S0382.fits: ODB exptime is: 50.0 but header exptime is 200.0
+Flamingos2 dayCal GS-ENG20241219-7-010 S20241219S0033.fits: ODB exptime is: 3.0 but header exptime is 50.0
+Flamingos2 partnerCal GS-2024B-Q-216-124-008 S20241219S0118.fits: ODB exptime is: 3.0 but header exptime is 6.0
+Flamingos2 dayCal GS-ENG20241220-7-010 S20241220S0034.fits: ODB exptime is: 3.0 but header exptime is 50.0
+GMOS-S dayCal GS-CAL20241224-1-009 S20241224S0006.fits: ODB exptime is: 2.0 but header exptime is 3.0
+Flamingos2 dayCal GS-ENG20241227-3-005 S20241227S0030.fits: ODB exptime is: 120.0 but header exptime is 3.0
+Flamingos2 partnerCal GS-2025A-Q-323-38-025 S20250112S0075.fits: ODB exptime is: 16.0 but header exptime is 180.0
+Flamingos2 dayCal GS-ENG20250114-8-005 S20250114S0301.fits: ODB exptime is: 50.0 but header exptime is 120.0
+Flamingos2 dayCal GS-CAL20250118-1-154 S20250118S0473.fits: ODB exptime is: 200.0 but header exptime is 25.0
+Flamingos2 acq GS-2024B-Q-221-113-002 S20250120S0095.fits: ODB exptime is: 5.0 but header exptime is 10.0
+Flamingos2 dayCal GS-ENG20250123-3-003 S20250123S0016.fits: ODB exptime is: 3.0 but header exptime is 120.0
+Flamingos2 dayCal GS-ENG20250124-3-005 S20250124S0021.fits: ODB exptime is: 120.0 but header exptime is 3.0
+Flamingos2 partnerCal GS-2024B-Q-135-94-008 S20250125S0104.fits: ODB exptime is: 20.0 but header exptime is 9.0
+Flamingos2 partnerCal GS-2024B-Q-135-102-001 S20250205S0040.fits: ODB exptime is: 9.0 but header exptime is 80.0
+GS-ENG20250207-6-003 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+Flamingos2 partnerCal GS-2025A-DD-103-18-004 S20250213S0157.fits: ODB exptime is: 5.0 but header exptime is 40.0
+Flamingos2 dayCal GS-ENG20250219-5-005 S20250219S0028.fits: ODB exptime is: 120.0 but header exptime is 3.0
+GS-ENG20250220-25-001 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+Flamingos2 dayCal GS-ENG20250301-7-003 S20250301S0016.fits: ODB exptime is: 3.0 but header exptime is 120.0
+Flamingos2 science GS-2025A-Q-115-24-024 S20250309S0052.fits: ODB exptime is: 8.0 but header exptime is 10.0
+Flamingos2 science GS-2025A-Q-115-26-024 S20250309S0088.fits: ODB exptime is: 8.0 but header exptime is 10.0
+Flamingos2 partnerCal GS-2024B-Q-135-118-010 S20250317S0073.fits: ODB exptime is: 9.0 but header exptime is 80.0
+Flamingos2 dayCal GS-ENG20250326-3-003 S20250326S0014.fits: ODB exptime is: 3.0 but header exptime is 120.0
+Flamingos2 partnerCal GS-2025A-Q-140-214-010 S20250408S0073.fits: ODB exptime is: 18.0 but header exptime is 80.0
+Flamingos2 partnerCal GS-2024B-Q-135-161-002 S20250409S0093.fits: ODB exptime is: 6.0 but header exptime is 80.0
+Flamingos2 dayCal GS-CAL20250412-1-021 S20250412S0880.fits: ODB exptime is: 7.0 but header exptime is 9.0
+Flamingos2 acqCal GS-2025A-Q-140-258-001 S20250414S0092.fits: ODB exptime is: 2.0 but header exptime is 10.0
+Flamingos2 dayCal GS-ENG20250418-3-003 S20250418S0013.fits: ODB exptime is: 3.0 but header exptime is 120.0
+Flamingos2 science GS-2025A-Q-404-38-040 S20250419S0086.fits: ODB exptime is: 60.0 but header exptime is 9.0
+Flamingos2 dayCal GS-ENG20250424-3-005 S20250424S0015.fits: ODB exptime is: 120.0 but header exptime is 3.0
+Flamingos2 dayCal GS-ENG20250507-3-003 S20250507S0015.fits: ODB exptime is: 3.0 but header exptime is 120.0
+Flamingos2 dayCal GS-ENG20250507-7-005 S20250507S0025.fits: ODB exptime is: 120.0 but header exptime is 3.0
+Flamingos2 dayCal GS-ENG20250507-8-003 S20250507S0034.fits: ODB exptime is: 3.0 but header exptime is 120.0
+Flamingos2 partnerCal GS-2025A-Q-140-399-017 S20250507S0105.fits: ODB exptime is: 9.0 but header exptime is 80.0
+GS-ENG20250508-3-003 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-ENG20250517-5-002 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-CAL20250517-3-028 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+Flamingos2 partnerCal GS-2024B-DD-109-143-008 S20250521S0072.fits: ODB exptime is: 180.0 but header exptime is 360.0
+Flamingos2 partnerCal GS-2024B-DD-109-161-017 S20250523S0141.fits: ODB exptime is: 7.0 but header exptime is 180.0
+Flamingos2 partnerCal GS-2025A-Q-140-508-013 S20250524S0108.fits: ODB exptime is: 9.0 but header exptime is 80.0
+Flamingos2 partnerCal GS-2025A-Q-404-76-008 S20250526S0067.fits: ODB exptime is: 150.0 but header exptime is 6.0
+Flamingos2 dayCal GS-ENG20250529-3-003 S20250529S0011.fits: ODB exptime is: 3.0 but header exptime is 120.0
+Flamingos2 dayCal GS-CAL20250531-1-056 S20250531S0277.fits: ODB exptime is: 10.0 but header exptime is 13.0
+Flamingos2 dayCal GS-CAL20250531-1-119 S20250531S0439.fits: ODB exptime is: 45.0 but header exptime is 75.0
+Flamingos2 dayCal GS-CAL20250531-1-140 S20250531S0460.fits: ODB exptime is: 120.0 but header exptime is 180.0
+GS-CAL20250531-1-182 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-ENG20250603-3-003 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+Flamingos2 dayCal GS-ENG20250606-6-005 S20250606S0013.fits: ODB exptime is: 120.0 but header exptime is 3.0
+Flamingos2 partnerCal GS-2025A-Q-420-37-013 S20250606S0140.fits: ODB exptime is: 60.0 but header exptime is 40.0
+Flamingos2 dayCal GS-CAL20250614-1-007 S20250614S0007.fits: ODB exptime is: 3.0 but header exptime is 4.0
+GMOS-S dayCal GS-CAL20250621-5-014 S20250621S0116.fits: ODB exptime is: 9.0 but header exptime is 7.0
+Flamingos2 dayCal GS-ENG20250701-3-003 S20250701S0013.fits: ODB exptime is: 3.0 but header exptime is 120.0

@@ -1,0 +1,308 @@
+
+GMOS-N dayCal GN-2013A-Q-44-188-001 N20140307S0417.fits: ODB exptime is: 150.0 but header exptime is 29.999369
+NIRI science GN-2013B-Q-13-223-003 N20140311S0129.fits: ODB exptime is: 0.2 but header exptime is 7.035
+NIRI science GN-2013B-Q-13-223-007 N20140311S0133.fits: ODB exptime is: 0.2 but header exptime is 7.035
+NIRI science GN-2013B-Q-13-223-011 N20140311S0137.fits: ODB exptime is: 0.2 but header exptime is 7.035
+NIRI science GN-2013B-Q-13-223-015 N20140311S0141.fits: ODB exptime is: 0.2 but header exptime is 7.035
+NIRI science GN-2013B-Q-13-223-019 N20140311S0145.fits: ODB exptime is: 0.2 but header exptime is 7.035
+NIRI science GN-2013B-Q-13-223-024 N20140311S0150.fits: ODB exptime is: 0.32 but header exptime is 8.346
+NIRI science GN-2013B-Q-13-223-028 N20140311S0154.fits: ODB exptime is: 0.32 but header exptime is 8.346
+NIRI science GN-2013B-Q-13-223-032 N20140311S0158.fits: ODB exptime is: 0.32 but header exptime is 8.346
+NIRI science GN-2013B-Q-13-223-036 N20140311S0162.fits: ODB exptime is: 0.32 but header exptime is 8.346
+NIRI science GN-2013B-Q-13-223-040 N20140311S0166.fits: ODB exptime is: 0.32 but header exptime is 8.346
+NIRI science GN-2013B-Q-13-223-046 N20140311S0172.fits: ODB exptime is: 0.9 but header exptime is 9.01
+NIRI science GN-2013B-Q-13-223-050 N20140311S0176.fits: ODB exptime is: 0.9 but header exptime is 9.01
+NIRI science GN-2013B-Q-13-223-054 N20140311S0180.fits: ODB exptime is: 0.9 but header exptime is 9.01
+NIRI science GN-2013B-Q-13-223-058 N20140311S0184.fits: ODB exptime is: 0.9 but header exptime is 9.01
+NIRI science GN-2013B-Q-13-223-062 N20140311S0188.fits: ODB exptime is: 0.9 but header exptime is 9.01
+NIRI dayCal GN-2013B-Q-13-224-030 N20140311S0568.fits: ODB exptime is: 0.2 but header exptime is 7.035
+NIRI dayCal GN-2013B-Q-13-225-030 N20140311S0608.fits: ODB exptime is: 0.32 but header exptime is 8.346
+NIRI dayCal GN-2013B-Q-13-226-030 N20140311S0648.fits: ODB exptime is: 0.32 but header exptime is 8.988
+NIRI dayCal GN-2013B-Q-13-228-010 N20140311S0793.fits: ODB exptime is: 0.32 but header exptime is 8.346
+NIRI dayCal GN-2013B-Q-13-229-010 N20140311S0813.fits: ODB exptime is: 0.32 but header exptime is 8.988
+NIRI science GN-2013B-Q-13-204-003 N20140327S0006.fits: ODB exptime is: 0.6 but header exptime is 12.02
+NIRI science GN-2013B-Q-13-204-007 N20140327S0010.fits: ODB exptime is: 0.6 but header exptime is 12.02
+NIRI science GN-2013B-Q-13-204-011 N20140327S0014.fits: ODB exptime is: 0.6 but header exptime is 12.02
+NIRI science GN-2013B-Q-13-204-015 N20140327S0018.fits: ODB exptime is: 0.6 but header exptime is 12.02
+NIRI science GN-2013B-Q-13-204-019 N20140327S0022.fits: ODB exptime is: 0.6 but header exptime is 12.02
+NIRI science GN-2013B-Q-13-217-003 N20140327S0029.fits: ODB exptime is: 2.0 but header exptime is 30.015
+NIRI science GN-2013B-Q-13-217-007 N20140327S0033.fits: ODB exptime is: 2.0 but header exptime is 30.015
+NIRI science GN-2013B-Q-13-217-011 N20140327S0037.fits: ODB exptime is: 2.0 but header exptime is 30.015
+NIRI science GN-2013B-Q-13-217-015 N20140327S0041.fits: ODB exptime is: 2.0 but header exptime is 30.015
+NIRI science GN-2013B-Q-13-217-019 N20140327S0045.fits: ODB exptime is: 2.0 but header exptime is 30.015
+NIRI science GN-2013B-Q-13-217-024 N20140327S0050.fits: ODB exptime is: 1.5 but header exptime is 31.521
+NIRI science GN-2013B-Q-13-217-028 N20140327S0054.fits: ODB exptime is: 1.5 but header exptime is 31.521
+NIRI science GN-2013B-Q-13-217-032 N20140327S0058.fits: ODB exptime is: 1.5 but header exptime is 31.521
+NIRI science GN-2013B-Q-13-217-036 N20140327S0062.fits: ODB exptime is: 1.5 but header exptime is 31.521
+NIRI science GN-2013B-Q-13-217-040 N20140327S0066.fits: ODB exptime is: 1.5 but header exptime is 31.521
+NIRI science GN-2013B-Q-13-217-047 N20140327S0073.fits: ODB exptime is: 5.5 but header exptime is 33.006
+NIRI science GN-2013B-Q-13-217-051 N20140327S0077.fits: ODB exptime is: 5.5 but header exptime is 33.006
+NIRI science GN-2013B-Q-13-217-055 N20140327S0081.fits: ODB exptime is: 5.5 but header exptime is 33.006
+NIRI science GN-2013B-Q-13-217-059 N20140327S0085.fits: ODB exptime is: 5.5 but header exptime is 33.006
+NIRI science GN-2013B-Q-13-217-063 N20140327S0089.fits: ODB exptime is: 5.5 but header exptime is 33.006
+NIRI dayCal GN-2013B-Q-13-205-030 N20140327S0295.fits: ODB exptime is: 0.6 but header exptime is 12.02
+NIRI dayCal GN-2013B-Q-13-218-030 N20140327S0335.fits: ODB exptime is: 2.1 but header exptime is 31.515
+NIRI dayCal GN-2013B-Q-13-219-030 N20140327S0375.fits: ODB exptime is: 2.2 but header exptime is 33.015
+NIRI dayCal GN-2013B-Q-13-220-030 N20140327S0415.fits: ODB exptime is: 2.0 but header exptime is 30.015
+NIRI science GN-2013B-Q-13-212-003 N20140403S0068.fits: ODB exptime is: 0.15 but header exptime is 9.06
+NIRI science GN-2013B-Q-13-212-007 N20140403S0072.fits: ODB exptime is: 0.15 but header exptime is 9.06
+NIRI science GN-2013B-Q-13-212-011 N20140403S0076.fits: ODB exptime is: 0.15 but header exptime is 9.06
+NIRI science GN-2013B-Q-13-212-015 N20140403S0080.fits: ODB exptime is: 0.15 but header exptime is 9.06
+NIRI science GN-2013B-Q-13-212-019 N20140403S0084.fits: ODB exptime is: 0.15 but header exptime is 9.06
+NIRI science GN-2013B-Q-13-212-024 N20140403S0089.fits: ODB exptime is: 0.15 but header exptime is 10.872
+NIRI science GN-2013B-Q-13-212-028 N20140403S0093.fits: ODB exptime is: 0.15 but header exptime is 10.872
+NIRI science GN-2013B-Q-13-212-032 N20140403S0097.fits: ODB exptime is: 0.15 but header exptime is 10.872
+NIRI science GN-2013B-Q-13-212-036 N20140403S0101.fits: ODB exptime is: 0.15 but header exptime is 10.872
+NIRI science GN-2013B-Q-13-212-040 N20140403S0105.fits: ODB exptime is: 0.15 but header exptime is 10.872
+NIRI science GN-2013B-Q-13-212-044 N20140403S0109.fits: ODB exptime is: 0.15 but header exptime is 9.06
+NIRI science GN-2013B-Q-13-212-049 N20140403S0114.fits: ODB exptime is: 0.15 but header exptime is 14.194
+NIRI science GN-2013B-Q-13-212-053 N20140403S0118.fits: ODB exptime is: 0.15 but header exptime is 14.194
+NIRI science GN-2013B-Q-13-212-057 N20140403S0122.fits: ODB exptime is: 0.15 but header exptime is 14.194
+NIRI science GN-2013B-Q-13-212-061 N20140403S0126.fits: ODB exptime is: 0.15 but header exptime is 14.194
+NIRI science GN-2013B-Q-13-212-065 N20140403S0130.fits: ODB exptime is: 0.15 but header exptime is 14.194
+NIRI dayCal GN-2013B-Q-13-213-030 N20140403S0308.fits: ODB exptime is: 0.15 but header exptime is 9.06
+NIRI dayCal GN-2013B-Q-13-214-030 N20140403S0348.fits: ODB exptime is: 0.15 but header exptime is 10.872
+GMOS-N dayCal GN-ENG20140613-1-045 N20140613S0045.fits: ODB exptime is: 2.0 but header exptime is 0.999707
+GMOS-N dayCal GN-CAL20140623-3-027 N20140623S0546.fits: ODB exptime is: 2.0 but header exptime is 0.999703
+GMOS-N science GN-2014A-DD-3-9-003 N20140627S0224.fits: ODB exptime is: 76.0 but header exptime is 1799.978182
+GMOS-N acq GN-2014B-Q-85-59-006 N20140803S0131.fits: ODB exptime is: 20.0 but header exptime is 29.999148
+GNIRS dayCal GN-2014A-Q-24-106-060 N20140812S0126.fits: ODB exptime is: 7.5 but header exptime is 30.0
+NIRI science GN-2014B-SV-1-30-005 N20140902S0057.fits: ODB exptime is: 0.075 but header exptime is 0.76
+NIRI science GN-2014B-SV-1-32-005 N20140902S0077.fits: ODB exptime is: 0.075 but header exptime is 0.76
+NIRI science GN-2014B-Q-50-389-012 N20141006S0219.fits: ODB exptime is: 2.5 but header exptime is 5.002
+NIRI dayCal GN-2014B-Q-95-60-090 N20141009S0234.fits: ODB exptime is: 15.0 but header exptime is 60.004
+NIRI dayCal GN-2014B-Q-95-63-090 N20141011S0389.fits: ODB exptime is: 15.0 but header exptime is 60.004
+NIRI science GN-2014B-SV-1-34-005 N20141012S0065.fits: ODB exptime is: 0.075 but header exptime is 0.76
+NIRI science GN-2014B-SV-1-36-005 N20141012S0085.fits: ODB exptime is: 0.075 but header exptime is 0.76
+NIRI dayCal GN-2014B-Q-50-400-070 N20141013S0567.fits: ODB exptime is: 0.055 but header exptime is 0.56
+GNIRS partnerCal GN-2014B-Q-69-56-020 N20141026S0172.fits: ODB exptime is: 12.0 but header exptime is 1.8
+GNIRS partnerCal GN-2014B-Q-14-329-027 N20141028S0405.fits: ODB exptime is: 12.0 but header exptime is 0.6
+NIRI dayCal GN-2014B-Q-95-54-090 N20141028S0607.fits: ODB exptime is: 15.0 but header exptime is 60.004
+GMOS-N science GN-ENG20141112-1-007 N20141112S0187.fits: ODB exptime is: 20.0 but header exptime is 9.999612
+NIRI dayCal GN-2014B-DD-5-23-075 N20141126S1001.fits: ODB exptime is: 1.0 but header exptime is 10.01
+NIRI science GN-ENG20141210-9-010 N20141210S0655.fits: ODB exptime is: 2.0 but header exptime is 4.002
+GN-CAL20141220-22-001 JSON exposureTime empty value found
+GN-CAL20141220-22-002 JSON exposureTime empty value found
+NIRI dayCal GN-2014B-DD-5-27-075 N20150109S0630.fits: ODB exptime is: 1.0 but header exptime is 10.01
+GMOS-N partnerCal GN-2014B-Q-52-184-561 N20150111S0030.fits: ODB exptime is: 40.0 but header exptime is 11.999574
+GNIRS partnerCal GN-2014B-Q-9-156-020 N20150112S0077.fits: ODB exptime is: 1.0 but header exptime is 2.0
+NIRI dayCal GN-2014B-Q-62-17-055 N20150119S0269.fits: ODB exptime is: 30.0 but header exptime is 60.002
+NIRI dayCal GN-2014B-Q-95-51-090 N20150120S0367.fits: ODB exptime is: 15.0 but header exptime is 60.004
+GMOS-N acq GN-2014A-Q-16-155-004 N20150121S0292.fits: ODB exptime is: 15.0 but header exptime is 49.99889
+GN-2014B-Q-9-166-001 JSON exposureTime empty value found
+GN-2014B-Q-9-166-002 JSON exposureTime empty value found
+GN-2014B-Q-9-167-001 JSON exposureTime empty value found
+GN-2014B-Q-9-167-002 JSON exposureTime empty value found
+GN-2014B-Q-9-167-003 JSON exposureTime empty value found
+NIRI dayCal GN-2014B-Q-95-57-090 N20150124S0424.fits: ODB exptime is: 15.0 but header exptime is 60.004
+GMOS-N dayCal GN-CAL20150126-4-007 N20150126S0276.fits: ODB exptime is: 50.0 but header exptime is 40.281569
+GNIRS partnerCal GN-2014B-Q-69-194-026 N20150201S0102.fits: ODB exptime is: 1.8 but header exptime is 12.0
+NIRI science GN-2015A-DD-2-12-032 N20150323S0034.fits: ODB exptime is: 0.15 but header exptime is 12.08
+NIRI science GN-2015A-DD-2-12-036 N20150323S0038.fits: ODB exptime is: 0.15 but header exptime is 12.08
+NIRI science GN-2015A-DD-2-12-040 N20150323S0042.fits: ODB exptime is: 0.15 but header exptime is 12.08
+NIRI science GN-2015A-DD-2-12-044 N20150323S0046.fits: ODB exptime is: 0.15 but header exptime is 12.08
+NIRI science GN-2015A-DD-2-12-048 N20150323S0050.fits: ODB exptime is: 0.15 but header exptime is 12.08
+NIRI science GN-2015A-DD-2-12-052 N20150323S0054.fits: ODB exptime is: 0.15 but header exptime is 12.08
+NIRI science GN-2015A-DD-2-12-056 N20150323S0058.fits: ODB exptime is: 0.15 but header exptime is 12.08
+NIRI science GN-2015A-DD-2-12-061 N20150323S0063.fits: ODB exptime is: 0.15 but header exptime is 21.14
+NIRI science GN-2015A-DD-2-12-065 N20150323S0067.fits: ODB exptime is: 0.15 but header exptime is 21.14
+NIRI science GN-2015A-DD-2-12-069 N20150323S0071.fits: ODB exptime is: 0.15 but header exptime is 21.14
+NIRI science GN-2015A-DD-2-12-073 N20150323S0075.fits: ODB exptime is: 0.15 but header exptime is 21.14
+NIRI science GN-2015A-DD-2-12-077 N20150323S0079.fits: ODB exptime is: 0.15 but header exptime is 21.14
+NIRI science GN-2015A-DD-2-12-081 N20150323S0083.fits: ODB exptime is: 0.15 but header exptime is 21.14
+NIRI science GN-2015A-DD-2-12-085 N20150323S0087.fits: ODB exptime is: 0.15 but header exptime is 21.14
+NIRI dayCal GN-2015A-DD-2-13-030 N20150323S0316.fits: ODB exptime is: 0.15 but header exptime is 9.06
+NIRI dayCal GN-2015A-DD-2-14-030 N20150323S0356.fits: ODB exptime is: 0.15 but header exptime is 10.872
+GNIRS acqCal GN-2015A-Q-53-21-001 N20150406S0162.fits: ODB exptime is: 3.0 but header exptime is 1.2
+GNIRS partnerCal GN-2015A-DD-4-43-028 N20150505S0246.fits: ODB exptime is: 300.0 but header exptime is 1.2
+GN-2015A-FT-8-18-007 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GN-2014A-SV-171-79-001 JSON exposureTime empty value found
+GNIRS partnerCal GN-2015A-Q-71-347-003 N20150701S0184.fits: ODB exptime is: 9.0 but header exptime is 3.0
+GNIRS acq GN-2015B-Q-5-265-004 N20150730S0308.fits: ODB exptime is: 0.6 but header exptime is 4.8
+GN-2015B-Q-67-163-001 JSON exposureTime empty value found
+GN-2015B-Q-67-163-002 JSON exposureTime empty value found
+GN-2015B-Q-67-163-003 JSON exposureTime empty value found
+GN-2015B-Q-67-163-004 JSON exposureTime empty value found
+GN-2015B-Q-67-163-005 JSON exposureTime empty value found
+GMOS-N science GN-2015B-Q-47-16-003 N20150909S0279.fits: ODB exptime is: 15.0 but header exptime is 899.989106
+GMOS-N science GN-2015B-Q-47-16-008 N20150909S0284.fits: ODB exptime is: 15.0 but header exptime is 899.989104
+NIRI science GN-2015B-SV-1-29-005 N20150911S0113.fits: ODB exptime is: 0.075 but header exptime is 0.76
+NIRI science GN-2015B-SV-1-31-005 N20150911S0133.fits: ODB exptime is: 0.075 but header exptime is 0.76
+GMOS-N science GN-2015B-Q-47-9-003 N20150916S0144.fits: ODB exptime is: 15.0 but header exptime is 899.988895
+GMOS-N science GN-2015B-Q-47-9-008 N20150916S0149.fits: ODB exptime is: 15.0 but header exptime is 899.989054
+GMOS-N science GN-2015B-Q-47-12-003 N20151006S0104.fits: ODB exptime is: 15.0 but header exptime is 899.988947
+GMOS-N science GN-2015B-Q-47-12-008 N20151006S0109.fits: ODB exptime is: 15.0 but header exptime is 899.989104
+NIRI partnerCal GN-2015B-Q-45-157-005 N20151009S0212.fits: ODB exptime is: 0.8 but header exptime is 8.01
+NIRI partnerCal GN-2015B-Q-45-175-005 N20151013S0397.fits: ODB exptime is: 1.0 but header exptime is 10.01
+NIRI partnerCal GN-2015B-Q-45-174-005 N20151014S0302.fits: ODB exptime is: 1.0 but header exptime is 10.01
+NIRI partnerCal GN-2015B-Q-45-169-005 N20151024S0241.fits: ODB exptime is: 1.0 but header exptime is 10.01
+NIRI partnerCal GN-2015B-Q-45-172-005 N20151024S0269.fits: ODB exptime is: 1.0 but header exptime is 10.01
+NIRI partnerCal GN-2015B-Q-45-178-005 N20151024S0297.fits: ODB exptime is: 1.0 but header exptime is 10.01
+NIRI partnerCal GN-2015B-Q-45-182-005 N20151025S0297.fits: ODB exptime is: 0.8 but header exptime is 8.01
+NIRI science GN-2015B-Q-39-29-040 N20151025S0424.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI dayCal GN-2015B-Q-34-43-080 N20151102S1128.fits: ODB exptime is: 30.0 but header exptime is 60.002
+GNIRS partnerCal GN-2015B-Q-101-298-020 N20151104S0547.fits: ODB exptime is: 15.0 but header exptime is 2.4
+GN-2015B-Q-29-36-006 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GN-CAL20151201-2-001 JSON exposureTime empty value found
+NIRI science GN-2015B-SV-1-41-005 N20151226S0019.fits: ODB exptime is: 0.075 but header exptime is 0.76
+NIRI science GN-2015B-SV-1-44-005 N20151226S0039.fits: ODB exptime is: 0.075 but header exptime is 0.76
+NIRI science GN-2015B-SV-1-112-005 N20151226S0059.fits: ODB exptime is: 0.075 but header exptime is 0.76
+GNIRS partnerCal GN-2016A-Q-92-21-002 N20160126S0122.fits: ODB exptime is: 25.0 but header exptime is 50.0
+GMOS-N science GN-2015B-DD-3-23-049 N20160203S0262.fits: ODB exptime is: 105.0 but header exptime is 129.998016
+GMOS-N science GN-2015B-DD-3-23-110 N20160203S0323.fits: ODB exptime is: 80.0 but header exptime is 89.99865
+GMOS-N dayCal GN-CAL20160311-27-022 N20160311S0784.fits: ODB exptime is: 2.0 but header exptime is 0.999705
+GNIRS acq GN-2016A-C-1-72-002 N20160329S0092.fits: ODB exptime is: 0.2 but header exptime is 5.0
+GMOS-N science GN-2016A-Q-2-9-017 N20160409S0136.fits: ODB exptime is: 140.0 but header exptime is 1449.982301
+GMOS-N science GN-2016A-Q-2-9-020 N20160409S0139.fits: ODB exptime is: 140.0 but header exptime is 1449.982292
+GMOS-N partnerCal GN-2016A-Q-2-9-023 N20160409S0142.fits: ODB exptime is: 140.0 but header exptime is 14.99955
+GMOS-N science GN-2016A-Q-2-11-003 N20160410S0136.fits: ODB exptime is: 140.0 but header exptime is 1449.982441
+GMOS-N partnerCal GN-2016A-Q-2-11-005 N20160410S0138.fits: ODB exptime is: 1450.0 but header exptime is 139.998042
+GMOS-N science GN-2016A-Q-2-11-006 N20160410S0139.fits: ODB exptime is: 140.0 but header exptime is 1449.982272
+GMOS-N partnerCal GN-2016A-Q-2-11-008 N20160410S0141.fits: ODB exptime is: 1450.0 but header exptime is 139.998048
+GMOS-N science GN-2016A-Q-2-11-009 N20160410S0142.fits: ODB exptime is: 140.0 but header exptime is 1449.982229
+GMOS-N acq GN-2016A-Q-51-44-003 N20160411S0060.fits: ODB exptime is: 30.0 but header exptime is 19.999262
+GMOS-N dayCal GN-CAL20160430-26-025 N20160430S0417.fits: ODB exptime is: 1.0 but header exptime is 3.999676
+NIRI dayCal GN-2016A-DD-1-91-010 N20160505S0347.fits: ODB exptime is: 30.0 but header exptime is 60.002
+NIRI dayCal GN-2016A-DD-1-102-015 N20160510S0470.fits: ODB exptime is: 30.0 but header exptime is 60.002
+NIRI dayCal GN-2016A-DD-1-103-015 N20160511S0581.fits: ODB exptime is: 30.0 but header exptime is 60.002
+GN-2016A-Q-45-324-002 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+NIRI science GN-2016A-Q-79-31-020 N20160515S0421.fits: ODB exptime is: 15.0 but header exptime is 30.002
+NIRI dayCal GN-2016A-Q-79-33-090 N20160516S0344.fits: ODB exptime is: 15.0 but header exptime is 30.002
+NIRI science GN-2016A-SV-1-37-005 N20160520S0422.fits: ODB exptime is: 0.075 but header exptime is 0.76
+NIRI science GN-2016A-SV-1-39-005 N20160520S0442.fits: ODB exptime is: 0.075 but header exptime is 0.76
+NIRI science GN-2016A-SV-1-41-005 N20160615S0144.fits: ODB exptime is: 0.075 but header exptime is 0.76
+NIRI science GN-2016A-SV-1-43-005 N20160615S0167.fits: ODB exptime is: 0.075 but header exptime is 0.76
+GNIRS acqCal GN-2016A-Q-9-101-001 N20160620S0042.fits: ODB exptime is: 0.2 but header exptime is 1.0
+NIRI science GN-2016A-SV-1-45-005 N20160713S0087.fits: ODB exptime is: 0.075 but header exptime is 0.76
+NIRI science GN-2016A-SV-1-47-005 N20160713S0107.fits: ODB exptime is: 0.075 but header exptime is 0.76
+GNIRS partnerCal GN-2016B-Q-68-38-004 N20160717S0021.fits: ODB exptime is: 60.0 but header exptime is 180.0
+GNIRS acq GN-2016B-Q-63-108-006 N20160930S0114.fits: ODB exptime is: 1.0 but header exptime is 5.0
+GNIRS partnerCal GN-2016B-Q-63-207-027 N20161003S0046.fits: ODB exptime is: 12.0 but header exptime is 0.6
+NIRI dayCal GN-2016B-FT-16-16-060 N20161015S0687.fits: ODB exptime is: 1.5 but header exptime is 7.505
+GN-2016B-Q-77-36-001 JSON exposureTime empty value found
+GN-2016B-Q-77-36-002 JSON exposureTime empty value found
+GN-2016B-Q-77-36-003 JSON exposureTime empty value found
+GNIRS acq GN-2016B-Q-63-229-004 N20161017S0095.fits: ODB exptime is: 1.0 but header exptime is 5.0
+GNIRS acq GN-2016B-Q-63-256-004 N20161017S0146.fits: ODB exptime is: 1.0 but header exptime is 5.0
+GNIRS acq GN-2016B-Q-63-261-003 N20161017S0159.fits: ODB exptime is: 1.0 but header exptime is 5.0
+GNIRS acqCal GN-2016B-Q-70-97-003 N20161023S0090.fits: ODB exptime is: 2.0 but header exptime is 4.0
+GN-CAL20161103-23-002 JSON exposureTime empty value found
+GN-CAL20161103-23-005 JSON exposureTime empty value found
+GN-CAL20161103-23-006 JSON exposureTime empty value found
+NIRI dayCal GN-2016B-FT-16-20-060 N20161106S0580.fits: ODB exptime is: 1.5 but header exptime is 7.505
+NIRI science GN-2016B-SV-1-37-005 N20161127S0313.fits: ODB exptime is: 0.075 but header exptime is 0.76
+NIRI partnerCal GN-2016B-Q-52-34-015 N20161228S0276.fits: ODB exptime is: 1.0 but header exptime is 5.005
+GN-ENG20170216-1-001 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+NIRI science GN-2016B-SV-1-45-005 N20170104S0327.fits: ODB exptime is: 0.075 but header exptime is 0.76
+NIRI science GN-2016B-SV-1-47-005 N20170104S0347.fits: ODB exptime is: 0.075 but header exptime is 0.76
+NIRI science GN-2016B-Q-52-54-022 N20170108S0111.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI partnerCal GN-2016B-Q-52-55-015 N20170108S0188.fits: ODB exptime is: 1.0 but header exptime is 5.005
+GMOS-N partnerCal GN-2016B-Q-2-96-003 N20170111S0199.fits: ODB exptime is: 900.0 but header exptime is 1.999693
+NIRI science GN-2016B-Q-52-60-022 N20170113S0378.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI partnerCal GN-2016B-Q-52-61-015 N20170113S0449.fits: ODB exptime is: 1.0 but header exptime is 5.005
+GN-2017A-Q-67-247-002 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+NIRI dayCal GN-2016B-Q-52-62-135 N20170113S0728.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI science GN-2016B-SV-1-110-005 N20170120S0085.fits: ODB exptime is: 0.075 but header exptime is 0.76
+NIRI science GN-2016B-Q-52-69-022 N20170130S0188.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI partnerCal GN-2016B-Q-52-70-015 N20170130S0263.fits: ODB exptime is: 1.0 but header exptime is 5.005
+NIRI dayCal GN-2016B-Q-52-71-135 N20170130S0522.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI partnerCal GN-2016B-Q-52-91-015 N20170205S0225.fits: ODB exptime is: 1.0 but header exptime is 5.005
+NIRI science GN-2016B-Q-52-90-022 N20170205S0262.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI dayCal GN-2016B-Q-52-92-135 N20170205S1622.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI dayCal GN-2017A-SV-1-107-040 N20170225S0235.fits: ODB exptime is: 1.0 but header exptime is 10.01
+GNIRS dayCal GN-2017A-SV-131-34-040 N20170225S0315.fits: ODB exptime is: 1.0 but header exptime is 10.0
+NIRI dayCal GN-2017A-SV-1-109-040 N20170226S0040.fits: ODB exptime is: 1.0 but header exptime is 10.01
+NIRI dayCal GN-2017A-SV-1-108-040 N20170226S0100.fits: ODB exptime is: 1.0 but header exptime is 10.01
+NIRI dayCal GN-2017A-SV-1-110-040 N20170226S0160.fits: ODB exptime is: 1.0 but header exptime is 10.01
+NIRI science GN-2017A-SV-1-25-005 N20170306S0215.fits: ODB exptime is: 0.075 but header exptime is 0.76
+GNIRS partnerCal GN-2017A-Q-13-36-002 N20170330S0309.fits: ODB exptime is: 20.0 but header exptime is 40.0
+NIRI dayCal GN-2017A-Q-14-67-090 N20170404S0406.fits: ODB exptime is: 3.0 but header exptime is 15.005
+GMOS-N partnerCal GN-CAL20170427-33-004 N20170427S0227.fits: ODB exptime is: 3.0 but header exptime is 1.0
+GMOS-N partnerCal GN-CAL20170427-33-006 N20170427S0229.fits: ODB exptime is: 1.0 but header exptime is 3.0
+GMOS-N partnerCal GN-CAL20170427-33-008 N20170427S0231.fits: ODB exptime is: 3.0 but header exptime is 1.0
+GMOS-N partnerCal GN-CAL20170427-33-010 N20170427S0233.fits: ODB exptime is: 1.0 but header exptime is 3.0
+GMOS-N partnerCal GN-CAL20170427-33-012 N20170427S0235.fits: ODB exptime is: 3.0 but header exptime is 1.0
+GMOS-N partnerCal GN-CAL20170427-33-014 N20170427S0237.fits: ODB exptime is: 1.0 but header exptime is 3.0
+GMOS-N partnerCal GN-CAL20170427-33-016 N20170427S0239.fits: ODB exptime is: 3.0 but header exptime is 1.0
+GMOS-N partnerCal GN-CAL20170427-33-018 N20170427S0241.fits: ODB exptime is: 1.0 but header exptime is 3.0
+GMOS-N partnerCal GN-CAL20170427-33-020 N20170427S0243.fits: ODB exptime is: 3.0 but header exptime is 1.0
+GMOS-N partnerCal GN-CAL20170427-33-022 N20170427S0245.fits: ODB exptime is: 1.0 but header exptime is 3.0
+NIRI science GN-2017A-Q-10-28-022 N20170506S0140.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI partnerCal GN-2017A-Q-10-29-015 N20170506S0215.fits: ODB exptime is: 1.0 but header exptime is 5.005
+NIRI science GN-2017A-SV-1-37-005 N20170506S0344.fits: ODB exptime is: 0.075 but header exptime is 0.76
+NIRI dayCal GN-2017A-Q-10-30-135 N20170506S0640.fits: ODB exptime is: 0.6 but header exptime is 1.202
+GNIRS partnerCal GN-2017A-Q-16-364-029 N20170508S0131.fits: ODB exptime is: 3.6 but header exptime is 0.6
+GNIRS partnerCal GN-2017A-Q-16-364-031 N20170508S0133.fits: ODB exptime is: 0.6 but header exptime is 3.6
+NIRI science GN-2017A-Q-10-61-022 N20170510S0231.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI partnerCal GN-2017A-Q-10-62-015 N20170510S0347.fits: ODB exptime is: 1.0 but header exptime is 5.005
+NIRI dayCal GN-2017A-Q-10-63-135 N20170510S0696.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI science GN-ENG20170510-1-022 N20170510S0932.fits: ODB exptime is: 0.6 but header exptime is 1.202
+GNIRS partnerCal GN-2017A-Q-51-32-047 N20170512S0257.fits: ODB exptime is: 41.0 but header exptime is 2.0
+GNIRS partnerCal GN-2017A-Q-51-32-061 N20170512S0271.fits: ODB exptime is: 32.0 but header exptime is 2.0
+NIRI science GN-2017A-Q-10-64-021 N20170517S0108.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI partnerCal GN-2017A-Q-10-65-015 N20170517S0184.fits: ODB exptime is: 1.0 but header exptime is 5.005
+NIRI dayCal GN-2017A-Q-10-66-135 N20170517S0603.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI science GN-2017A-Q-10-91-021 N20170518S0090.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI dayCal GN-2017A-Q-10-93-135 N20170518S0535.fits: ODB exptime is: 0.6 but header exptime is 1.202
+GNIRS science GN-2017A-C-2-33-050 N20170519S0236.fits: ODB exptime is: 5.0 but header exptime is 15.0
+GMOS-N science GN-LIB-OCSCHECKS-577-004 N20170523S0521.fits: ODB exptime is: 4.0 but header exptime is 3.0
+GMOS-N science GN-LIB-OCSCHECKS-598-003 N20170525S0589.fits: ODB exptime is: 4.0 but header exptime is 3.0
+GN-LIB-OCSCHECKS-603-001 JSON exposureTime empty value found
+NIRI science GN-2017A-Q-10-37-021 N20170526S0122.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI partnerCal GN-2017A-Q-10-38-015 N20170526S0149.fits: ODB exptime is: 1.0 but header exptime is 5.005
+NIRI dayCal GN-2017A-Q-10-39-135 N20170526S0501.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI science GN-2017A-Q-10-40-021 N20170531S0197.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI science GN-2017A-Q-10-94-001 N20170531S0234.fits: ODB exptime is: 0.18 but header exptime is 1.81
+NIRI dayCal GN-2017A-Q-10-42-135 N20170601S0009.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI science GN-2017A-Q-10-70-021 N20170601S0357.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI partnerCal GN-2017A-Q-10-71-015 N20170601S0437.fits: ODB exptime is: 1.0 but header exptime is 5.005
+NIRI dayCal GN-2017A-Q-10-72-135 N20170601S0749.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI science GN-2017A-Q-10-73-021 N20170602S0103.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI dayCal GN-2017A-Q-10-75-135 N20170602S0466.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI dayCal GN-2017A-Q-10-75-210 N20170602S0541.fits: ODB exptime is: 0.18 but header exptime is 1.81
+NIRI science GN-2017A-Q-10-76-026 N20170609S0053.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI dayCal GN-2017A-Q-10-78-135 N20170609S0452.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI science GN-2017A-SV-1-41-005 N20170610S0103.fits: ODB exptime is: 0.075 but header exptime is 0.76
+NIRI dayCal GN-2017A-Q-14-78-090 N20170615S0423.fits: ODB exptime is: 3.0 but header exptime is 15.005
+GNIRS acq GN-2017A-Q-28-570-001 N20170620S0129.fits: ODB exptime is: 1.0 but header exptime is 3.0
+NIRI dayCal GN-2017A-Q-14-93-090 N20170624S0372.fits: ODB exptime is: 3.0 but header exptime is 15.005
+NIRI science GN-2017A-Q-10-88-021 N20170629S0060.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI partnerCal GN-2017A-Q-10-89-015 N20170629S0137.fits: ODB exptime is: 1.0 but header exptime is 5.005
+NIRI dayCal GN-2017A-Q-10-90-135 N20170629S0620.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI science GN-2017A-Q-10-49-021 N20170706S0130.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI partnerCal GN-2017B-Q-25-24-025 N20170706S0213.fits: ODB exptime is: 15.0 but header exptime is 30.002
+NIRI science GN-2017B-Q-25-17-060 N20170706S0286.fits: ODB exptime is: 0.55 but header exptime is 11.02
+NIRI science GN-2017B-Q-25-20-047 N20170706S0383.fits: ODB exptime is: 40.0 but header exptime is 80.002
+NIRI dayCal GN-2017A-Q-10-51-135 N20170706S0689.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI science GN-2017A-SV-1-45-005 N20170707S0353.fits: ODB exptime is: 0.075 but header exptime is 0.76
+NIRI science GN-2017A-Q-10-52-021 N20170710S0640.fits: ODB exptime is: 0.6 but header exptime is 1.202
+NIRI dayCal GN-2017A-Q-10-54-135 N20170710S1065.fits: ODB exptime is: 0.6 but header exptime is 1.202
+GNIRS science GN-2017B-SV-131-29-025 N20170827S0027.fits: ODB exptime is: 0.6 but header exptime is 12.0
+NIRI science GN-2017B-SV-1-26-005 N20170831S0480.fits: ODB exptime is: 0.075 but header exptime is 0.76
+NIRI dayCal GN-2017B-FT-9-45-050 N20170929S0413.fits: ODB exptime is: 30.0 but header exptime is 60.002
+NIRI dayCal GN-2017B-FT-9-52-050 N20171001S0273.fits: ODB exptime is: 22.5 but header exptime is 45.002
+GN-2017B-Q-29-113-001 JSON exposureTime empty value found
+GN-2017B-Q-29-113-002 JSON exposureTime empty value found
+GN-2017B-Q-29-113-003 JSON exposureTime empty value found
+GN-2017B-Q-29-113-004 JSON exposureTime empty value found
+GN-2017B-Q-29-113-005 JSON exposureTime empty value found
+GN-2017B-Q-29-113-006 JSON exposureTime empty value found
+GN-2017B-Q-29-115-001 JSON exposureTime empty value found
+NIRI dayCal GN-2017B-Q-29-27-010 N20171005S0531.fits: ODB exptime is: 0.2 but header exptime is 2.01
+NIRI dayCal GN-2017B-FT-9-54-050 N20171005S0676.fits: ODB exptime is: 30.0 but header exptime is 60.002
+NIRI dayCal GN-2017B-FT-9-12-050 N20171006S0577.fits: ODB exptime is: 30.0 but header exptime is 60.002
+NIRI dayCal GN-2017B-SV-1-102-040 N20171014S0272.fits: ODB exptime is: 1.0 but header exptime is 10.01
+NIRI dayCal GN-2017B-SV-1-103-040 N20171014S0333.fits: ODB exptime is: 1.0 but header exptime is 10.01
+NIRI dayCal GN-2017B-SV-1-104-040 N20171014S0393.fits: ODB exptime is: 1.0 but header exptime is 10.01
+NIRI dayCal GN-2017B-SV-1-105-040 N20171014S0453.fits: ODB exptime is: 1.0 but header exptime is 10.01
+GNIRS dayCal GN-2017B-SV-131-20-040 N20171014S0513.fits: ODB exptime is: 1.0 but header exptime is 10.0
+NIRI science GN-2017B-SV-1-34-005 N20171021S0128.fits: ODB exptime is: 0.075 but header exptime is 0.76
+NIRI science GN-2017B-SV-1-36-005 N20171021S0151.fits: ODB exptime is: 0.075 but header exptime is 0.76
+GN-2017B-Q-20-25-001 JSON exposureTime empty value found
+GN-2017B-Q-20-25-002 JSON exposureTime empty value found
+GN-2017B-Q-20-25-003 JSON exposureTime empty value found
+NIRI dayCal GN-2017B-Q-7-146-007 N20171027S0607.fits: ODB exptime is: 30.0 but header exptime is 60.002
+NIRI dayCal GN-2017B-Q-7-154-010 N20171030S0433.fits: ODB exptime is: 30.0 but header exptime is 60.002
+GN-ENG20171128-2-005 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+NIRI science GN-2017B-SV-1-38-005 N20171215S0105.fits: ODB exptime is: 0.075 but header exptime is 0.76
+NIRI science GN-2017B-SV-1-42-005 N20171229S0131.fits: ODB exptime is: 0.075 but header exptime is 0.76

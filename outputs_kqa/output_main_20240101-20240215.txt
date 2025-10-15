@@ -1,0 +1,17 @@
+
+GS-CAL20240113-3-002 ERROR: archive jsonsummary exposure_time None
+GS-CAL20240113-3-004 ERROR: archive jsonsummary exposure_time None
+GS-2023B-Q-405-18-003 ERROR: archive jsonsummary exposure_time None
+GS-2024A-Q-330-12-005 ERROR: archive jsonsummary exposure_time None
+GS-2024A-Q-231-12-001 ERROR: archive jsonsummary exposure_time None
+GS-2024A-ENG-201-39-002 ERROR: archive jsonsummary exposure_time None
+GS-2024A-ENG-201-39-003 ERROR: archive jsonsummary exposure_time None
+Flamingos2 dayCal GS-ENG20240103-3-005 S20240103S0019.fits: ODB exptime is: 120.0 but header exptime is 3.0
+GS-2024A-DD-101-11-003 ERROR: archive jsonsummary exposure_time None
+GS-2024A-Q-315-18-001 ERROR: archive jsonsummary exposure_time None
+GS-CAL20240113-3-005 ERROR: archive jsonsummary exposure_time None
+Flamingos2 dayCal GS-ENG20240117-5-005 S20240117S0025.fits: ODB exptime is: 120.0 but header exptime is 3.0
+GS-2023B-Q-330-15-001 ERROR: archive jsonsummary exposure_time None
+GS-2024A-Q-330-18-005 ERROR: archive jsonsummary exposure_time None
+GS-2024A-Q-330-27-005 ERROR: archive jsonsummary exposure_time None
+Flamingos2 dayCal GS-ENG20240127-5-009 S20240127S0030.fits: ODB exptime is: 60.0 but header exptime is 6.0

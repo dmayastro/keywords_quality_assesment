@@ -1,0 +1,210 @@
+DATALABEL: GS-2021B-Q-216-121-001 File_name: S20220208S0101
+ODB exptime: 60.0 Header exptime: 30.0 
+
+DATALABEL: GS-2021B-Q-216-121-002 File_name: S20220208S0102
+ODB exptime: 60.0 Header exptime: 30.0 
+
+DATALABEL: GS-2021B-Q-216-122-001 File_name: S20220208S0098
+ODB exptime: 5.0 Header exptime: 2.0 
+
+DATALABEL: GS-2021B-Q-216-122-003 File_name: S20220208S0100
+ODB exptime: 5.0 Header exptime: 2.0 
+
+DATALABEL: GS-2021B-Q-216-115-001 File_name: S20220205S0162
+ODB exptime: 120.0 Header exptime: 2.0 
+
+DATALABEL: GS-2021B-Q-216-115-002 File_name: S20220205S0163
+ODB exptime: 120.0 Header exptime: 30.0 
+
+DATALABEL: GS-2021B-Q-216-45-001 File_name: S20220209S0058
+ODB exptime: 25.0 Header exptime: 5.0 
+
+DATALABEL: GS-2021B-Q-216-45-002 File_name: S20220209S0059
+ODB exptime: 25.0 Header exptime: 5.0 
+
+DATALABEL: GS-2021B-Q-216-45-003 File_name: S20220209S0060
+ODB exptime: 25.0 Header exptime: 5.0 
+
+DATALABEL: GS-ENG20220223-1-001 File_name: S20220223S0001
+ODB exptime: 3.0 Header exptime: 1.0 
+
+DATALABEL: GS-ENG20220223-1-002 File_name: S20220223S0002
+ODB exptime: 3.0 Header exptime: 1.0 
+
+DATALABEL: GS-ENG20220223-1-003 File_name: S20220223S0003
+ODB exptime: 3.0 Header exptime: 1.0 
+
+DATALABEL: GS-ENG20220223-1-004 File_name: S20220223S0004
+ODB exptime: 3.0 Header exptime: 1.0 
+
+DATALABEL: GS-ENG20220223-1-005 File_name: S20220223S0005
+ODB exptime: 3.0 Header exptime: 1.0 
+
+DATALABEL: GS-ENG20220223-1-006 File_name: S20220223S0006
+ODB exptime: 3.0 Header exptime: 1.0 
+
+DATALABEL: GS-ENG20220223-1-007 File_name: S20220223S0007
+ODB exptime: 3.0 Header exptime: 1.0 
+
+DATALABEL: GS-ENG20220223-1-008 File_name: S20220223S0008
+ODB exptime: 3.0 Header exptime: 1.0 
+
+DATALABEL: GS-ENG20220223-1-009 File_name: S20220223S0009
+ODB exptime: 3.0 Header exptime: 1.0 
+
+DATALABEL: GS-ENG20220223-1-010 File_name: S20220223S0010
+ODB exptime: 3.0 Header exptime: 1.0 
+
+DATALABEL: GS-2022A-LP-103-40-007 File_name: S20220206S0363
+ODB exptime: 25.0 Header exptime: 20.0 
+
+DATALABEL: GS-2022A-Q-140-146-001 File_name: S20220220S0162
+ODB exptime: 30.0 Header exptime: 15.0 
+
+DATALABEL: GS-ENG20220227-1-006 File_name: S20220227S0011
+ODB exptime: 5.0 Header exptime: 3.0 
+
+DATALABEL: GS-ENG20220225-2-001 File_name: S20220226S0008
+ODB exptime: 15.0 Header exptime: 8.0 
+
+DATALABEL: GS-2022A-Q-246-16-004 File_name: S20220128S0134
+ODB exptime: 40.0 Header exptime: 30.0 
+
+DATALABEL: GS-2022A-Q-246-16-005 File_name: S20220128S0135
+ODB exptime: 40.0 Header exptime: 30.0 
+
+DATALABEL: GS-2022A-Q-246-16-006 File_name: S20220128S0136
+ODB exptime: 40.0 Header exptime: 20.0 
+
+DATALABEL: GS-2022A-Q-246-16-007 File_name: S20220128S0137
+ODB exptime: 40.0 Header exptime: 20.0 
+
+DATALABEL: GS-2022A-Q-246-16-008 File_name: S20220128S0138
+ODB exptime: 40.0 Header exptime: 20.0 
+
+DATALABEL: GS-2022A-Q-246-16-009 File_name: S20220128S0139
+ODB exptime: 40.0 Header exptime: 20.0 
+
+DATALABEL: GS-2022A-Q-246-16-010 File_name: S20220128S0140
+ODB exptime: 40.0 Header exptime: 20.0 
+
+DATALABEL: GS-2022A-Q-246-16-011 File_name: S20220128S0141
+ODB exptime: 40.0 Header exptime: 20.0 
+
+DATALABEL: GS-2022A-Q-246-16-012 File_name: S20220128S0142
+ODB exptime: 40.0 Header exptime: 20.0 
+
+DATALABEL: GS-2022A-Q-246-16-013 File_name: S20220128S0143
+ODB exptime: 40.0 Header exptime: 20.0 
+
+DATALABEL: GS-2022A-Q-246-16-014 File_name: S20220128S0144
+ODB exptime: 40.0 Header exptime: 20.0 
+
+DATALABEL: GS-2022A-Q-246-16-015 File_name: S20220128S0145
+ODB exptime: 40.0 Header exptime: 20.0 
+
+DATALABEL: GS-2022A-Q-246-16-016 File_name: S20220128S0146
+ODB exptime: 40.0 Header exptime: 20.0 
+
+DATALABEL: GS-2022A-Q-246-16-017 File_name: S20220128S0147
+ODB exptime: 40.0 Header exptime: 20.0 
+
+DATALABEL: GS-2022A-Q-246-16-018 File_name: S20220128S0148
+ODB exptime: 40.0 Header exptime: 20.0 
+
+DATALABEL: GS-2022A-Q-246-17-012 File_name: S20220129S0022
+ODB exptime: 60.0 Header exptime: 3.0 
+
+DATALABEL: GS-2021B-FT-207-7-005 File_name: S20220112S0015
+ODB exptime: 40.0 Header exptime: 30.0 
+
+DATALABEL: GS-CAL20220220-1-009 File_name: S20220220S0014
+ODB exptime: 10.0 Header exptime: 3.0 
+
+DATALABEL: GS-CAL20220220-1-020 File_name: S20220220S0025
+ODB exptime: 6.0 Header exptime: 3.0 
+
+DATALABEL: GS-CAL20220220-1-021 File_name: S20220220S0026
+ODB exptime: 6.0 Header exptime: 3.0 
+
+DATALABEL: GS-CAL20220203-5-003 File_name: S20220203S0039
+ODB exptime: 15.0 Header exptime: 2.0 
+
+DATALABEL: GS-CAL20220203-5-004 File_name: S20220203S0040
+ODB exptime: 15.0 Header exptime: 12.0 
+
+DATALABEL: GS-CAL20220203-4-010 File_name: S20220203S0033
+ODB exptime: 60.0 Header exptime: 3.0 
+
+DATALABEL: GS-CAL20220203-4-011 File_name: S20220203S0034
+ODB exptime: 8.0 Header exptime: 2.0 
+
+DATALABEL: GS-CAL20220203-1-008 File_name: S20220203S0022
+ODB exptime: 8.0 Header exptime: 3.0 
+
+DATALABEL: GS-2021B-LP-103-217-007 File_name: S20220209S0094
+ODB exptime: 25.0 Header exptime: 20.0 
+
+DATALABEL: GS-2021B-LP-103-217-009 File_name: S20220209S0096
+ODB exptime: 30.0 Header exptime: 25.0 
+
+DATALABEL: GS-2021B-LP-103-217-010 File_name: S20220209S0097
+ODB exptime: 30.0 Header exptime: 25.0 
+
+DATALABEL: GS-2021B-LP-103-217-011 File_name: S20220209S0098
+ODB exptime: 30.0 Header exptime: 25.0 
+
+DATALABEL: GS-2021B-LP-103-203-003 File_name: S20220130S0137
+ODB exptime: 45.0 Header exptime: 23.0 
+
+DATALABEL: GS-2022A-Q-134-72-001 File_name: S20220208S0283
+ODB exptime: 10.0 Header exptime: 5.0 
+
+DATALABEL: GS-2022A-Q-134-72-002 File_name: S20220208S0284
+ODB exptime: 10.0 Header exptime: 5.0 
+
+DATALABEL: GS-2022A-Q-134-72-003 File_name: S20220208S0285
+ODB exptime: 10.0 Header exptime: 5.0 
+
+DATALABEL: GS-2022A-Q-134-72-004 File_name: S20220208S0286
+ODB exptime: 10.0 Header exptime: 5.0 
+
+DATALABEL: GS-ENG20220220-8-001 File_name: S20220220S0149
+ODB exptime: 150.0 Header exptime: 60.0 
+
+DATALABEL: GS-ENG20220220-8-002 File_name: S20220220S0150
+ODB exptime: 150.0 Header exptime: 60.0 
+
+DATALABEL: GS-2022A-C-4-27-001 File_name: S20220217S0159
+ODB exptime: 60.0 Header exptime: 15.0 
+
+DATALABEL: GS-2022A-C-4-27-002 File_name: S20220217S0160
+ODB exptime: 60.0 Header exptime: 15.0 
+
+DATALABEL: GS-2022A-C-4-27-003 File_name: S20220217S0161
+ODB exptime: 60.0 Header exptime: 15.0 
+
+DATALABEL: GS-2022A-C-4-27-004 File_name: S20220217S0162
+ODB exptime: 60.0 Header exptime: 15.0 
+
+DATALABEL: GS-2022A-C-4-27-005 File_name: S20220217S0163
+ODB exptime: 60.0 Header exptime: 15.0 
+
+DATALABEL: GS-2022A-C-4-27-006 File_name: S20220217S0164
+ODB exptime: 60.0 Header exptime: 15.0 
+
+DATALABEL: GS-2022A-C-4-27-007 File_name: S20220217S0165
+ODB exptime: 60.0 Header exptime: 15.0 
+
+DATALABEL: GS-2022A-C-4-11-001 File_name: S20220218S0259
+ODB exptime: 30.0 Header exptime: 15.0 
+
+DATALABEL: GS-2022A-C-4-11-002 File_name: S20220218S0260
+ODB exptime: 30.0 Header exptime: 15.0 
+
+DATALABEL: GS-2022A-C-4-11-003 File_name: S20220218S0261
+ODB exptime: 30.0 Header exptime: 15.0 
+
+DATALABEL: GS-ENG20220210-2-004 File_name: S20220210S0014
+ODB exptime: 30.0 Header exptime: 15.0 
+

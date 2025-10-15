@@ -1,0 +1,2 @@
+https://archive.gemini.edu/fullheader/S20250505S0039.fits.bz2
+<class 'str'>

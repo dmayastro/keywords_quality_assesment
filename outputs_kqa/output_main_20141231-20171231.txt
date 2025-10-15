@@ -1,0 +1,207 @@
+
+GS-2014A-Q-2-103-004 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-2015A-LP-1-36-021 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-2015A-LP-1-41-014 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GMOS-S partnerCal GS-ENG20150103-9-002 S20150103S0025.fits: ODB exptime is: 2.0 but header exptime is 1.0
+Flamingos2 science GS-2014B-SV-301-4-017 S20150114S0066.fits: ODB exptime is: 90.0 but header exptime is 30.0
+Flamingos2 partnerCal GS-2014B-SV-301-4-021 S20150114S0070.fits: ODB exptime is: 30.0 but header exptime is 40.0
+Flamingos2 science GS-2014B-SV-301-4-023 S20150114S0072.fits: ODB exptime is: 40.0 but header exptime is 30.0
+Flamingos2 partnerCal GS-2014B-SV-301-4-027 S20150114S0076.fits: ODB exptime is: 30.0 but header exptime is 40.0
+Flamingos2 science GS-2014B-SV-301-4-029 S20150114S0078.fits: ODB exptime is: 40.0 but header exptime is 10.0
+Flamingos2 science GS-2014B-SV-301-4-031 S20150114S0079.fits: ODB exptime is: 10.0 but header exptime is 30.0
+Flamingos2 partnerCal GS-2014B-SV-301-4-041 S20150114S0089.fits: ODB exptime is: 30.0 but header exptime is 3.0
+Flamingos2 progCal GS-2014B-SV-301-4-042 S20150114S0090.fits: ODB exptime is: 3.0 but header exptime is 8.0
+Flamingos2 science GS-2014B-SV-301-4-043 S20150114S0091.fits: ODB exptime is: 8.0 but header exptime is 30.0
+Flamingos2 partnerCal GS-2014B-SV-301-4-047 S20150114S0095.fits: ODB exptime is: 30.0 but header exptime is 3.0
+Flamingos2 partnerCal GS-2014B-SV-301-8-019 S20150114S0136.fits: ODB exptime is: 90.0 but header exptime is 3.0
+Flamingos2 progCal GS-2014B-SV-301-8-020 S20150114S0137.fits: ODB exptime is: 3.0 but header exptime is 8.0
+Flamingos2 science GS-2014B-SV-301-8-021 S20150114S0138.fits: ODB exptime is: 8.0 but header exptime is 90.0
+Flamingos2 partnerCal GS-2014B-SV-301-8-026 S20150114S0143.fits: ODB exptime is: 90.0 but header exptime is 3.0
+Flamingos2 progCal GS-2014B-SV-301-8-027 S20150114S0144.fits: ODB exptime is: 3.0 but header exptime is 8.0
+Flamingos2 science GS-2014B-SV-301-8-028 S20150114S0145.fits: ODB exptime is: 8.0 but header exptime is 10.0
+Flamingos2 science GS-2014B-SV-301-8-036 S20150114S0153.fits: ODB exptime is: 8.0 but header exptime is 90.0
+Flamingos2 partnerCal GS-2014B-SV-301-8-040 S20150114S0157.fits: ODB exptime is: 90.0 but header exptime is 3.0
+Flamingos2 progCal GS-2014B-SV-301-8-041 S20150114S0158.fits: ODB exptime is: 3.0 but header exptime is 8.0
+Flamingos2 science GS-2014B-SV-301-8-042 S20150114S0159.fits: ODB exptime is: 8.0 but header exptime is 90.0
+Flamingos2 partnerCal GS-2014B-SV-301-8-046 S20150114S0163.fits: ODB exptime is: 90.0 but header exptime is 3.0
+Flamingos2 progCal GS-2014B-SV-301-8-047 S20150114S0164.fits: ODB exptime is: 3.0 but header exptime is 8.0
+Flamingos2 science GS-2014B-SV-301-8-048 S20150114S0165.fits: ODB exptime is: 8.0 but header exptime is 90.0
+GS-2014A-Q-2-103-003 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-CAL20150223-1-049 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+Flamingos2 science GS-2014B-Q-47-155-027 S20150205S0059.fits: ODB exptime is: 80.0 but header exptime is 260.0
+GS-2014B-LP-1-230-001 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-2014B-LP-1-230-004 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-2014B-LP-1-286-004 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-2014B-LP-1-286-005 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-2015A-LP-1-36-011 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-2015A-LP-1-36-014 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-2015A-LP-1-36-015 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-2015A-LP-1-36-018 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-2015A-LP-1-36-019 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-2015A-Q-30-467-001 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-2015A-LP-1-40-001 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GMOS-S dayCal GS-ENG20150303-5-003 S20150303S0018.fits: ODB exptime is: 300.0 but header exptime is 60.0
+Flamingos2 science GS-2014A-Q-22-110-007 S20150303S0058.fits: ODB exptime is: 28.0 but header exptime is 20.0
+Flamingos2 science GS-2014A-Q-22-116-007 S20150303S0065.fits: ODB exptime is: 28.0 but header exptime is 5.0
+Flamingos2 science GS-2014A-Q-22-118-006 S20150303S0117.fits: ODB exptime is: 4.0 but header exptime is 20.0
+GS-ENG20150428-5-007 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-ENG20150428-8-001 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-ENG20150428-4-001 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-ENG20150428-9-001 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-ENG20150428-10-001 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-ENG20150428-12-001 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+Flamingos2 science GS-2015A-Q-85-44-025 S20150414S0051.fits: ODB exptime is: 80.0 but header exptime is 100.0
+Flamingos2 science GS-2015A-Q-85-44-043 S20150414S0069.fits: ODB exptime is: 4.0 but header exptime is 115.0
+GS-2015A-Q-200-103-007 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+Flamingos2 science GS-2015A-Q-202-20-027 S20150417S0137.fits: ODB exptime is: 4.0 but header exptime is 150.0
+Flamingos2 science GS-2015A-Q-202-20-054 S20150417S0164.fits: ODB exptime is: 4.0 but header exptime is 150.0
+GS-ENG20150428-16-001 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+Flamingos2 acq GS-2015A-Q-60-189-002 S20150427S0071.fits: ODB exptime is: 20.0 but header exptime is 10.0
+GS-ENG20150428-4-003 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-ENG20150428-17-001 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+Flamingos2 science GS-2015A-Q-202-28-027 S20150430S0140.fits: ODB exptime is: 4.0 but header exptime is 150.0
+GPI dayCal GS-CAL20150503-1-001 S20150503S0001.fits: ODB exptime is: 60.0 but header exptime is 14.5479
+GMOS-S acq GS-2015A-Q-99-27-001 S20150503S0051.fits: ODB exptime is: 60.0 but header exptime is 20.0
+Flamingos2 science GS-2015A-Q-85-90-025 S20150521S0076.fits: ODB exptime is: 80.0 but header exptime is 100.0
+GMOS-S acq GS-2015A-Q-92-72-003 S20150522S0023.fits: ODB exptime is: 20.0 but header exptime is 1.0
+GS-CAL20150524-1-001 JSON exposureTime empty value found
+Flamingos2 science GS-2015A-Q-85-90-043 S20150525S0022.fits: ODB exptime is: 4.0 but header exptime is 115.0
+GS-2015A-Q-10-22-001 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GS-ENG20150710-2-001 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+Flamingos2 acq GS-2015A-Q-50-197-003 S20150724S0234.fits: ODB exptime is: 10.0 but header exptime is 8.0
+Flamingos2 science GS-2014A-Q-22-92-003 S20150727S0014.fits: ODB exptime is: 4.0 but header exptime is 20.0
+Flamingos2 science GS-2015B-Q-27-62-007 S20150730S0284.fits: ODB exptime is: 4.0 but header exptime is 140.0
+Flamingos2 science GS-2015B-Q-74-70-011 S20150802S0139.fits: ODB exptime is: 4.0 but header exptime is 180.0
+Flamingos2 science GS-2015B-Q-74-46-011 S20150827S0413.fits: ODB exptime is: 4.0 but header exptime is 180.0
+Flamingos2 science GS-2015B-Q-74-34-011 S20150827S0455.fits: ODB exptime is: 4.0 but header exptime is 180.0
+Flamingos2 science GS-2015B-Q-27-48-007 S20150827S0490.fits: ODB exptime is: 4.0 but header exptime is 140.0
+Flamingos2 science GS-2015B-Q-27-69-007 S20150827S0521.fits: ODB exptime is: 4.0 but header exptime is 110.0
+Flamingos2 science GS-2015B-Q-27-55-007 S20150827S0554.fits: ODB exptime is: 4.0 but header exptime is 140.0
+Flamingos2 science GS-2015B-Q-27-41-007 S20150827S0602.fits: ODB exptime is: 4.0 but header exptime is 100.0
+Flamingos2 science GS-2015B-Q-27-34-007 S20150827S0633.fits: ODB exptime is: 4.0 but header exptime is 100.0
+Flamingos2 science GS-2015B-Q-74-76-011 S20150827S0667.fits: ODB exptime is: 4.0 but header exptime is 180.0
+Flamingos2 science GS-2015B-Q-74-82-011 S20150903S0126.fits: ODB exptime is: 4.0 but header exptime is 180.0
+Flamingos2 science GS-2015B-Q-74-88-011 S20150903S0168.fits: ODB exptime is: 4.0 but header exptime is 180.0
+Flamingos2 science GS-2015B-Q-74-104-011 S20150904S0274.fits: ODB exptime is: 4.0 but header exptime is 180.0
+GS-2015B-ENG-154-42-002 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+Flamingos2 science GS-2015B-Q-74-106-011 S20150929S0111.fits: ODB exptime is: 4.0 but header exptime is 180.0
+Flamingos2 science GS-2015B-Q-74-40-011 S20150930S0102.fits: ODB exptime is: 4.0 but header exptime is 180.0
+Flamingos2 science GS-2015B-Q-74-58-011 S20150930S0149.fits: ODB exptime is: 4.0 but header exptime is 180.0
+Flamingos2 science GS-2014B-Q-87-80-003 S20151101S0154.fits: ODB exptime is: 60.0 but header exptime is 300.0
+Flamingos2 science GS-2015B-Q-74-64-011 S20151116S0031.fits: ODB exptime is: 4.0 but header exptime is 180.0
+Flamingos2 science GS-2015B-SV-301-35-009 S20151122S0111.fits: ODB exptime is: 40.0 but header exptime is 30.0
+Flamingos2 partnerCal GS-2015B-SV-301-35-013 S20151122S0115.fits: ODB exptime is: 30.0 but header exptime is 40.0
+Flamingos2 science GS-2015B-SV-301-35-015 S20151122S0117.fits: ODB exptime is: 40.0 but header exptime is 30.0
+Flamingos2 partnerCal GS-2015B-SV-301-35-019 S20151122S0121.fits: ODB exptime is: 30.0 but header exptime is 40.0
+Flamingos2 science GS-2015B-SV-301-35-021 S20151122S0123.fits: ODB exptime is: 40.0 but header exptime is 10.0
+Flamingos2 science GS-2015B-SV-301-35-023 S20151122S0125.fits: ODB exptime is: 10.0 but header exptime is 25.0
+Flamingos2 science GS-2015B-SV-301-35-029 S20151122S0131.fits: ODB exptime is: 8.0 but header exptime is 25.0
+Flamingos2 partnerCal GS-2015B-SV-301-35-033 S20151122S0135.fits: ODB exptime is: 25.0 but header exptime is 3.0
+Flamingos2 progCal GS-2015B-SV-301-35-034 S20151122S0136.fits: ODB exptime is: 3.0 but header exptime is 8.0
+Flamingos2 science GS-2015B-SV-301-35-035 S20151122S0137.fits: ODB exptime is: 8.0 but header exptime is 25.0
+Flamingos2 partnerCal GS-2015B-SV-301-35-039 S20151122S0141.fits: ODB exptime is: 25.0 but header exptime is 3.0
+Flamingos2 science GS-2015B-SV-301-39-014 S20151129S0125.fits: ODB exptime is: 40.0 but header exptime is 120.0
+Flamingos2 partnerCal GS-2015B-SV-301-39-019 S20151129S0130.fits: ODB exptime is: 120.0 but header exptime is 3.0
+Flamingos2 progCal GS-2015B-SV-301-39-020 S20151129S0131.fits: ODB exptime is: 3.0 but header exptime is 8.0
+Flamingos2 science GS-2015B-SV-301-39-021 S20151129S0132.fits: ODB exptime is: 8.0 but header exptime is 120.0
+Flamingos2 partnerCal GS-2015B-SV-301-39-026 S20151129S0137.fits: ODB exptime is: 120.0 but header exptime is 3.0
+Flamingos2 progCal GS-2015B-SV-301-39-027 S20151129S0138.fits: ODB exptime is: 3.0 but header exptime is 8.0
+Flamingos2 science GS-2015B-SV-301-39-028 S20151129S0139.fits: ODB exptime is: 8.0 but header exptime is 10.0
+Flamingos2 science GS-2015B-SV-301-39-029 S20151129S0140.fits: ODB exptime is: 10.0 but header exptime is 120.0
+Flamingos2 science GS-2015B-SV-301-39-035 S20151129S0146.fits: ODB exptime is: 8.0 but header exptime is 120.0
+Flamingos2 partnerCal GS-2015B-SV-301-39-039 S20151129S0150.fits: ODB exptime is: 120.0 but header exptime is 3.0
+Flamingos2 progCal GS-2015B-SV-301-39-040 S20151129S0151.fits: ODB exptime is: 3.0 but header exptime is 8.0
+Flamingos2 science GS-2015B-SV-301-39-041 S20151129S0152.fits: ODB exptime is: 8.0 but header exptime is 120.0
+Flamingos2 partnerCal GS-2015B-SV-301-39-045 S20151129S0156.fits: ODB exptime is: 120.0 but header exptime is 3.0
+Flamingos2 progCal GS-2015B-SV-301-39-046 S20151129S0157.fits: ODB exptime is: 3.0 but header exptime is 8.0
+Flamingos2 science GS-2015B-SV-301-39-047 S20151129S0158.fits: ODB exptime is: 8.0 but header exptime is 120.0
+GMOS-S acq GS-2015B-Q-19-149-002 S20151211S0101.fits: ODB exptime is: 10.0 but header exptime is 20.0
+GMOS-S science GS-2015B-Q-58-72-005 S20151230S0031.fits: ODB exptime is: 1.0 but header exptime is 30.0
+GMOS-S acq GS-2015B-SV-201-2-002 S20160102S0023.fits: ODB exptime is: 2.0 but header exptime is 10.0
+Flamingos2 science GS-2015B-Q-57-112-017 S20160103S0096.fits: ODB exptime is: 45.0 but header exptime is 2.0
+GMOS-S partnerCal GS-2015B-SV-201-6-008 S20160112S0070.fits: ODB exptime is: 120.0 but header exptime is 2.0
+GMOS-S science GS-2015B-SV-201-6-010 S20160112S0072.fits: ODB exptime is: 2.0 but header exptime is 120.0
+GMOS-S partnerCal GS-2015B-SV-201-6-013 S20160112S0075.fits: ODB exptime is: 2.0 but header exptime is 1.0
+Flamingos2 science GS-2016A-Q-39-300-003 S20160215S0140.fits: ODB exptime is: 60.0 but header exptime is 273.0
+Flamingos2 science GS-2016A-Q-39-306-003 S20160218S0090.fits: ODB exptime is: 60.0 but header exptime is 273.0
+Flamingos2 science GS-2016A-C-1-85-003 S20160220S0136.fits: ODB exptime is: 12.0 but header exptime is 200.0
+Flamingos2 science GS-2016A-C-1-84-003 S20160220S0149.fits: ODB exptime is: 12.0 but header exptime is 200.0
+Flamingos2 science GS-2016A-C-1-96-003 S20160221S0016.fits: ODB exptime is: 12.0 but header exptime is 200.0
+Flamingos2 science GS-2016A-C-1-102-003 S20160221S0033.fits: ODB exptime is: 12.0 but header exptime is 200.0
+Flamingos2 science GS-2016A-C-1-101-003 S20160221S0050.fits: ODB exptime is: 12.0 but header exptime is 200.0
+Flamingos2 science GS-2016A-Q-39-312-003 S20160304S0037.fits: ODB exptime is: 60.0 but header exptime is 273.0
+GMOS-S science GS-2016A-Q-53-24-008 S20160311S0119.fits: ODB exptime is: 1.0 but header exptime is 300.0
+GS-2016A-Q-89-198-005 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+GMOS-S science GS-2016A-SV-201-44-005 S20160410S0167.fits: ODB exptime is: 120.0 but header exptime is 2.0
+GS-2015B-ENG-154-92-001 JSON exposureTime empty value found
+Flamingos2 partnerCal GS-2016A-DD-4-43-007 S20160803S0068.fits: ODB exptime is: 4.0 but header exptime is 10.0
+Flamingos2 partnerCal GS-2016A-Q-105-267-007 S20160811S0052.fits: ODB exptime is: 50.0 but header exptime is 10.0
+Flamingos2 partnerCal GS-2016A-Q-105-267-012 S20160811S0057.fits: ODB exptime is: 10.0 but header exptime is 50.0
+GMOS-S science GS-2016B-Q-59-76-005 S20160903S0150.fits: ODB exptime is: 2.0 but header exptime is 100.0
+GMOS-S partnerCal GS-2016B-Q-59-76-007 S20160903S0151.fits: ODB exptime is: 100.0 but header exptime is 2.0
+GS-ENG20161008-9-001 JSON exposureTime empty value found
+GMOS-S acq GS-2016B-Q-81-174-002 S20161013S0071.fits: ODB exptime is: 1.0 but header exptime is 20.0
+GMOS-S acq GS-2016B-Q-81-174-004 S20161013S0073.fits: ODB exptime is: 20.0 but header exptime is 1.0
+GS-2016B-Q-7-11-003 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+Flamingos2 science GS-2016B-FT-14-48-007 S20161105S0098.fits: ODB exptime is: 3.0 but header exptime is 120.0
+GS-2016A-Q-2-346-008 jsonsummary exposure_time null value found (header EXPTIME written as a string)
+Flamingos2 science GS-ENG20161223-6-001 S20161223S0069.fits: ODB exptime is: 6.0 but header exptime is 2.0
+Flamingos2 science GS-2016B-FT-14-55-007 S20170101S0023.fits: ODB exptime is: 3.0 but header exptime is 120.0
+GMOS-S acq GS-2016B-Q-26-258-001 S20170110S0080.fits: ODB exptime is: 90.0 but header exptime is 30.0
+Flamingos2 acq GS-2017A-Q-33-17-002 S20170209S0194.fits: ODB exptime is: 20.0 but header exptime is 10.0
+Flamingos2 science GS-2017A-SV-301-2-009 S20170210S0101.fits: ODB exptime is: 40.0 but header exptime is 30.0
+Flamingos2 partnerCal GS-2017A-SV-301-2-013 S20170210S0105.fits: ODB exptime is: 30.0 but header exptime is 40.0
+Flamingos2 science GS-2017A-SV-301-2-015 S20170210S0107.fits: ODB exptime is: 40.0 but header exptime is 30.0
+Flamingos2 partnerCal GS-2017A-SV-301-2-019 S20170210S0111.fits: ODB exptime is: 30.0 but header exptime is 40.0
+Flamingos2 science GS-2017A-SV-301-2-021 S20170210S0113.fits: ODB exptime is: 40.0 but header exptime is 10.0
+Flamingos2 science GS-2017A-SV-301-2-023 S20170210S0115.fits: ODB exptime is: 10.0 but header exptime is 30.0
+Flamingos2 science GS-2017A-SV-301-2-029 S20170210S0121.fits: ODB exptime is: 8.0 but header exptime is 30.0
+Flamingos2 partnerCal GS-2017A-SV-301-2-033 S20170210S0125.fits: ODB exptime is: 30.0 but header exptime is 3.0
+Flamingos2 progCal GS-2017A-SV-301-2-034 S20170210S0126.fits: ODB exptime is: 3.0 but header exptime is 8.0
+Flamingos2 science GS-2017A-SV-301-2-035 S20170210S0127.fits: ODB exptime is: 8.0 but header exptime is 30.0
+Flamingos2 partnerCal GS-2017A-SV-301-2-039 S20170210S0131.fits: ODB exptime is: 30.0 but header exptime is 3.0
+Flamingos2 science GS-2017A-SV-301-6-014 S20170210S0196.fits: ODB exptime is: 40.0 but header exptime is 70.0
+Flamingos2 partnerCal GS-2017A-SV-301-6-019 S20170210S0201.fits: ODB exptime is: 70.0 but header exptime is 3.0
+Flamingos2 progCal GS-2017A-SV-301-6-020 S20170210S0202.fits: ODB exptime is: 3.0 but header exptime is 8.0
+Flamingos2 science GS-2017A-SV-301-6-021 S20170210S0203.fits: ODB exptime is: 8.0 but header exptime is 70.0
+Flamingos2 partnerCal GS-2017A-SV-301-6-026 S20170210S0208.fits: ODB exptime is: 70.0 but header exptime is 3.0
+Flamingos2 progCal GS-2017A-SV-301-6-027 S20170210S0209.fits: ODB exptime is: 3.0 but header exptime is 8.0
+Flamingos2 science GS-2017A-SV-301-6-028 S20170210S0210.fits: ODB exptime is: 8.0 but header exptime is 10.0
+Flamingos2 science GS-2017A-SV-301-6-030 S20170210S0212.fits: ODB exptime is: 40.0 but header exptime is 70.0
+Flamingos2 science GS-2017A-SV-301-6-036 S20170210S0218.fits: ODB exptime is: 8.0 but header exptime is 70.0
+Flamingos2 partnerCal GS-2017A-SV-301-6-040 S20170210S0222.fits: ODB exptime is: 70.0 but header exptime is 3.0
+Flamingos2 progCal GS-2017A-SV-301-6-041 S20170210S0223.fits: ODB exptime is: 3.0 but header exptime is 8.0
+Flamingos2 science GS-2017A-SV-301-6-042 S20170210S0224.fits: ODB exptime is: 8.0 but header exptime is 70.0
+Flamingos2 partnerCal GS-2017A-SV-301-6-046 S20170210S0228.fits: ODB exptime is: 70.0 but header exptime is 3.0
+Flamingos2 progCal GS-2017A-SV-301-6-047 S20170210S0229.fits: ODB exptime is: 3.0 but header exptime is 8.0
+Flamingos2 science GS-2017A-SV-301-6-048 S20170210S0230.fits: ODB exptime is: 8.0 but header exptime is 70.0
+Flamingos2 science GS-2017A-SV-301-30-013 S20170405S0048.fits: ODB exptime is: 40.0 but header exptime is 120.0
+Flamingos2 partnerCal GS-2017A-SV-301-30-023 S20170405S0058.fits: ODB exptime is: 120.0 but header exptime is 4.0
+Flamingos2 progCal GS-2017A-SV-301-30-024 S20170405S0059.fits: ODB exptime is: 4.0 but header exptime is 80.0
+Flamingos2 science GS-2017A-SV-301-30-025 S20170405S0060.fits: ODB exptime is: 80.0 but header exptime is 60.0
+Flamingos2 acqCal GS-ENG20170501-21-001 S20170501S0123.fits: ODB exptime is: 2.0 but header exptime is 10.0
+Flamingos2 science GS-2017A-Q-95-37-011 S20170603S0163.fits: ODB exptime is: 3.0 but header exptime is 80.0
+GS-CAL20170604-1-001 JSON exposureTime empty value found
+Flamingos2 dayCal GS-ENG20170613-4-002 S20170613S0340.fits: ODB exptime is: 15.0 but header exptime is 10.0
+Flamingos2 dayCal GS-ENG20170614-12-001 S20170615S0135.fits: ODB exptime is: 5.0 but header exptime is 15.0
+GMOS-S science GS-ENG20170630-3-003 S20170630S0265.fits: ODB exptime is: 1.0 but header exptime is 10.0
+GMOS-S science GS-ENG20170630-3-004 S20170630S0266.fits: ODB exptime is: 10.0 but header exptime is 5.0
+GMOS-S science GS-ENG20170630-3-005 S20170630S0267.fits: ODB exptime is: 5.0 but header exptime is 20.0
+GMOS-S science GS-ENG20170630-3-008 S20170630S0270.fits: ODB exptime is: 20.0 but header exptime is 30.0
+GMOS-S science GS-2017B-Q-85-13-100 S20170901S0294.fits: ODB exptime is: 10.0 but header exptime is 30.0
+Flamingos2 science GS-2017A-SV-301-122-050 S20170903S0311.fits: ODB exptime is: 15.0 but header exptime is 3.0
+Flamingos2 science GS-2017A-SV-301-122-052 S20170903S0313.fits: ODB exptime is: 15.0 but header exptime is 3.0
+Flamingos2 science GS-2017A-SV-301-122-053 S20170903S0314.fits: ODB exptime is: 3.0 but header exptime is 15.0
+GMOS-S science GS-ENG20170903-2-003 S20170904S0455.fits: ODB exptime is: 100.0 but header exptime is 200.0
+GMOS-S science GS-2017B-SV-201-39-002 S20170904S0496.fits: ODB exptime is: 5.0 but header exptime is 15.0
+Flamingos2 dayCal GS-ENG20170906-5-002 S20170906S0536.fits: ODB exptime is: 2.0 but header exptime is 10.0
+Flamingos2 dayCal GS-ENG20170930-3-003 S20170930S0015.fits: ODB exptime is: 3.0 but header exptime is 120.0
+Flamingos2 partnerCal GS-F2-MOSCOM-2016B-109-004 S20171102S0043.fits: ODB exptime is: 6.0 but header exptime is 120.0
+Flamingos2 science GS-F2-MOSCOM-2016B-109-005 S20171102S0044.fits: ODB exptime is: 120.0 but header exptime is 300.0
+Flamingos2 science GS-2017B-Q-18-101-003 S20171120S0082.fits: ODB exptime is: 90.0 but header exptime is 60.0
+GMOS-S dayCal GS-CAL20171120-2-015 S20171120S0137.fits: ODB exptime is: 7.0 but header exptime is 5.0
+Flamingos2 acq GS-2017B-Q-45-171-002 S20171122S0028.fits: ODB exptime is: 3.0 but header exptime is 10.0
+Flamingos2 acq GS-2017B-Q-18-105-002 S20171122S0112.fits: ODB exptime is: 15.0 but header exptime is 10.0
+Flamingos2 acq GS-2017B-Q-18-27-002 S20171123S0177.fits: ODB exptime is: 5.0 but header exptime is 10.0
+Flamingos2 science GS-2017B-Q-18-76-007 S20171123S0236.fits: ODB exptime is: 90.0 but header exptime is 300.0
+Flamingos2 acq GS-2017A-Q-28-279-002 S20171226S0335.fits: ODB exptime is: 20.0 but header exptime is 10.0

@@ -1,0 +1,78 @@
+
+GS-CAL20240113-3-002 ERROR: archive jsonsummary exposure_time None
+GS-CAL20240113-3-004 ERROR: archive jsonsummary exposure_time None
+GS-2023B-Q-405-18-003 ERROR: archive jsonsummary exposure_time None
+GS-2024A-Q-330-12-005 ERROR: archive jsonsummary exposure_time None
+GS-2024A-Q-231-12-001 ERROR: archive jsonsummary exposure_time None
+GS-2024A-ENG-201-39-002 ERROR: archive jsonsummary exposure_time None
+GS-2024A-ENG-201-39-003 ERROR: archive jsonsummary exposure_time None
+Flamingos2 dayCal GS-ENG20240103-3-005 S20240103S0019.fits: ODB exptime is: 120.0 but header exptime is 3.0
+
+S20240103S0019 keyword EXPTIME = 0:00:03 but UTEND = 19:31:32 - UTSTART = 19:29:24 - readout time = 0:00:12 is 0:01:56 Smaller than expected by -0:01:53
+GS-2024A-DD-101-11-003 ERROR: archive jsonsummary exposure_time None
+GS-2024A-Q-315-18-001 ERROR: archive jsonsummary exposure_time None
+GS-CAL20240113-3-005 ERROR: archive jsonsummary exposure_time None
+Flamingos2 dayCal GS-ENG20240117-5-005 S20240117S0025.fits: ODB exptime is: 120.0 but header exptime is 3.0
+
+S20240117S0025 keyword EXPTIME = 0:00:03 but UTEND = 19:34:05 - UTSTART = 19:31:57 - readout time = 0:00:12 is 0:01:56 Smaller than expected by -0:01:53
+GS-2023B-Q-330-15-001 ERROR: archive jsonsummary exposure_time None
+GS-2024A-Q-330-18-005 ERROR: archive jsonsummary exposure_time None
+GS-2024A-Q-330-27-005 ERROR: archive jsonsummary exposure_time None
+GS-CAL20240225-9-005 ERROR: archive jsonsummary exposure_time None
+GS-CAL20240225-9-013 ERROR: archive jsonsummary exposure_time None
+Flamingos2 dayCal GS-ENG20240301-4-003 S20240301S0014.fits: ODB exptime is: 3.0 but header exptime is 120.0
+
+S20240301S0014 keyword EXPTIME = 0:02:00 but UTEND = 19:41:17 - UTSTART = 19:41:05 - readout time = 0:00:12 is 0:00:00 Bigger than expected by 0:02:00
+Flamingos2 dayCal GS-ENG20240305-3-003 S20240305S0015.fits: ODB exptime is: 3.0 but header exptime is 120.0
+
+S20240305S0015 keyword EXPTIME = 0:02:00 but UTEND = 18:55:57 - UTSTART = 18:55:45 - readout time = 0:00:12 is 0:00:00 Bigger than expected by 0:02:00
+Flamingos2 dayCal GS-CAL20240306-4-049 S20240306S0067.fits: ODB exptime is: 12.0 but header exptime is 40.0
+
+S20240306S0067 keyword EXPTIME = 0:00:40 but UTEND = 21:19:22 - UTSTART = 21:19:02 - readout time = 0:00:12 is 0:00:08 Bigger than expected by 0:00:32
+GS-2024A-Q-404-25-003 ERROR: archive jsonsummary exposure_time None
+GS-CAL20240113-3-003 ERROR: archive jsonsummary exposure_time None
+GS-2024A-Q-330-18-006 ERROR: archive jsonsummary exposure_time None
+Flamingos2 dayCal GS-2024A-Q-133-21-012 S20240330S0293.fits: ODB exptime is: 60.0 but header exptime is 3.0
+
+S20240330S0293 keyword EXPTIME = 0:00:03 but UTEND = 10:35:12 - UTSTART = 10:34:04 - readout time = 0:00:12 is 0:00:56 Smaller than expected by -0:00:53
+GS-CAL20240225-9-004 ERROR: archive jsonsummary exposure_time None
+Flamingos2 dayCal GS-CAL20240504-15-056 S20240504S0392.fits: ODB exptime is: 20.0 but header exptime is 30.0
+
+S20240504S0392 keyword EXPTIME = 0:00:30 but UTEND = 15:21:25 - UTSTART = 15:20:57 - readout time = 0:00:12 is 0:00:16 Bigger than expected by 0:00:14
+Flamingos2 science GS-2024A-C-1-54-147 S20240710S0314.fits: ODB exptime is: 30.0 but header exptime is 12.0
+
+S20240710S0314 keyword EXPTIME = 0:00:12 but UTEND = 5:06:24 - UTSTART = 5:05:35 - readout time = 0:00:12 is 0:00:37 Smaller than expected by -0:00:25
+GS-ENG20240327-1-002 ERROR: archive jsonsummary exposure_time None
+Flamingos2 partnerCal GS-2024A-C-1-426-010 S20240722S0027.fits: ODB exptime is: 9.0 but header exptime is 80.0
+
+S20240722S0027 keyword EXPTIME = 0:01:20 but UTEND = 0:43:26 - UTSTART = 0:43:08 - readout time = 0:00:12 is 0:00:06 Bigger than expected by 0:01:14
+Flamingos2 partnerCal GS-2024A-C-1-443-001 S20240722S0132.fits: ODB exptime is: 6.0 but header exptime is 80.0
+
+S20240722S0132 keyword EXPTIME = 0:01:20 but UTEND = 4:05:29 - UTSTART = 4:05:15 - readout time = 0:00:12 is 0:00:02 Bigger than expected by 0:01:18
+GS-2024A-DD-101-11-001 ERROR: archive jsonsummary exposure_time None
+Flamingos2 science GS-2024B-Q-116-120-006 S20241018S0136.fits: ODB exptime is: 240.0 but header exptime is 40.0
+
+S20241018S0136 keyword EXPTIME = 0:00:40 but UTEND = 5:24:59 - UTSTART = 5:20:40 - readout time = 0:00:12 is 0:04:07 Smaller than expected by -0:03:27
+Flamingos2 dayCal GS-ENG20241112-3-003 S20241112S0013.fits: ODB exptime is: 3.0 but header exptime is 120.0
+
+
+Flamingos2 S20241112S0013 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+Flamingos2 science GS-2024B-Q-215-20-020 S20241118S0025.fits: ODB exptime is: 120.0 but header exptime is 4.0
+
+S20241118S0025 keyword EXPTIME = 0:00:04 but UTEND = 1:48:07 - UTSTART = 1:45:46 - readout time = 0:00:12 is 0:02:09 Smaller than expected by -0:02:05
+Flamingos2 dayCal GS-ENG20241119-14-003 S20241119S0143.fits: ODB exptime is: 3.0 but header exptime is 120.0
+
+S20241119S0143 keyword EXPTIME = 0:02:00 but UTEND = 12:05:17 - UTSTART = 12:05:04 - readout time = 0:00:12 is 0:00:01 Bigger than expected by 0:01:59
+Flamingos2 dayCal GS-ENG20241217-8-015 S20241217S0382.fits: ODB exptime is: 50.0 but header exptime is 200.0
+
+S20241217S0382 keyword EXPTIME = 0:03:20 but UTEND = 15:03:26 - UTSTART = 15:02:17 - readout time = 0:00:12 is 0:00:57 Bigger than expected by 0:02:23
+Flamingos2 dayCal GS-ENG20241219-7-010 S20241219S0033.fits: ODB exptime is: 3.0 but header exptime is 50.0
+
+
+Flamingos2 S20241219S0033 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered
+Flamingos2 dayCal GS-ENG20241220-7-010 S20241220S0034.fits: ODB exptime is: 3.0 but header exptime is 50.0
+
+S20241220S0034 keyword EXPTIME = 0:00:50 but UTEND = 20:02:48 - UTSTART = 20:02:36 - readout time = 0:00:12 is 0:00:00 Bigger than expected by 0:00:50
+Flamingos2 dayCal GS-ENG20241227-3-005 S20241227S0030.fits: ODB exptime is: 120.0 but header exptime is 3.0
+
+S20241227S0030 keyword EXPTIME = 0:00:03 but UTEND = 19:28:58 - UTSTART = 19:26:51 - readout time = 0:00:12 is 0:01:55 Smaller than expected by -0:01:52

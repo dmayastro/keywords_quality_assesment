@@ -1,0 +1,2 @@
+
+S20250127S0070 keyword EXPTIME = 0:05:00 but UTEND = 5:26:52-UTSTART = 5:26:50- readout time = 0:00:12 is0:00:02 Bigger than expected by 0:04:58S20250127S0070 warning: for (UTEND - UTSTART) to be positive the readout_time could not be considered

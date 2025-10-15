@@ -1,0 +1,438 @@
+DATALABEL: GS-CAL20200118-6-006 File_name: S20200118S0297
+ODB exptime: 20.0 Header exptime: 18.91227 
+
+DATALABEL: GS-CAL20200118-6-007 File_name: S20200118S0299
+ODB exptime: 20.0 Header exptime: 18.91227 
+
+DATALABEL: GS-CAL20200118-6-008 File_name: S20200118S0301
+ODB exptime: 20.0 Header exptime: 18.91227 
+
+DATALABEL: GS-CAL20200118-6-009 File_name: S20200118S0303
+ODB exptime: 20.0 Header exptime: 18.91227 
+
+DATALABEL: GS-CAL20200118-6-010 File_name: S20200118S0305
+ODB exptime: 20.0 Header exptime: 18.91227 
+
+DATALABEL: GS-CAL20200118-2-007 File_name: S20200118S0177
+ODB exptime: 10.0 Header exptime: 8.72874 
+
+DATALABEL: GS-CAL20200118-2-008 File_name: S20200118S0180
+ODB exptime: 10.0 Header exptime: 8.72874 
+
+DATALABEL: GS-CAL20200118-2-009 File_name: S20200118S0183
+ODB exptime: 10.0 Header exptime: 8.72874 
+
+DATALABEL: GS-CAL20200118-2-010 File_name: S20200118S0187
+ODB exptime: 10.0 Header exptime: 8.72874 
+
+DATALABEL: GS-CAL20200118-2-011 File_name: S20200118S0190
+ODB exptime: 10.0 Header exptime: 8.72874 
+
+DATALABEL: GS-2019B-Q-308-33-001 File_name: S20200118S0137
+ODB exptime: 15.0 Header exptime: 5.0 
+
+DATALABEL: GS-2019B-Q-308-35-001 File_name: S20200118S0143
+ODB exptime: 20.0 Header exptime: 10.0 
+
+DATALABEL: GS-2019B-Q-308-35-002 File_name: S20200118S0144
+ODB exptime: 20.0 Header exptime: 10.0 
+
+DATALABEL: GS-2019B-Q-308-35-003 File_name: S20200118S0145
+ODB exptime: 20.0 Header exptime: 10.0 
+
+DATALABEL: GS-2019B-Q-308-35-004 File_name: S20200118S0146
+ODB exptime: 20.0 Header exptime: 10.0 
+
+DATALABEL: GS-2019B-Q-407-47-001 File_name: S20200115S0471
+ODB exptime: 900.0 Header exptime: 434.0 
+
+DATALABEL: GS-CAL20200111-2-014 File_name: S20200111S0201
+ODB exptime: 40.0 Header exptime: 11.0 
+
+DATALABEL: GS-CAL20200111-2-015 File_name: S20200111S0202
+ODB exptime: 50.0 Header exptime: 30.0 
+
+DATALABEL: GS-2020A-Q-108-5-001 File_name: S20200120S0122
+ODB exptime: 60.0 Header exptime: 10.0 
+
+DATALABEL: GS-2019B-Q-203-18-019 File_name: S20200113S0171
+ODB exptime: 180.0 Header exptime: 48.0 
+
+DATALABEL: GS-2019B-Q-229-130-007 File_name: S20200103S0023
+ODB exptime: 4.0 Header exptime: 2.0 
+
+DATALABEL: GS-2020A-Q-311-5-001 File_name: S20200119S0064
+ODB exptime: 360.0 Header exptime: 180.0 
+
+DATALABEL: GS-2020A-Q-225-5-001 File_name: S20200119S0052
+ODB exptime: 180.0 Header exptime: 60.0 
+
+DATALABEL: GS-2020A-Q-225-5-002 File_name: S20200119S0053
+ODB exptime: 180.0 Header exptime: 1.0 
+
+DATALABEL: GS-2020A-Q-225-5-004 File_name: S20200119S0055
+ODB exptime: 180.0 Header exptime: 1.0 
+
+DATALABEL: GS-2020A-Q-223-5-001 File_name: S20200119S0014
+ODB exptime: 180.0 Header exptime: 90.0 
+
+DATALABEL: GS-2019B-Q-225-288-001 File_name: S20200131S0025
+ODB exptime: 5.0 Header exptime: 1.0 
+
+DATALABEL: GS-CAL20200229-4-006 File_name: S20200229S0180
+ODB exptime: 54.0 Header exptime: 18.0 
+
+DATALABEL: GS-2019B-Q-307-57-001 File_name: S20200201S0023
+ODB exptime: 100.0 Header exptime: 10.0 
+
+DATALABEL: GS-2020A-Q-122-14-001 File_name: S20200201S0229
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-14-002 File_name: S20200201S0230
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-14-003 File_name: S20200201S0231
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-14-004 File_name: S20200201S0232
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-14-005 File_name: S20200201S0233
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-14-006 File_name: S20200201S0234
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-14-007 File_name: S20200201S0235
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-14-009 File_name: S20200201S0236
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-14-010 File_name: S20200201S0237
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-14-011 File_name: S20200201S0238
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-14-012 File_name: S20200201S0239
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-14-013 File_name: S20200201S0240
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-14-014 File_name: S20200201S0241
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-14-015 File_name: S20200201S0242
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-14-016 File_name: S20200201S0243
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-14-017 File_name: S20200201S0244
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-14-018 File_name: S20200201S0245
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-14-019 File_name: S20200201S0246
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-14-020 File_name: S20200201S0247
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-18-001 File_name: S20200201S0212
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-18-002 File_name: S20200201S0213
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-18-003 File_name: S20200201S0214
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-18-004 File_name: S20200201S0215
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-18-005 File_name: S20200201S0216
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-18-006 File_name: S20200201S0217
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-18-007 File_name: S20200201S0218
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-18-008 File_name: S20200201S0219
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-18-009 File_name: S20200201S0220
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-18-010 File_name: S20200201S0221
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-18-011 File_name: S20200201S0222
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-18-012 File_name: S20200201S0223
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-18-013 File_name: S20200201S0224
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-18-014 File_name: S20200201S0225
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-18-015 File_name: S20200201S0226
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2020A-Q-122-18-016 File_name: S20200201S0227
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-001 File_name: S20200201S0148
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-002 File_name: S20200201S0149
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-003 File_name: S20200201S0150
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-004 File_name: S20200201S0151
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-005 File_name: S20200201S0152
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-006 File_name: S20200201S0153
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-007 File_name: S20200201S0154
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-008 File_name: S20200201S0155
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-009 File_name: S20200201S0156
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-010 File_name: S20200201S0157
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-011 File_name: S20200201S0158
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-012 File_name: S20200201S0159
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-013 File_name: S20200201S0160
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-014 File_name: S20200201S0161
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-015 File_name: S20200201S0162
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-016 File_name: S20200201S0163
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-017 File_name: S20200201S0164
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-018 File_name: S20200201S0165
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-019 File_name: S20200201S0166
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-020 File_name: S20200201S0167
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-021 File_name: S20200201S0168
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-022 File_name: S20200201S0169
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-023 File_name: S20200201S0170
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-024 File_name: S20200201S0171
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-025 File_name: S20200201S0172
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-026 File_name: S20200201S0173
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-027 File_name: S20200201S0174
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-028 File_name: S20200201S0175
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-029 File_name: S20200201S0176
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-030 File_name: S20200201S0177
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-031 File_name: S20200201S0178
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-032 File_name: S20200201S0179
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-033 File_name: S20200201S0180
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-034 File_name: S20200201S0181
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-035 File_name: S20200201S0182
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-036 File_name: S20200201S0183
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-037 File_name: S20200201S0184
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-038 File_name: S20200201S0185
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-039 File_name: S20200201S0186
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-040 File_name: S20200201S0187
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-041 File_name: S20200201S0188
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-042 File_name: S20200201S0189
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-043 File_name: S20200201S0190
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-044 File_name: S20200201S0191
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-045 File_name: S20200201S0192
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-046 File_name: S20200201S0193
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-047 File_name: S20200201S0194
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-048 File_name: S20200201S0195
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-049 File_name: S20200201S0196
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-050 File_name: S20200201S0197
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-051 File_name: S20200201S0198
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-052 File_name: S20200201S0199
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-053 File_name: S20200201S0200
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-054 File_name: S20200201S0201
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-055 File_name: S20200201S0202
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-056 File_name: S20200201S0203
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-057 File_name: S20200201S0204
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-058 File_name: S20200201S0205
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-059 File_name: S20200201S0206
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-060 File_name: S20200201S0207
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-061 File_name: S20200201S0208
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-062 File_name: S20200201S0209
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019B-Q-124-3-063 File_name: S20200201S0210
+ODB exptime: 90.0 Header exptime: 88.74219 
+
+DATALABEL: GS-2019A-Q-108-24-001 File_name: S20200226S0052
+ODB exptime: 30.0 Header exptime: 15.0 
+
+DATALABEL: GS-2020A-Q-201-144-001 File_name: S20200223S0264
+ODB exptime: 60.0 Header exptime: 30.0 
+
+DATALABEL: GS-2020A-Q-201-144-013 File_name: S20200223S0275
+ODB exptime: 60.0 Header exptime: 30.0 
+
+DATALABEL: GS-2020A-LP-104-7-002 File_name: S20200220S0163
+ODB exptime: 300.0 Header exptime: 77.0 
+
+DATALABEL: GS-CAL20200214-2-001 File_name: S20200214S0009
+ODB exptime: 3.0 Header exptime: 1.0 
+
+DATALABEL: GS-CAL20200214-2-002 File_name: S20200214S0010
+ODB exptime: 3.0 Header exptime: 1.0 
+
+DATALABEL: GS-2020A-FT-201-16-001 File_name: S20200223S0147
+ODB exptime: 60.0 Header exptime: 30.0 
+
+DATALABEL: GS-2020A-FT-102-124-001 File_name: S20200223S0152
+ODB exptime: 7.0 Header exptime: 5.0 
+
+DATALABEL: GS-2020A-C-2-23-002 File_name: S20200222S0139
+ODB exptime: 1200.0 Header exptime: 856.0 
+
+DATALABEL: GS-2020A-Q-109-16-001 File_name: S20200218S0124
+ODB exptime: 45.0 Header exptime: 10.0 
+
+DATALABEL: GS-2020A-DD-106-12-001 File_name: S20200224S0162
+ODB exptime: 300.0 Header exptime: 60.0 
+
+DATALABEL: GS-2019B-Q-301-23-001 File_name: S20200225S0024
+ODB exptime: 20.0 Header exptime: 5.0 
+
+DATALABEL: GS-2020A-FT-101-18-002 File_name: S20200229S0113
+ODB exptime: 780.0 Header exptime: 345.0 
+
+DATALABEL: GS-2020A-FT-101-17-004 File_name: S20200228S0096
+ODB exptime: 30.0 Header exptime: 5.0 
+
+DATALABEL: GS-2020A-FT-101-12-001 File_name: S20200214S0085
+ODB exptime: 300.0 Header exptime: 60.0 
+
+DATALABEL: GS-2020A-Q-307-34-004 File_name: S20200313S0013
+ODB exptime: 45.0 Header exptime: 35.0 
+
+DATALABEL: GS-2020A-Q-307-32-001 File_name: S20200314S0049
+ODB exptime: 300.0 Header exptime: 60.0 
+
+DATALABEL: GS-2020A-Q-307-32-002 File_name: S20200314S0050
+ODB exptime: 300.0 Header exptime: 120.0 
+
+DATALABEL: GS-2020A-Q-222-34-002 File_name: S20200308S0103
+ODB exptime: 20.0 Header exptime: 10.0 
+

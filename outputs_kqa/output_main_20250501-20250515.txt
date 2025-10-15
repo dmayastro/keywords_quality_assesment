@@ -1,0 +1,6 @@
+
+Flamingos2 dayCal GS-ENG20250507-3-003 S20250507S0015.fits: ODB exptime is: 3.0 but header exptime is 120.0
+Flamingos2 dayCal GS-ENG20250507-7-005 S20250507S0025.fits: ODB exptime is: 120.0 but header exptime is 3.0
+Flamingos2 dayCal GS-ENG20250507-8-003 S20250507S0034.fits: ODB exptime is: 3.0 but header exptime is 120.0
+Flamingos2 partnerCal GS-2025A-Q-140-399-017 S20250507S0105.fits: ODB exptime is: 9.0 but header exptime is 80.0
+GS-ENG20250508-3-003 jsonsummary exposure_time null value found (header EXPTIME written as a string)

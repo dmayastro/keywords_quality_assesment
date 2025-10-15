@@ -1,0 +1,12 @@
+List for keyword CTYPE:
+------------------------------------------------------------List for keyword EXPTIME:
+
+Night_time:
+
+
+
+Day_time:
+
+
+------------------------------------------------------------List for keyword DATE-OBS:
+06:43  Nautical 12 deg twilight18:55  Nautical 12 deg twilight
